@@ -1,10 +1,10 @@
 # Quantum-Mechanical-Continuation-Using-Renormalization
 
-Author: Hitoshi Ishida
-Affiliation: T.O.L. Institute of Mathematical Physic, Nara, Japan
-Email: [contact@aaaa.com]
+Author: Hitoshi Ishida  
+Affiliation: T.O.L. Institute of Mathematical Physic, Nara, Japan  
+Email: [contact@aaaa.com]  
 
-Initial Public Release: [YYYY-MM-DD]
+Initial Public Release: [YYYY-MM-DD]  
 Latest Version: v0.1
 
 
@@ -14,8 +14,8 @@ If you use or refer to this work, please cite the specific version.
 
 **Recommended citation:**
 
-Hitoshi Ishida, *Quantum-Mechanical-Continuation-Using-Renormalization*, Version 0.1 (2026).
-https://github.com/[organization]/[repository]
+Hitoshi Ishida, *Quantum-Mechanical-Continuation-Using-Renormalization*, Version 0.1 (2026),
+https://github.com/[organization]/[repository]](https://github.com/T-O-L-Institute-of-Mathematical-Physic/Quantum-Mechanical-Continuation-Using-Renormalization/releases/tag/v0.1
 
 **BibTeX:**
 
