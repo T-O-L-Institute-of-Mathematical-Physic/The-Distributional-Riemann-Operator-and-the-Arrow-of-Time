@@ -49,7 +49,7 @@ If you use or refer to this work, please cite the specific version.
 
 **Recommended citation:**
 
-Hitoshi Ishida, *Quantum-Mechanical-Continuation-Using-Renormalization*, Version 0.1 (2026),
+Hitoshi Ishida, *The Distributional Riemann Operator and the Arrow of Time*, Version 0.1 (2026),
 https://github.com/T-O-L-Institute-of-Mathematical-Physic/The-Distributional-Riemann-Operator-and-the-Arrow-of-Time/releases/tag/v0.1
 
 **BibTeX:**
