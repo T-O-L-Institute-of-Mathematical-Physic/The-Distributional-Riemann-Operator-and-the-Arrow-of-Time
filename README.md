@@ -1,10 +1,10 @@
-# Quantum-Mechanical-Continuation-Using-Renormalization
+# The Distributional Riemann Operator and the Arrow of Time
 
 Author: Hitoshi Ishida  
 Affiliation: T.O.L. Institute of Mathematical Physic, Nara, Japan  
-Email: [contact@aaaa.com]  
+Email: [h.ishida@tol-mathphys.co.jp]  
 
-Initial Public Release: [YYYY-MM-DD]  
+Initial Public Release: [2026-11-28]  
 Latest Version: v0.1
 
 
