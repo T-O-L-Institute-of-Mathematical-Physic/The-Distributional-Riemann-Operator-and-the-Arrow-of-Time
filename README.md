@@ -22,7 +22,7 @@ https://github.com/T-O-L-Institute-of-Mathematical-Physic/The-Distributional-Rie
 ```bibtex
 @misc{author2026,
   author  = {Hitoshi Ishida},
-  title   = {{Quantum-Mechanical-Continuation-Using-Renormalization}},
+  title   = {{The-Distributional-Riemann-Operator-and-the-Arrow-of-Time}},
   year    = {2026},
   version = {0.1},
   url     = {https://github.com/T-O-L-Institute-of-Mathematical-Physic/Quantum-Mechanical-Continuation-Using-Renormalization/releases/tag/v0.1}
