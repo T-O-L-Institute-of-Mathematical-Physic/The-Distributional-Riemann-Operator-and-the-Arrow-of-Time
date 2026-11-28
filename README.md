@@ -41,7 +41,7 @@ Furthermore, we also touch upon the remarkable structure in which the fixing of 
 
 §9. The $\Omega_{\lambda}^{(+)}$ Form with the Montel–Vitali Theorem and the Main Theorem (R.H.)
 
-§10. Mathematical Equivalence between (the Non-Hermitian Time Evolution Having an Arrow of Time Directed from Smaller to Larger Values as $\hbar \to 0$) and (the Real Parts of the Nontrivial Zeros of the Riemann Zeta Function Being Equal to $1/2$)
+§10. Mathematical Equivalence between (the Non-Hermitian Time Evolution Having the Arrow of Time Directed from Smaller to Larger Values as $\hbar \to 0$) and (the Real Parts of the Nontrivial Zeros of the Riemann Zeta Function Being Equal to $1/2$)
 
 ## Citation
 
