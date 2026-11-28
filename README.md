@@ -21,6 +21,27 @@ This paper adopts this “particular Hamiltonian that is non-Hermitian in the se
 
 Furthermore, we also touch upon the remarkable structure in which the fixing of the real parts of the nontrivial zeros at 1/2 in the classical limit ℏ → 0 is mathematically equivalent to the fixing of the direction of time evolution of the non-Hermitian dynamical Schrödinger equation essentially employed therein to the direction from smaller to larger values.
 
+## Table of Contents
+
+§1. Introduction
+
+§2. Distributional Riemann Operator
+
+§3. List of Frequently Used Oscillatory Integral Formulas and Definitions
+
+§4. Non-Hermitian Time Evolution with an Infinite Counterterm and Separation of the $AB(-c)$ and Renormalized Terms
+
+§5. Adoption of Adjustment Points $k_j(h)$ and the Interdependence between Local and Global Grids
+
+§6. Superoscillatory Integrals over the Quantum Space $\tilde{\xi}$ (at the Initial Time), and Renormalization of the A-Term and the B-Term
+
+§7. Transformation into the Fractional-Type Difference Delta Function Form after Renormalization
+
+§8. Construction of the D-Fundamental Sequence $\Omega_{\lambda}^{(+)}$ Form by Integration over the Classical Space $\mathbb{R}$ under a Locally Uniform Grid
+
+§9. The $\Omega_{\lambda}^{(+)}$ Form with the Montel–Vitali Theorem and the Main Theorem (R.H.)
+
+§10. Mathematical Equivalence between (the Non-Hermitian Time Evolution Having an Arrow of Time Directed from Smaller to Larger Values as $\hbar \to 0$) and (the Real Parts of the Nontrivial Zeros of the Riemann Zeta Function Being Equal to $1/2$)
 
 ## Citation
 
