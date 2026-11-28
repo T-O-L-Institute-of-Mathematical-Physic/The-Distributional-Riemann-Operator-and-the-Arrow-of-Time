@@ -29,9 +29,9 @@ Furthermore, we also touch upon the remarkable structure in which the fixing of 
 
 §3. List of Frequently Used Oscillatory Integral Formulas and Definitions
 
-§4. Non-Hermitian Time Evolution with an Infinite Counterterm and Separation of the $AB(-c)$ and Renormalized Terms
+§4. Non-Hermitian Time Evolution with an Infinite Counterterm and Separation of the $AB(-C)$ and Renormalized Terms
 
-§5. Adoption of Adjustment Points $k_j(h)$ and the Interdependence between Local and Global Grids
+§5. Adoption of Adjustment Points $r_j(n)$ and the Interdependence between Local and Global Grids
 
 §6. Superoscillatory Integrals over the Quantum Space $\tilde{\xi}$ (at the Initial Time), and Renormalization of the A-Term and the B-Term
 
