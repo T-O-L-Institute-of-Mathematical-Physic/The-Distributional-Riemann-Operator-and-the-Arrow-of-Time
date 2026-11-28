@@ -7,6 +7,20 @@ Email: [h.ishida@tol-mathphys.co.jp]
 Initial Public Release: [2026-11-28]  
 Latest Version: v0.1
 
+## Abstract
+
+A method for fixing the values of the real parts of the nontrivial zeros of the Riemann zeta function along the lines of the Hilbert–Pólya conjecture is still unknown, despite enormous efforts extending over many years.
+
+Judging from the developments on both the mathematical and physical sides over the past thirty-odd years, identifying an appropriate Hermitian operator that satisfies the required conditions in the ordinary sense appears to be an extremely difficult requirement.
+
+In this paper, we focus on a certain special operator that is clearly non-Hermitian in the ordinary sense. This non-Hermitian operator is obtained by appropriately reducing the free two-dimensional dynamical Schrödinger equation on a uniform hyperbolic surface to one dimension in the vicinity of a classical periodic orbit on the same surface.
+
+By a simple argument, it can be seen that this one-dimensional Schrödinger equation becomes Hermitian in the distributional sense when the classical limit ℏ → 0 is taken.
+
+This paper adopts this “particular Hamiltonian that is non-Hermitian in the sense of ordinary functions but becomes Hermitian in the distributional sense” as the Riemann operator, and demonstrates by straightforward calculations that it indeed retains sufficient information to fix the real parts of the nontrivial zeros of the Riemann zeta function at 1/2.
+
+Furthermore, we also touch upon the remarkable structure in which the fixing of the real parts of the nontrivial zeros at 1/2 in the classical limit ℏ → 0 is mathematically equivalent to the fixing of the direction of time evolution of the non-Hermitian dynamical Schrödinger equation essentially employed therein to the direction from smaller to larger values.
+
 
 ## Citation
 
