@@ -13,7 +13,7 @@ A method for fixing the values of the real parts of the nontrivial zeros of the 
 
 Judging from the developments on both the mathematical and physical sides over the past thirty-odd years, identifying an appropriate Hermitian operator that satisfies the required conditions in the ordinary sense appears to be an extremely difficult requirement.
 
-In this paper, we focus on a certain special operator that is clearly non-Hermitian in the ordinary sense. This non-Hermitian operator is obtained by appropriately reducing the free two-dimensional dynamical Schrödinger equation on a uniform hyperbolic surface to one dimension in the vicinity of a classical periodic orbit on the same surface.
+In this paper, we focus on a certain special operator that is clearly non-Hermitian in the ordinary sense. This non-Hermitian operator is obtained by appropriately reducing the free two-dimensional dynamical Schrödinger equation on a one-sheeted hyperboloid to one dimension in the vicinity of a classical periodic orbit on the same surface.
 
 By a simple argument, it can be seen that this one-dimensional Schrödinger equation becomes Hermitian in the distributional sense when the classical limit ℏ → 0 is taken.
 
