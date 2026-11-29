@@ -1,0 +1,2496 @@
+% ======================================================================
+% 1 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\section*{\S 8\quad Construction of the $\Omega_{\lambda}^{(+)}$ Form of the $D$ Basis Sequence by Integration over Classical Space $R$ on a Locally Uniform Grid}
+
+\noindent 8-1)\par
+
+% TODO: Check feedback.md
+In what follows, as pointed out in \S~6, we continue to take $\varepsilon_A(\sigma,\eta,\hbar)$ and $\omega_A(\sigma,\eta,\hbar)$ to be the real-valued functions defined by the following formulas.
+
+\begin{align}
+\bullet\quad \varepsilon_A(\sigma,\eta,\hbar)
+&\mathrel{:\!\equiv} \frac{3}{18}
+-\frac{\ln\!\left(\hbar^{\left|\frac{(B_{\lambda})_0(s)}{G_{\lambda}(s,\hbar)+H_{\lambda}(s,\hbar)}\right|-\frac{3}{18}}-1\right)}{\ln(1/\hbar)}
+\qquad \left(\in (0,3/18)\text{ for }\sigma>1\right)
+\label{eq:s8-p001-e01}\\
+\bullet\quad \omega_A(\sigma,\eta,\hbar)
+&\mathrel{:\!\equiv} \arg\!\left(\frac{-(B_{\lambda})_0}{G_{\lambda}(s,\hbar)+H_{\lambda}(s,\hbar)}\right)-\pi
+\label{eq:s8-p001-e02}\\
+\bullet\quad \varepsilon_B(\sigma,\eta,\hbar)
+&\mathrel{:\!\equiv} \varepsilon_0 \quad \text{(positive real constant)}
+\label{eq:s8-p001-e03}\\
+\bullet\quad \omega_B(\sigma,\eta,\hbar)
+&\mathrel{:\!\equiv} 0 \quad \text{(constant)}
+\label{eq:s8-p001-e04}
+\end{align}
+
+\noindent i) Dominant type $\mathrm{A\,II}$;
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\text{\textcircled{1}}\,(LLL)_{\mathrm{A\,II}\,\mathrm{dom}}\,;\quad
+&\frac{q(\bar r_j,s;\pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\hbar)}\,e^{i\omega_A(\sigma,\eta,\hbar)}\\
+&\quad \int_{X}^{\bar r_j-1/\ln\ln(1/\hbar)} dR\,
+\frac{1}{\bigl(R-[\bar r_j+\hbar^{5/18}]\bigr)\bigl(R-[\bar r_{j+1}+\hbar^{5/18}]\bigr)}
+\end{aligned}
+\label{eq:s8-p001-e05}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\text{\textcircled{2}}\,(LL)_{\mathrm{A\,II}\,\mathrm{dom}}\,;\quad
+&\frac{q(\bar r_j,s;\pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\hbar)}\,e^{i\omega_A(\sigma,\eta,\hbar)}\\
+&\quad \int_{\bar r_j-1/\ln\ln(1/\hbar)}^{\bar r_{j-1}} dR\,
+\frac{1}{\bigl(R-[\bar r_j+\hbar^{5/18}]\bigr)\bigl(R-[\bar r_{j+1}+\hbar^{5/18}]\bigr)}
+\end{aligned}
+\label{eq:s8-p001-e06}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\text{\textcircled{3}}\,(L)_{\mathrm{A\,II}\,\mathrm{dom}}\,;\quad
+&\frac{q(\bar r_j,s;\pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\hbar)}\,e^{i\omega_A(\sigma,\eta,\hbar)}\\
+&\quad \int_{\bar r_{j-1}}^{\bar r_j} dR\,
+\frac{1}{\bigl(R-[\bar r_j+\hbar^{5/18}]\bigr)\bigl(R-[\bar r_{j+1}+\hbar^{5/18}]\bigr)}
+\end{aligned}
+\label{eq:s8-p001-e07}
+\end{equation}
+
+% ======================================================================
+% 2 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\textit{[Figure placeholder 1]}\par
+
+% TODO: Check feedback.md
+\begin{align}
+&=\int_{X+1}^{\infty} dr\,(-e^2)
+  \left\{e^{-(s-1)er}
+  \left[\Pi_{\mathrm{odd}}^{M}(e^{er})e^{-er}
+  -\frac{1}{er}-\frac{1}{s(er)^2}\right]\right\}
+  \notag\\
+&\quad+\int_{2/e}^{X+1} dr\,(-e^2)
+  \left\{e^{-(s-1)er}
+  \left[\Pi_{\mathrm{odd}}^{M}(e^{er})e^{-er}
+  -\frac{1}{er}-\frac{1}{s(er)^2}\right]\cdot\theta(r-X)\right\}
+  \label{eq:s8-p002-e01}
+\end{align}
+
+\begin{manuscriptparen}[0.94\linewidth]
+It is precisely the first term that agrees completely with
+$-\left(\frac{e}{s}\right)\sum_p\operatorname{arctanh}(p^{-s})$
+(from which the logarithmic singularity at $s=1$ has been cut out)
+plus something holomorphic for $s\ne 0$.
+\end{manuscriptparen}
+
+% TODO: Check feedback.md
+\begin{align}
+&=-\frac{e}{s}\,
+\textcolor{blue}{\underbrace{\textcolor{black}{%
+  \left[\sum_p\operatorname{arctanh}(p^{-s})
+  -E_1\bigl((s-1)e(X+1)\bigr)\right]}}_{%
+  \parbox[t]{0.63\linewidth}{\raggedright\small
+  The singularities that arise at $s=1$: every one of the forms
+  $\ln(s-1)$ and $(s-1)^k\ln(s-1)$ ($k=1,2,3,\ldots$)
+  cancels out completely.}}}
+  \notag\\
+&\quad+\left[\mathcal{N}(s),\quad\text{holomorphic for }s\ne 0\right]
+  \label{eq:s8-p002-e02}
+\end{align}
+
+\begin{manuscriptparen}[0.94\linewidth]
+Where
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\mathcal{N}(s)&:=+e^2\int_{0}^{X+1} dr\, e^{-s(er)}\Pi_{\mathrm{odd}}^{M}(e^{er})
+  +\frac{e^2}{s(X+1)}e^{-(s-1)e\cdot(X+1)}\\
+&\quad+\int_{2/e}^{X+1} dr\,(-e^2)
+  \left\{e^{-(s-1)er}
+  \left[\Pi_{\mathrm{odd}}^{M}(e^{er})e^{-er}
+  -\frac{1}{er}-\frac{1}{s(er)^2}\right]\cdot\theta(r-X)\right\}.
+\end{aligned}
+\label{eq:s8-p002-e03}
+\end{equation}
+\end{manuscriptparen}
+
+% TODO: Check feedback.md
+i.e.,
+\begin{equation}
+\begin{aligned}
+&\ManuscriptMathWave{(B_X)_0(s)=-\frac{e}{s}\left[
+  \sum_p\operatorname{arctanh}(p^{-s})-E_1\bigl((s-1)e(X+1)\bigr)\right]}\\
+&\hspace{0.38\linewidth}\ManuscriptMathWave{{}+\left[\mathcal{N}(s),\quad
+  \text{holomorphic for }s\ne 0\right]}
+\end{aligned}
+\label{eq:s8-old-28-1}
+\end{equation}
+
+% ======================================================================
+% 3 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\text{\textcircled{4}}\,(\mathrm{ML})_{A\mathrm{II}}\,\mathrm{dom}\ ;\quad
+&\frac{f(\bar r_j,s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\lambda)}\,e^{i\omega_A(\sigma,\eta,k)} \\
+&\quad\int\limits_{r_j}^{(\bar r_j+\bar r_{j+1})/2} dR\,
+\frac{1}{\left(R-\left[\bar r_j-\ManuscriptMathWave{k^{5/18-\varepsilon_A}}\right]\right)
+\left(R-\left[\bar r_{j+1}+k^{5/18}\right]\right)}
+\end{aligned}
+\label{eq:s8-p003-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\text{\textcircled{5}}\,(\mathrm{MR})_{A\mathrm{II}}\,\mathrm{dom}\ ;\quad
+&\frac{f(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\lambda)}\,e^{i\omega_A(\sigma,\eta,k)} \\
+&\quad\int\limits_{(\bar r_j+\bar r_{j+1})/2}^{\bar r_{j+1}} dR\,
+\frac{1}{\left(R-\left[\bar r_j-\ManuscriptMathWave{k^{5/18-\varepsilon_A}}\right]\right)
+\left(R-\left[\bar r_{j+1}+k^{5/18}\right]\right)}
+\end{aligned}
+\label{eq:s8-p003-e02}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\text{\textcircled{6}}\,(\mathrm{R})_{\mathrm{II}}\,\mathrm{dom}\ ;\quad
+&\frac{f(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\lambda)}\,e^{i\omega_A(\sigma,\eta,k)} \\
+&\quad\int\limits_{\bar r_{j+1}}^{\bar r_{j+2}} dR\,
+\frac{1}{\left(R-\left[\bar r_j-k^{5/18}\right]\right)
+\left(R-\left[\bar r_{j+1}-\ManuscriptMathWave{k^{5/18-\varepsilon_A}}\right]\right)}
+\end{aligned}
+\label{eq:s8-p003-e03}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\text{\textcircled{7}}\,(\mathrm{RR})_{\mathrm{II}}\,\mathrm{dom}\ ;\quad
+&\frac{f(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\lambda)}\,e^{i\omega_A(\sigma,\eta,k)} \\
+&\quad\int\limits_{\bar r_{j+2}}^{\bar r_{j+1}+1/\ln\ln(1/\lambda)} dR\,
+\frac{1}{\left(R-\left[\bar r_j-k^{5/18}\right]\right)
+\left(R-\left[\bar r_{j+1}-k^{5/18}\right]\right)}
+\end{aligned}
+\label{eq:s8-p003-e04}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\text{\textcircled{8}}\,(\mathrm{RRR})_{\mathrm{II}}\,\mathrm{dom}\quad
+&\frac{f(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\lambda)}\,e^{i\omega_A(\sigma,\eta,k)} \\
+&\quad\int\limits_{\bar r_{j+1}+1/\ln\ln(1/\lambda)}^{\text{[unreadable]}_j\left(\approx\left(\frac{2e}{e+1}\right)\bar r_j\right)} dR\,
+\frac{1}{\left(R-\left[\bar r_j-k^{5/18}\right]\right)
+\left(R-\left[\bar r_{j+1}-k^{5/18}\right]\right)}
+\end{aligned}
+\label{eq:s8-p003-e05}
+\end{equation}
+
+% ======================================================================
+% 4 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent ii) Err $A\,\mathrm{II}$ type;
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{1}}\quad (LLL)_{A\mathrm{II}}\,\mathrm{err}\;;\quad
+\frac{f(\bar{r}_j,s;\Pi^{M}_{\mathrm{odd}})}{\varepsilon_0\ln(1/\hbar)}\,e^{i\omega_A(\sigma,\eta,\hbar)}
+\\
+&\qquad \int\limits_{X}^{\bar{r}_j-1/\ln\ln(1/\hbar)} dR\,
+\frac{R-\bar{r}_j}{\bigl(R-[\bar{r}_j+\hbar^{5/\beta}]\bigr)\bigl(R-[\bar{r}_{j+1}+\hbar^{5/\beta}]\bigr)}
+\end{aligned}
+\label{eq:s8-p004-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{2}}\quad (LL)_{A\mathrm{II}}\,\mathrm{err}\;;\quad
+\frac{f(\bar{r}_j,s;\Pi^{M}_{\mathrm{odd}})}{\varepsilon_0\ln(1/\hbar)}\,e^{i\omega_A(\sigma,\eta,\hbar)}
+\\
+&\qquad \int\limits_{\bar{r}_j-1/\ln\ln(1/\hbar)}^{\bar{r}_{j-1}} dR\,
+\frac{R-\bar{r}_j}{\bigl(R-[\bar{r}_j+\hbar^{5/\beta}]\bigr)\bigl(R-[\bar{r}_{j+1}+\hbar^{5/\beta}]\bigr)}
+\end{aligned}
+\label{eq:s8-p004-e02}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{3}}\quad (L)_{A\mathrm{II}}\,\mathrm{err}\;;\quad
+\frac{f(\bar{r}_j,s;\Pi^{M}_{\mathrm{odd}})}{\varepsilon_0\ln(1/\hbar)}\,e^{i\omega_A(\sigma,\eta,\hbar)}
+\\
+&\qquad \int\limits_{\bar{r}_{j-1}}^{\bar{r}_j} dR\,
+\frac{R-\bar{r}_j}{\bigl(R-[\bar{r}_j+\hbar^{5/\beta}]\bigr)\bigl(R-[\bar{r}_{j+1}+\hbar^{5/\beta}]\bigr)}
+\end{aligned}
+\label{eq:s8-p004-e03}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{4}}\quad (ML)_{A\mathrm{II}}\,\mathrm{err}\;;\quad
+\frac{f(\bar{r}_j,s;\Pi^{M}_{\mathrm{odd}})}{\varepsilon_0\ln(1/\hbar)}\,e^{i\omega_A(\sigma,\eta,\hbar)}
+\\
+&\qquad \int\limits_{r_j}^{(\bar{r}_j+\bar{r}_{j+1})/2} dR\,
+\frac{1}{\bigl(R-[\bar{r}_j+\ManuscriptMathWave{\hbar^{5/\beta-\varepsilon_A}}]\bigr)\bigl(R-[\bar{r}_{j+1}+\hbar^{5/\beta}]\bigr)}
+\end{aligned}
+\label{eq:s8-p004-e04}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{5}}\quad (MR)_{A\mathrm{II}}\,\mathrm{err}\;;\quad
+\frac{f(\bar{r}_{j+1},s;\Pi^{M}_{\mathrm{odd}})}{\varepsilon_0\ln(1/\hbar)}\,e^{i\omega_A(\sigma,\eta,\hbar)}
+\\
+&\qquad \int\limits_{(\bar{r}_j+\bar{r}_{j+1})/2}^{\bar{r}_{j+1}} dR\,
+\frac{1}{\bigl(R-[\bar{r}_j-\ManuscriptMathWave{\hbar^{5/\beta-\varepsilon_A}}]\bigr)\bigl(R-[\bar{r}_{j+1}+\hbar^{5/\beta}]\bigr)}
+\end{aligned}
+\label{eq:s8-p004-e05}
+\end{equation}
+
+% ======================================================================
+% 5 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{6}}\,(R)_{A\mathrm{II}\,\mathrm{err}}\ ;\quad
+\frac{f\bigl(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M}\bigr)}{\varepsilon_0\ln(1/k_2)}
+ e^{i\omega_A(\sigma,\eta,\bar k)}
+\\
+&\qquad \int_{\bar r_{j+1}}^{\bar r_{j+2}} dR\,
+\frac{1}{\bigl(R-[\bar r_j-\bar k^{5/18}]\bigr)
+\bigl(R-[\bar r_{j+1}-\ManuscriptMathWave{\bar k^{5/18}-\varepsilon_A}]\bigr)}
+\end{aligned}
+\label{eq:s8-p005-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{7}}\,(RR)_{A\mathrm{II}\,\mathrm{err}}\ :\quad
+\frac{f\bigl(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M}\bigr)}{\varepsilon_0\ln(1/k_2)}
+ e^{i\omega_A(\sigma,\eta,\bar k)}
+\\
+&\qquad \int_{\bar r_{j+2}}^{\bar r_{j+1}+1/\ln\ln(1/k_2)} dR\,
+\frac{1}{\bigl(R-[\bar r_j-\bar k^{5/18}]\bigr)
+\bigl(R-[\bar r_{j+1}-\bar k^{5/18}]\bigr)}
+\end{aligned}
+\label{eq:s8-p005-e02}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{8}}\,(RRR)_{A\mathrm{II}\,\mathrm{err}}\ ;\quad
+\frac{f\bigl(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M}\bigr)}{\varepsilon_0\ln(1/k_2)}
+ e^{i\omega_A(\sigma,\eta,\bar k)}
+\\
+&\qquad \int_{\bar r_{j+1}+1/\ln\ln(1/k_2)}^{\text{[unreadable]}_j\,\bigl(\approx(\frac{2e}{e+1})\bar r_j\bigr)} dR\,
+\frac{1}{\bigl(R-[\bar r_j-\bar k^{5/18}]\bigr)
+\bigl(R-[\bar r_{j+1}-\bar k^{5/18}]\bigr)}
+\end{aligned}
+\label{eq:s8-p005-e03}
+\end{equation}
+
+\bigskip
+\noindent (iii) Dominant $A\,\mathrm{I}$ type;
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{1}}\,(LLL)_{A\mathrm{I}\,\mathrm{dom}}\ ;\quad
+\frac{f\bigl(\bar r_j,s;\Pi_{\mathrm{odd}}^{M}\bigr)}{\varepsilon_0\ln(1/k_2)}
+ e^{i\omega_A(\sigma,\eta,\bar k)}
+\\
+&\qquad \int_X^{\bar r_j-1/\ln\ln(1/k_2)} dR\,
+\frac{1}{R-[\bar r_{j+1}+\bar k^{5/18}]}
+\end{aligned}
+\label{eq:s8-p005-e04}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{2}}\,(LL)_{A\mathrm{I}\,\mathrm{dom}}\ ;\quad
+\frac{f\bigl(\bar r_j,s;\Pi_{\mathrm{odd}}^{M}\bigr)}{\varepsilon_0\ln(1/k_2)}
+ e^{i\omega_A(\sigma,\eta,\bar k)}
+\\
+&\qquad \int_{\bar r_j-1/\ln\ln(1/k_2)}^{\bar r_{j-1}} dR\,
+\frac{1}{R-[\bar r_{j+1}+\bar k^{5/18}]}
+\end{aligned}
+\label{eq:s8-p005-e05}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{3}}\,(L)_{A\mathrm{I}\,\mathrm{dom}}\ ;\quad
+\frac{f\bigl(\bar r_j,s;\Pi_{\mathrm{odd}}^{M}\bigr)}{\varepsilon_0\ln(1/k_2)}
+ e^{i\omega_A(\sigma,\eta,\bar k)}
+\\
+&\qquad \int_{\bar r_{j-1}}^{\bar r_j} dR\,
+\frac{1}{R-[\bar r_{j+1}+\bar k^{5/18}]}
+\end{aligned}
+\label{eq:s8-p005-e06}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{4}}\,(ML)_{A\mathrm{I}\,\mathrm{dom}}\ ;\quad
+\frac{f\bigl(\bar r_j,s;\Pi_{\mathrm{odd}}^{M}\bigr)}{\varepsilon_0\ln(1/k_2)}
+ e^{i\omega_A(\sigma,\eta,\bar k)}
+\\
+&\qquad \int_{\bar r_j}^{(\bar r_j+\bar r_{j+1})/2} dR\,
+\frac{1}{R-[\bar r_{j+1}+\bar k^{5/18}]}
+\end{aligned}
+\label{eq:s8-p005-e07}
+\end{equation}
+
+% ======================================================================
+% 6 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\text{\textcircled{5}}\;(\mathrm{MR})_{\mathrm{AI\,dom}}\;;\quad
+\frac{f(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\hbar)}
+ e^{i\omega_A(\sigma,\eta,\hbar)}
+\int\limits_{(\bar r_j+\bar r_{j+1})/2}^{\bar r_{j+1}}\!\mathrm{d}R\,
+\frac{1}{R-[\bar r_{j+1}+\hbar^{5/8}]}
+\label{eq:s8-p006-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\text{\textcircled{6}}\;(\mathrm{R})_{\mathrm{AI\,dom}}\;;\quad
+\frac{f(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\hbar)}
+ e^{i\omega_A(\sigma,\eta,\hbar)}
+\int\limits_{\bar r_{j+1}}^{\bar r_{j+2}}\!\mathrm{d}R\,
+\frac{1}{R-[\bar r_{j+1}-\ManuscriptMathWave{\hbar^{5/8-\varepsilon_A}}]}
+\label{eq:s8-p006-e02}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\text{\textcircled{7}}\;(\mathrm{RR})_{\mathrm{AI\,dom}}\;;\quad
+\frac{f(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\hbar)}
+ e^{i\omega_A(\sigma,\eta,\hbar)}
+\int\limits_{\bar r_{j+2}}^{\bar r_{j+1}+1/\ln\ln(1/\hbar)}\!\mathrm{d}R\,
+\frac{1}{R-[\bar r_{j+1}-\hbar^{5/8}]}
+\label{eq:s8-p006-e03}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\text{\textcircled{8}}\;(\mathrm{RRR})_{\mathrm{AI\,dom}}\;;\quad
+&\frac{f(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\hbar)}
+ e^{i\omega_A(\sigma,\eta,\hbar)}\,{}\\
+&\quad\int\limits_{\bar r_{j+1}+1/\ln\ln(1/\hbar)}^{\text{[unreadable]}_j\,\left(\approx\left(\frac{1+e}{2}\right)\bar r_j\right)}\!\mathrm{d}R\,
+\frac{1}{R-[\bar r_{j+1}-\hbar^{5/8}]}
+\end{aligned}
+\label{eq:s8-p006-e04}
+\end{equation}
+
+\medskip
+\noindent iv) Err AI type;
+
+% TODO: Check feedback.md
+\begin{equation}
+\text{\textcircled{1}}\;(\mathrm{LLL})_{\mathrm{AI\,err}}\;;\quad
+\frac{f(\bar r_j,s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\hbar)}
+ e^{i\omega_A(\sigma,\eta,\hbar)}
+\int\limits_X^{\bar r_j-1/\ln\ln(1/\hbar)}\!\mathrm{d}R\,
+\frac{R-\bar r_j}{R-[\bar r_{j+1}+\hbar^{5/8}]}
+\label{eq:s8-p006-e05}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\text{\textcircled{2}}\;(\mathrm{LL})_{\mathrm{AI\,err}}\;;\quad
+\frac{f(\bar r_j,s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\hbar)}
+ e^{i\omega_A(\sigma,\eta,\hbar)}
+\int\limits_{\bar r_j-1/\ln\ln(1/\hbar)}^{\bar r_{j-1}}\!\mathrm{d}R\,
+\frac{R-\bar r_j}{R-[\bar r_{j+1}+\hbar^{5/8}]}
+\label{eq:s8-p006-e06}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\text{\textcircled{3}}\;(\mathrm{L})_{\mathrm{AI\,err}}\;;\quad
+\frac{f(\bar r_j,s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\hbar)}
+ e^{i\omega_A(\sigma,\eta,\hbar)}
+\int\limits_{\bar r_{j-2}}^{\bar r_j}\!\mathrm{d}R\,
+\frac{R-\bar r_j}{R-[\bar r_{j+1}+\hbar^{5/8}]}
+\label{eq:s8-p006-e07}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\text{\textcircled{4}}\;(\mathrm{ML})_{\mathrm{AI\,err}}\;;\quad
+\frac{f(\bar r_j,s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/\hbar)}
+ e^{i\omega_A(\sigma,\eta,\hbar)}
+\int\limits_{\bar r_j}^{(\bar r_j+\bar r_{j+1})/2}\!\mathrm{d}R\,
+\frac{R-\bar r_j}{R-[\bar r_{j+1}+\hbar^{5/8}]}
+\label{eq:s8-p006-e08}
+\end{equation}
+
+% ======================================================================
+% 7 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{align}
+\text{\textcircled{\scriptsize 5}}\quad (\mathrm{MR})\,\mathrm{A\,I\,err}
+&\;;\quad
+\frac{f(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/k)}
+ e^{i\omega_A(\sigma,\eta,k)}
+ \int\limits_{(\bar r_j+\bar r_{j+1})/2}^{\bar r_{j+1}} dR\,
+ \frac{R-\bar r_j}{R-[\bar r_{j+1}+k^{5/8}]}
+\label{eq:s8-p007-e01}\\
+\text{\textcircled{\scriptsize 6}}\quad (\mathrm{R})\,\mathrm{A\,I\,err}
+&\;;\quad
+\frac{f(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/k)}
+ e^{i\omega_A(\sigma,\eta,k)}
+ \int\limits_{\bar r_{j+1}}^{\bar r_{j+2}} dR\,
+ \frac{R-\bar r_j}{R-[\bar r_{j+1}\ManuscriptMathWave{{}-k^{5/8}-\varepsilon_A}]}
+\label{eq:s8-p007-e02}\\
+\text{\textcircled{\scriptsize 7}}\quad (\mathrm{RR})\,\mathrm{A\,I\,err}
+&\;;\quad
+\frac{f(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/k)}
+ e^{i\omega_A(\sigma,\eta,k)}
+ \int\limits_{\bar r_{j+2}}^{\bar r_{j+1}+1/\ln\ln(1/k)} dR\,
+ \frac{R-\bar r_j}{R-[\bar r_{j+1}-k^{5/8}]}
+\label{eq:s8-p007-e03}\\
+% TODO: Check feedback.md
+\text{\textcircled{\scriptsize 8}}\quad (\mathrm{RRR})\,\mathrm{A\,I\,err}
+&\;;\quad
+\frac{f(\bar r_{j+1},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_0\ln(1/k)}
+ e^{i\omega_A(\sigma,\eta,k)}
+ \int\limits_{\bar r_{j+1}+1/\ln\ln(1/k)}^{\text{[unreadable]}_j\bigl(\simeq(\frac{1+e}{2})\bar r_j\bigr)} dR\,
+ \frac{R-\bar r_j}{R-[\bar r_{j+1}-k^{5/8}]}
+\label{eq:s8-p007-e04}
+\end{align}
+
+Let us calculate $i)$ through $iv)$.
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\Omega_\lambda(\sigma,\eta,k)
+&:\!\equiv \biggl\{ (\mathrm{LLL})\,\mathrm{A\,II\,dom}
+ + (\mathrm{LL})\,\mathrm{A\,II\,dom}
+ + (\mathrm{L})\,\mathrm{A\,II\,dom}\\
+&\quad {}+ (\mathrm{ML})\,\mathrm{A\,II\,dom}
+ + (\mathrm{MR})\,\mathrm{A\,II\,dom}
+ + (\mathrm{R})\,\mathrm{A\,II\,dom}
+ + (\mathrm{RR})\,\mathrm{A\,II\,dom}\\
+&\quad {}+ (\mathrm{RRR})\,\mathrm{A\,II\,dom}\biggr\}\\
+&\quad {}+ \biggl\{ (\mathrm{LLL})\,\mathrm{A\,I\,dom}
+ + (\mathrm{LL})\,\mathrm{A\,I\,dom}
+ + (\mathrm{L})\,\mathrm{A\,I\,dom}\\
+&\quad {}+ (\mathrm{ML})\,\mathrm{A\,I\,dom}
+ + (\mathrm{MR})\,\mathrm{A\,I\,dom}
+ + (\mathrm{R})\,\mathrm{A\,I\,dom}
+ + (\mathrm{RR})\,\mathrm{A\,I\,dom}\\
+&\quad {}+ (\mathrm{RRR})\,\mathrm{A\,I\,dom}\biggr\}\\
+&\quad {}+ \biggl\{\bigl(\mathrm{A\,II\,err}\ \text{total}\bigr)
+ + \bigl(\mathrm{A\,I\,err}\ \text{total}\bigr)\biggr\}
+\end{aligned}
+\label{eq:s8-p007-e05}
+\end{equation}
+
+% ======================================================================
+% 8 page
+% ======================================================================
+
+\begingroup
+\newcommand{\SecEightPageEightStroke}[2]{%
+  \begingroup
+  \setbox0=\hbox{$\displaystyle #2$}%
+  \rlap{\raisebox{-\dp0}[0pt][0pt]{\textcolor{#1}{%
+    \resizebox{\wd0}{\dimexpr\ht0+\dp0\relax}{\rotatebox{45}{\rule{12pt}{0.45pt}}}}}}%
+  \box0\endgroup}
+\newcommand{\SecEightPageEightZero}[1]{%
+  \SecEightPageEightStroke{green!65!black}{#1}%
+  \mathord{\raisebox{12pt}[0pt][0pt]{\textcolor{green!65!black}{$\scriptstyle(\to 0)$}}}}
+\newcommand{\SecEightPageEightCircle}[1]{%
+  \begingroup
+  \setbox0=\hbox{$\displaystyle #1$}%
+  \rlap{\kern-3pt\raisebox{\dimexpr-\dp0-3pt\relax}[0pt][0pt]{\textcolor{red}{%
+    \resizebox{\dimexpr\wd0+6pt\relax}{\dimexpr\ht0+\dp0+6pt\relax}{%
+      \setlength{\unitlength}{1pt}%
+      \begin{picture}(31,31)\put(15.5,15.5){\circle{30}}\end{picture}}}}}%
+  \rlap{\kern.5\wd0\raisebox{\dimexpr-\dp0-3pt\relax}[0pt][0pt]{\textcolor{red}{%
+    \setlength{\unitlength}{1pt}%
+    \begin{picture}(0,0)\put(0,0){\vector(0,-1){36}}\end{picture}}}}%
+  \box0\endgroup}
+\newcommand{\SecEightPageEightBluePair}[2]{%
+  \begingroup
+  \setbox0=\hbox{$\displaystyle #1{}-{}$}%
+  \rlap{\kern-2pt\raisebox{-29pt}[0pt][0pt]{\textcolor{blue}{%
+    \rule{\dimexpr\wd0+3pt\relax}{0.45pt}}}}%
+  \rlap{\kern-2pt\raisebox{-29pt}[0pt][0pt]{\textcolor{blue}{%
+    \setlength{\unitlength}{1pt}%
+    \begin{picture}(0,0)\put(0,0){\vector(0,1){92}}\end{picture}}}}%
+  #1-\rlap{\raisebox{-29pt}[0pt][0pt]{\textcolor{blue}{%
+    \setlength{\unitlength}{1pt}%
+    \begin{picture}(0,0)\put(1,0){\vector(0,1){14}}\end{picture}}}}%
+  \SecEightPageEightStroke{blue}{#2}%
+  \endgroup}
+% TODO: Check feedback.md
+\begin{equation}
+\begin{adjustbox}{max width=0.91\linewidth}
+$\displaystyle
+\begin{aligned}
+&=\frac{g\bigl(F_j,s;\Pi_{\mathrm{odd}}^{M}\bigr)}{\mathcal{E}_0}\,
+  e^{i\omega(\sigma,\eta)}\times\\[0.4em]
+&\quad\left\{
+\begin{aligned}
+&\left[
+  \SecEightPageEightZero{\left(
+    \frac{\begin{gathered}
+      \ln\bigl\{1+\ln\ln(1/t)\cdot(t^{2/18}+t^{5/18})\bigr\}\\
+      {}-\ln\bigl\{1+\ln\ln(1/t)\cdot t^{5/18}\bigr\}
+    \end{gathered}}{t^{2/18}\cdot\ln(1/t)}
+  \right)}
+  -\SecEightPageEightZero{\left(
+    \frac{\ln\left\{1+\dfrac{t^{2/18}}{\underset{(23e-22e)}{\ManuscriptMathWave{(F_j-22e)}}+t^{3/18}}\right\}}
+         {t^{2/18}\cdot\ln(1/t)}
+  \right)}
+\right]_{(\mathrm{LLL})\mathrm{A\,II\,dom}}\\[0.4em]
+&+\left[
+  \begin{aligned}
+  &\SecEightPageEightStroke{blue}{\left(\frac{\ln 2}{t^{2/18}\cdot\ln(1/t)}\right)}
+   -\SecEightPageEightZero{\left(\frac{\ln(1+t^{3/18})}{t^{2/18}\cdot\ln(1/t)}\right)}\\
+  &\quad-\SecEightPageEightZero{\left(
+     \frac{\ln\bigl\{1+\ln\ln(1/t)\cdot(t^{2/18}+t^{5/18})\bigr\}}
+          {t^{2/18}\cdot\ln(1/t)}
+   \right)}
+   +\SecEightPageEightZero{\left(
+     \frac{\ln\bigl\{1+\ln\ln(1/t)\cdot t^{5/18}\bigr\}}
+          {t^{2/18}\cdot\ln(1/t)}
+   \right)}
+  \end{aligned}
+\right]_{(\mathrm{LL})\mathrm{A\,II\,dom}}\\[0.4em]
+&+\left[
+  \SecEightPageEightBluePair
+    {\SecEightPageEightCircle{\left(\frac{3/18}{t^{2/18}}\right)}}
+    {\left(\frac{\ln 2}{t^{2/18}\cdot\ln(1/t)}\right)}
+  -\SecEightPageEightZero{\left(
+    \frac{\ln\bigl(1+\tfrac{1}{2}t^{3/18}\bigr)}{t^{2/18}\cdot\ln(1/t)}
+  \right)}
+\right]_{(\mathrm{L})\mathrm{A\,II\,dom}}
+\end{aligned}\right.
+\end{aligned}$
+\end{adjustbox}
+\label{eq:s8-p008-e01}
+\end{equation}
+\par\vspace{2.5\baselineskip}
+\endgroup
+
+% ======================================================================
+% 9 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begingroup
+% Local overlays for the handwritten diagonal strokes and red enclosures.
+\newcommand{\sEightPageNineMark}[2]{%
+  \begingroup
+  \setbox0=\hbox{$\displaystyle #2$}%
+  \ooalign{\copy0\cr
+    \hidewidth
+    \ifnum#1=2\relax
+      \raisebox{\dimexpr-\dp0-6pt\relax}[0pt][0pt]{%
+        \textcolor{red}{\resizebox{\dimexpr\wd0+12pt\relax}{\dimexpr\ht0+\dp0+12pt\relax}{\raisebox{\depth}{$\bigcirc$}}}}%
+    \else
+      \raisebox{\dimexpr-\dp0-3pt\relax}[0pt][0pt]{%
+        \ifnum#1=0\relax\color{blue}\else\color{green!60!black}\fi
+        \resizebox{\dimexpr\wd0+9pt\relax}{\dimexpr\ht0+\dp0+6pt\relax}{\rotatebox{45}{\rule{12pt}{0.28pt}}}}%
+    \fi
+    \hidewidth\cr}%
+  \endgroup
+}
+% The left red connector runs from the circled -3/18 numerator up to this mark.
+\noindent\hspace*{0.15\linewidth}\textcolor{red}{!}\par
+% The right red connector joins the two circled logarithms.
+% Blue vertical strokes link the struck logarithms in the middle and lower brackets.
+% A separate blue line at the left rises, arches over the red connector,
+% and has an upward arrow pointing toward the struck logarithm in the upper bracket.
+\begin{equation}
+\begin{aligned}
+&{}+\left[
+  -\sEightPageNineMark{0}{\frac{\ln 2}{\bar{k}^{2/18}\ln(1/k)}}
+  +\overset{\textcolor{green!60!black}{(\to 0)}}{
+    \sEightPageNineMark{1}{\frac{\ln\!\left(\dfrac{1+2\bar{k}^{3/18}}{1+\bar{k}^{3/18}}\right)}{\bar{k}^{2/18}\ln(1/k)}}}
+  \mathbin{\sEightPageNineMark{2}{-\frac{\ln\!\left(1+\tfrac12\bar{k}^{\varepsilon_A-3/18}\right)}{\bar{k}^{2/18}\ln(1/k)}}}
+\right]_{(ML)\mathrm{IIA\,dom}}\Biggr\}
+\\[2pt]
+&{}+\frac{g\!\left(\bar{k}_{Ut'},S;\Pi^{M}_{\mathrm{odd}}\right)}{\varepsilon_0}\times
+\\[2pt]
+&\left\{\left[
+\begin{aligned}
+&\sEightPageNineMark{2}{\frac{-3/18}{\bar{k}^{2/18}}}
+ +\sEightPageNineMark{0}{\frac{\ln 2}{\bar{k}^{2/18}\cdot\ln(1/k)}}
+ -\overset{\textcolor{green!60!black}{(\to 0)}}{
+   \sEightPageNineMark{1}{\frac{\ln\!\left(1+2\bar{k}^{3/18}\right)}{\bar{k}^{2/18}\cdot\ln(1/k)}}}
+\\[4pt]
+&\quad-\sEightPageNineMark{0}{\frac{\ln\!\left(1+\bar{k}^{\varepsilon_A-3/18}\right)}{\bar{k}^{2/18}\cdot\ln(1/k)}}
+ \mathbin{\sEightPageNineMark{2}{+\frac{\ln\!\left(1+\tfrac12\bar{k}^{\varepsilon_A-3/18}\right)}{\bar{k}^{2/18}\ln(1/k)}}}
+\end{aligned}
+\right]_{(MR)\mathrm{AII\,dom}}\right.
+\\[2pt]
+&\quad{}+\left[
+ \sEightPageNineMark{0}{\frac{\ln\!\left(1+\bar{k}^{\varepsilon_A-3/18}\right)}{\bar{k}^{2/18}\cdot\ln(1/k)}}
+ -\sEightPageNineMark{0}{\frac{\ln 2}{\bar{k}^{2/18}\cdot\ln(1/k)}}
+ +\overset{\textcolor{green!60!black}{(\to 0)}}{
+   \sEightPageNineMark{1}{\frac{\ln\!\left(\dfrac{1+\bar{k}^{3/18}}{1+\tfrac12\bar{k}^{-3/18}}\right)}{\bar{k}^{2/18}\cdot\ln(1/k)}}}
+\right]_{(R)\mathrm{AI\,dom}}
+\end{aligned}
+\label{eq:s8-p009-e01}
+\end{equation}
+\endgroup
+
+% ======================================================================
+% 10 page
+% ======================================================================
+
+\begingroup
+\newcommand{\sEightPageTenStrike}[2]{\mathord{\begingroup
+  \setbox0=\hbox{$\displaystyle #2$}%
+  \rlap{\copy0}%
+  \raisebox{-\dp0}[\ht0][\dp0]{\resizebox{\wd0}{\dimexpr\ht0+\dp0\relax}{\textcolor{#1}{\rotatebox{45}{\rule{4em}{0.55pt}}}}}%
+\endgroup}}
+\newcommand{\sEightPageTenLimit}[1]{\sEightPageTenStrike{green!70!black}{#1}^{\textcolor{green!70!black}{(\to 0)}}}
+\newcommand{\sEightPageTenBox}[1]{\begingroup\setlength{\fboxsep}{1pt}\fcolorbox{blue}{white}{$\displaystyle #1$}\endgroup}
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\left.
+\begin{aligned}
+&{}+\left[
+\begin{aligned}
+&\overset{\textcolor{blue}{\downarrow}}{\sEightPageTenStrike{blue}{\frac{\ln 2}{k^{2/18}\cdot\ln(1/k)}}}
++\sEightPageTenLimit{\frac{\ln\left(\dfrac{1+k^{5/18}\ln\ln(1/k)}{1+[k^{2/18}+k^{5/18}]\ln\ln(1/k)}\right)}{k^{2/18}\ln(1/k)}}\\
+&\quad-\sEightPageTenLimit{\frac{\ln\left(\dfrac{1+k^{3/18}}{1+\frac{1}{2}k^{3/18}}\right)}{k^{2/18}\cdot\ln(1/k)}}
+\end{aligned}
+\right]_{(RR)\mathrm{AII}\,\mathrm{dom}}\\[0.5em]
+&{}+\left[
+\begin{aligned}
+&\underset{\textcolor{blue}{\searrow\;\simeq\left(\frac{s-1}{2}\right)\bar r_j}}{\sEightPageTenLimit{\frac{\ln\left(1-\dfrac{k^{2/18}}{\sEightPageTenBox{(s_j^*\bar r_j)}+k^{5/18}}\right)}{k^{2/18}\cdot\ln(1/k)}}}
+-\sEightPageTenLimit{\frac{\ln\left(1+k^{5/18}\cdot\ln\ln(1/k)\right)}{k^{2/18}\ln(1/k)}}\\[0.4em]
+&\quad+\sEightPageTenLimit{\frac{\ln\left(1+\{k^{2/18}+k^{5/18}\}\ln\ln(1/k)\right)}{k^{2/18}\ln(1/k)}}
+\end{aligned}
+\right]_{\substack{(RRR)\mathrm{AI}\\\mathrm{dom}}}
+\end{aligned}
+\right\}\\[0.6em]
+% TODO: Check feedback.md
+&{}+\frac{h\left(\bar r_j,S;\Pi_{\mathrm{odd}}^{M}\right)}{\varepsilon_0}\,e^{i\omega(\sigma,h)}\times\\[0.5em]
+&\left\{\left[
+\begin{aligned}
+&{}-\sEightPageTenLimit{\frac{\ln\ln\ln(1/k)}{\ln(1/k)}}
++\sEightPageTenLimit{\frac{\ln\left(1+\ln\ln(1/k)(k^{2/18}+k^{5/18})\right)}{\ln(1/k)}}\\[0.4em]
+&{}-\sEightPageTenLimit{\frac{\ln\left(\bar r_j\cdot 22e\right)}{\ln(1/k)}}
+-\sEightPageTenLimit{\frac{\ln\left(1+\dfrac{k^{5/18}}{\bar r_j\cdot 22e}\right)}{\ln(1/k)}}
+\end{aligned}
+\right]_{(LLL)\mathrm{AI}\,\mathrm{dom}}\right.
+\end{aligned}
+\label{eq:s8-p010-e01}
+\end{equation}
+\endgroup
+
+% ======================================================================
+% 11 page
+% ======================================================================
+
+\begingroup
+% Colored strokes are manuscript annotations on the terms, not mathematical operators.
+\newcommand{\sEightPElevenSlash}[2]{%
+  \begingroup
+  \setbox0=\hbox{$\displaystyle #2$}%
+  \ooalign{\hfil\smash{\makebox[0pt]{% 
+    $\vcenter{\hbox{\resizebox{\dimexpr\wd0+3pt\relax}{\dimexpr\ht0+\dp0+2pt\relax}{%
+      \textcolor{#1}{\rotatebox[origin=c]{45}{\rule{12pt}{0.65pt}}}}}}$% 
+  }}\hfil\cr\copy0\cr}%
+  \endgroup}
+\newcommand{\sEightPElevenCircle}[1]{%
+  \begingroup
+  \setbox0=\hbox{$\displaystyle #1$}%
+  \ooalign{\hfil\smash{\makebox[0pt]{% 
+    $\vcenter{\hbox{\resizebox*{\dimexpr\wd0+8pt\relax}{\dimexpr\ht0+\dp0+7pt\relax}{%
+      \textcolor{red}{$\bigcirc$}}}}$% 
+  }}\hfil\cr\copy0\cr}%
+  \endgroup}
+
+\begin{equation}
+\begin{adjustbox}{max width=0.91\linewidth}
+$\displaystyle
+\begin{aligned}
+% TODO: Check feedback.md
+% The blue stroke on the LL constant is linked to the blue stroke on the RR constant below.
+&+\left[
+  \sEightPElevenSlash{blue}{-\frac{2}{18}}
+  +\overset{\textcolor{green!60!black}{(\to 0)}}{\sEightPElevenSlash{green!60!black}{
+    \frac{\ln\ln\ln(1/k)+\ln 2
+      -\ln\!\left\{1+\ln\ln(1/k)\cdot\left(k^{2/18}+k^{5/18}\right)\right\}
+      +\ln\!\left(1+\dfrac{k^{3/18}}{2}\right)}{\ln(1/k)}
+  }}\right]\mathrm{(LL)AI\,dom}
+\\
+% TODO: Check feedback.md
+&+\left[
+  \overset{\textcolor{green!60!black}{(\to 0)}}{\sEightPElevenSlash{green!60!black}{\frac{-\ln 2}{\ln(1/k)}}}
+  +\overset{\textcolor{green!60!black}{(\to 0)}}{\sEightPElevenSlash{green!60!black}{
+    \frac{\ln\!\left(\dfrac{1+k^{3/18}}{1+\frac{1}{2}k^{3/18}}\right)}{\ln(1/k)}
+  }}\right]\mathrm{(Q)AI\,dom}
+\\
+&+\left[
+  \overset{\textcolor{green!60!black}{(\to 0)}}{\sEightPElevenSlash{green!60!black}{\frac{-\ln 2}{\ln(1/k)}}}
+  +\overset{\textcolor{green!60!black}{(\to 0)}}{\sEightPElevenSlash{green!60!black}{
+    \frac{\ln\!\left(\dfrac{1+2k^{3/18}}{1+k^{3/18}}\right)}{\ln(1/k)}
+  }}\right]\mathrm{(ML)AI\,dom}
+\\
+% TODO: Check feedback.md
+&+\frac{h\!\left(\bar{\xi}_{j+1},S,\underline{\Pi^{M}_{\mathrm{odd}}}\right)}{\varepsilon_0}
+  e^{i\omega(\sigma,h,)}\times
+\\
+&\quad\left\{
+\begin{aligned}
+% The blue stroke on the MR constant is linked to the blue stroke on the R constant below.
+&\left[
+  \sEightPElevenSlash{blue}{-\frac{3}{18}}
+  +\overset{\textcolor{green!60!black}{(\to 0)}}{\sEightPElevenSlash{green!60!black}{\frac{\ln 2}{\ln(1/k)}}}
+  +\overset{\textcolor{green!60!black}{(\to 0)}}{\sEightPElevenSlash{green!60!black}{
+    \frac{\ln\!\left(1+2k^{3/18}\right)}{\ln(1/k)}
+  }}\right]\mathrm{(MR)AI\,dom}
+\\
+&+\left[
+  \left(\sEightPElevenSlash{blue}{\frac{3}{18}}\sEightPElevenCircle{{}-\varepsilon_A}\right)
+  +\sEightPElevenCircle{\frac{\ln\!\left(1+k^{\frac{3}{18}-\varepsilon_A}\right)}{\ln(1/k)}}
+  \right]\mathrm{(R)AI\,dom}
+\\
+&+\left[
+  \sEightPElevenSlash{blue}{\frac{2}{18}}
+  -\overset{\textcolor{green!60!black}{(\to 0)}}{\sEightPElevenSlash{green!60!black}{\frac{\ln\ln\ln(1/k)}{\ln(1/k)}}}
+  +\overset{\textcolor{green!60!black}{(\to 0)}}{\sEightPElevenSlash{green!60!black}{
+    \frac{\ln\!\left(\dfrac{1+\ln\ln(1/k)\cdot\left\{k^{2/18}+k^{5/18}\right\}}{1+k^{3/18}}\right)}{\ln(1/k)}
+  }}\right]\mathrm{(RR)AI\,dom}
+\\
+% TODO: Check feedback.md
+&+\left[
+\begin{aligned}
+&\overset{\textcolor{green!60!black}{(\to 0,\ \text{with }g(\bar{\xi}_{j+1},S)\text{ for }0>\tfrac{1}{2})}}{\sEightPElevenSlash{green!60!black}{
+  \frac{\ln\!\left(\phi_j^{\left(\hat{\kappa}\left(\frac{1+\varepsilon}{2}\right)\bar{\xi}_j\right)}-k^{1/9}+k^{5/18}\right)}{\ln(1/k)}
+}}
++\overset{\textcolor{green!60!black}{(\to 0)}}{\sEightPElevenSlash{green!60!black}{\frac{\ln\ln\ln(1/k)}{\ln(1/k)}}}
+\\
+&\quad-\overset{\textcolor{green!60!black}{(\to 0)}}{\sEightPElevenSlash{green!60!black}{
+  \frac{\ln\!\left(1+\ln\ln(1/k)\cdot\left(-k^{1/9}+k^{5/18}\right)\right)}{\ln(1/k)}
+}}
+\end{aligned}
+\right]\mathrm{(RRR)AI\,dom}
+\end{aligned}
+\right\}
+\end{aligned}
+$
+\end{adjustbox}
+\label{eq:s8-p011-e01}
+\end{equation}
+\endgroup
+
+% ======================================================================
+% 12 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+{}+\Bigl\{\bigl(A\mathrm{IIerr}\text{ total}\bigr)+\bigl(A\mathrm{Ierr}\text{ total}\bigr)\Bigr\}
+\label{eq:s8-old-11-1}
+\end{equation}
+
+Here, the following lemma holds.
+
+% TODO: Check feedback.md
+\noindent Lemma 11-[unreadable]
+\begin{equation}
+\begin{aligned}
+\bigl(A\mathrm{IIerr}\text{ total}\bigr)+\bigl(A\mathrm{Ierr}\text{ total}\bigr)&\to 0\,,\\
+&\quad\text{as }k\to 0\quad\text{//}
+\end{aligned}
+\label{eq:s8-p012-e01}
+\end{equation}
+
+\noindent Proof) Omitted because it can be checked easily. //
+
+\medskip
+% TODO: Check feedback.md
+\uwave{The exquisite cancellation above. The local grid is equally spaced within three adjacent terms or within four adjacent terms, and the cancellation holds because this holds for all $j$, i.e., it holds because all local grids are equally spaced. Let us take careful note of this.}
+
+\bigskip
+Summarizing the above, we obtain the following beautiful result:
+
+\begin{manuscriptparen}[0.94\linewidth]
+However, the following property of the logarithmic function:
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&-\epsilon_A+\frac{\ln\bigl(1+k^{3/16-\epsilon_A}\bigr)}{\ln(1/k)}\\
+&\qquad=-3/16+\frac{\ln\bigl(1+k^{\epsilon_A-3/16}\bigr)}{\ln(1/k)}
+\end{aligned}
+\label{eq:s8-p012-e02}
+\end{equation}
+is to be borne in mind.
+\end{manuscriptparen}
+
+% ======================================================================
+% 13 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\textbf{Lemma 12-$\star$}\enspace(Uniform base surface $\mid$ $\Omega_{\lambda}^{(+)}$ form for the A area)
+
+\medskip
+% TODO: Check feedback.md
+\noindent\fcolorbox{blue}{white}{%
+\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+\begin{equation}
+\begin{aligned}
+&\left(\frac{e^{i\omega_A(\sigma,\eta,\hbar)}}{\varepsilon_0}\right)\cdot
+ \Omega_{\lambda}^{(+)}\Bigl(
+ g(R=\overline{r}_{j+1},\overline{r}_j,s;\Pi_{\mathrm{odd}}^M),\\
+&\qquad g(R=\overline{r}_j,\overline{r}_j,s;\Pi_{\mathrm{odd}}^M),\,
+ \varepsilon_A(\sigma,\eta;M),\,\hbar\Bigr)=\\
+&\qquad\bigl(\ManuscriptMathWave{\text{for }0<\varepsilon_A<3/18,\quad
+ 3/18\leq\varepsilon_A\text{ alike}}\bigr)\\[0.5em]
+&\left(\frac{g(R=\overline{r}_{j+1},\overline{r}_j,s;\Pi_{\mathrm{odd}}^M)
+ -g(R=\overline{r}_j,\overline{r}_j,s;\Pi_{\mathrm{odd}}^M)}
+ {\varepsilon_0\hbar^{2/18}}\right)e^{i\omega_A(\sigma,\eta,\hbar)}\\
+&\qquad\left(-\frac{3}{18}+
+ \frac{\ln\bigl(1+\frac{1}{2}\hbar^{\varepsilon_A(\sigma,\eta,\hbar)-3/18}\bigr)}
+ {\ln(1/\hbar)}\right)\\[0.5em]
+&{}+\frac{h(R=\overline{r}_{j+1},\overline{r}_j,s;\Pi_{\mathrm{odd}}^M)}{\varepsilon_0}
+ e^{i\omega_A(\sigma,\eta,\hbar)}
+ \left(-\frac{3}{18}+
+ \frac{\ln\bigl(1+\hbar^{\varepsilon_A(\sigma,\eta,\hbar)-3/18}\bigr)}
+ {\ln(1/\hbar)}\right)
+\end{aligned}
+\label{eq:s8-p013-e01}
+\end{equation}
+\end{minipage}}
+
+\medskip
+\noindent i)\quad When $0<\varepsilon_A<3/18$:
+% TODO: Check feedback.md
+\begin{equation}
+\ManuscriptMathWave{\begin{aligned}
+&\text{As }\hbar\to0,\quad
+ \frac{e^{i\omega_A}\cdot\Omega_{\lambda}^{(+)}}{\varepsilon_0}
+ \longrightarrow
+ \frac{e^{i(\omega_A)_0(\sigma,\eta)}}{\varepsilon_0}
+ \cdot\bigl(-(\varepsilon_A)_0(\sigma,\eta)\bigr)\\
+&\qquad\times\left\{
+ \begin{aligned}
+ &\left(\left.\partial_R g(R,r,s;\Pi_{\mathrm{oda}}^M)\right|_{R=r}\right)\\
+ &{}+h(R=r,r,s;\Pi_{\mathrm{oda}}^M)
+ \end{aligned}\right\}
+\end{aligned}}
+\label{eq:s8-p013-e02}
+\end{equation}
+
+\noindent ii)\quad When $3/18\leq\varepsilon_A$:
+% TODO: Check feedback.md
+\begin{equation}
+\ManuscriptMathWave{\begin{aligned}
+&\text{As }\hbar\to0,\quad
+ \frac{e^{i\omega_A}\cdot\Omega_{\lambda}^{(+)}}{\varepsilon_0}
+ \longrightarrow
+ \frac{e^{i\omega_0(\sigma,\hbar)}}{\varepsilon_0}\left(-\frac{3}{18}\right)\\
+&\qquad\left\{
+ \begin{aligned}
+ &\left.\bigl(\partial_R g(R,r,s;\Pi_{\mathrm{odd}}^M)\bigr)\right|_{R=r}\\
+ &{}+h(R=r,r,s;\Pi_{\mathrm{odd}}^M)
+ \end{aligned}\right\}
+\end{aligned}}
+\label{eq:s8-p013-e03}
+\end{equation}
+
+\begin{manuscriptparen}[0.94\linewidth]
+Here we have set
+\begin{align}
+\lim_{\hbar\to0}\varepsilon_A(\sigma,\eta,\hbar)
+ &=:(\varepsilon_A)_0(\sigma,\eta),
+\label{eq:s8-p013-e04}\\
+\lim_{\hbar\to0}\omega_A(\sigma,\eta,\hbar)
+ &=:(\omega_A)_0(\sigma,\eta).
+\label{eq:s8-p013-e05}
+\end{align}
+\end{manuscriptparen}
+
+% TODO: Check feedback.md
+\par\noindent\hfill$\mathord{//}$\par
+
+% ======================================================================
+% 14 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\subsection*{$\delta$-2) $\mathrm{BI11P}$}
+
+Next, let us proceed to $\mathrm{BI11P}$,
+
+% TODO: Check feedback.md
+\begin{manuscriptparen}[0.94\linewidth]
+Note:
+\begin{empheq}[left=\empheqlbrace]{align}
+f\bigl(\widetilde R(R=\bar r_j)\bigr)
+  &\quad\text{corresponds to }\widetilde g(\bar r_j),
+  \label{eq:s8-p014-e01}\\
+f\bigl(\widetilde R=e\bar r_j\bigr)
+  &\quad\text{corresponds to }\widetilde g(e\bar r_j),
+  \label{eq:s8-p014-e02}
+\end{empheq}
+respectively.
+\end{manuscriptparen}
+
+\noindent i) Dominant $\mathrm{BII}$ type;
+
+\medskip
+% TODO: Check feedback.md
+\noindent\textcircled{1}\,$(\mathrm{LLL})\widetilde{\mathrm{B}}\mathrm{II}\,\mathrm{dom}$;
+
+\noindent (The wave means after substitution.)
+\begin{equation}
+\begin{aligned}
+&\frac{\widetilde g(\widetilde R=e\bar r_j,\bar r_j,s;\Pi^M_{\mathrm{odd}})}
+      {\varepsilon_0\ln(1/h)}\\
+&\quad{}\times\int_{\widetilde b_j}^{e\bar r_j-e/\ln\ln(1/h)}
+ d\widetilde R\,
+ \frac{e^2}{\bigl(\widetilde R-[e\bar r_j+e\hbar^{5/8}]\bigr)
+             \bigl(\widetilde R-[e\bar r_{j+1}+e\hbar^{5/8}]\bigr)}\\
+&\qquad\left(={}b_j e^{+\frac{\ln(R)-2}{R-2}}
+  \simeq\left(\frac{2e}{e+1}\right)\bar r_j\right)
+\end{aligned}
+\label{eq:s8-p014-e03}
+\end{equation}
+
+% TODO: Check feedback.md
+\noindent\textcircled{2}\,$(\mathrm{LL})\widetilde{\mathrm{B}}\mathrm{II}\,\mathrm{dom}$;
+\begin{equation}
+\begin{aligned}
+&\frac{\widetilde g(\widetilde R=e\bar r_j,\bar r_j,s;\Pi^M_{\mathrm{odd}})}
+      {\varepsilon_0\ln(1/h)}\\
+&\quad{}\times\int_{e\bar r_j-e/\ln\ln(1/h)}^{e\bar r_{j-1}}
+ d\widetilde R\,
+ \frac{e^2}{\bigl(\widetilde R-[e\bar r_j+e\hbar^{5/8}]\bigr)
+             \bigl(\widetilde R-[e\bar r_{j+1}+e\hbar^{5/8}]\bigr)}
+\end{aligned}
+\label{eq:s8-p014-e04}
+\end{equation}
+
+% TODO: Check feedback.md
+\noindent\textcircled{3}\,$(\mathrm{L})\widetilde{\mathrm{B}}\mathrm{II}\,\mathrm{dom}$;
+\begin{equation}
+\begin{aligned}
+&\frac{\widetilde g(\widetilde R=e\bar r_j,\bar r_j,s;\Pi^M_{\mathrm{odd}})}
+      {\varepsilon_0\ln(1/h)}\\
+&\quad{}\times\int_{e\bar r_{j-1}}^{e\bar r_j} d\widetilde R\,
+ \frac{e^2}{\bigl(\widetilde R-[e\bar r_j+e\hbar^{5/8}]\bigr)
+             \bigl(\widetilde R-[e\bar r_{j+1}+e\hbar^{5/8}]\bigr)}
+\end{aligned}
+\label{eq:s8-p014-e05}
+\end{equation}
+
+% TODO: Check feedback.md
+\noindent\textcircled{4}\,$(\mathrm{ML})\widetilde{\mathrm{B}}\mathrm{II}\,\mathrm{dom}$;
+\begin{equation}
+\begin{aligned}
+&\frac{\widetilde g(\widetilde R=e\bar r_j,\bar r_j,s;\Pi^M_{\mathrm{odd}})}
+      {\varepsilon_0\ln(1/h)}\\
+&\quad{}\times\int_{e\bar r_j}^{(e\bar r_j+e\bar r_{j+1})/2} d\widetilde R\,
+ \frac{e^2}{\bigl(\widetilde R-[e\bar r_j-e\hbar^{5/8-\varepsilon_0}]\bigr)
+             \bigl(\widetilde R-[e\bar r_{j+1}+e\hbar^{5/8}]\bigr)}
+\end{aligned}
+\label{eq:s8-p014-e06}
+\end{equation}
+
+% TODO: Check feedback.md
+\noindent\textcircled{5}\,$(\mathrm{MR})\widetilde{\mathrm{B}}\mathrm{II}\,\mathrm{dom}$;
+\begin{equation}
+\begin{aligned}
+&\frac{\widetilde g(\widetilde R=e\bar r_{j+1},\bar r_j,s;\Pi^M_{\mathrm{odd}})}
+      {\varepsilon_0\ln(1/h)}\\
+&\quad{}\times\int_{(e\bar r_j+e\bar r_{j+1})/2}^{e\bar r_{j+1}} d\widetilde R\,
+ \frac{e^2}{\bigl(\widetilde R-[e\bar r_j-\ManuscriptMathWave{e\hbar^{5/8-\varepsilon_0}}]\bigr)
+             \bigl(\widetilde R-[e\bar r_{j+1}+e\hbar^{5/8}]\bigr)}
+\end{aligned}
+\label{eq:s8-p014-e07}
+\end{equation}
+
+% ======================================================================
+% 15 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\text{\textcircled{6}}\,(R)\,\widetilde{B}\,\mathrm{II}\,\text{dom};\quad
+&\frac{\widetilde{q}\bigl(\widetilde{R}=e\bar{r}_{j+1},\bar{r}_j,s;\Pi_{\mathrm{odd}}^{M}\bigr)}{\varepsilon_0\ln(1/\hbar)}
+\int_{e\bar{r}_{j+1}}^{e\bar{r}_{j+2}} d\widetilde{R}
+\\[-0.3ex]
+&\qquad {}\times
+\frac{e^2}{\bigl(\widetilde{R}-[e\bar{r}_j-e\hbar^{5/18}]\bigr)
+\bigl(\widetilde{R}-[e\bar{r}_{j+1}-e\hbar^{5/18}-\varepsilon_0]\bigr)}
+\end{aligned}
+\label{eq:s8-p015-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\text{\textcircled{7}}\,(RR)\,\widetilde{B}\,\mathrm{II}\,\text{dom};\quad
+&\frac{\widetilde{q}\bigl(\widetilde{R}=e\bar{r}_{j+1},\bar{r}_j,s;\Pi_{\mathrm{odd}}^{M}\bigr)}{\varepsilon_0\ln(1/\hbar)}
+\int_{e\bar{r}_{j+2}}^{e\bar{r}_{j+1}+e/\ln\ln(1/\hbar)} d\widetilde{R}
+\\[-0.3ex]
+&\qquad {}\times
+\frac{e^2}{\bigl(\widetilde{R}-[e\bar{r}_j-e\hbar^{5/18}]\bigr)
+\bigl(\widetilde{R}-[e\bar{r}_{j+1}-e\hbar^{5/18}]\bigr)}
+\end{aligned}
+\label{eq:s8-p015-e02}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\text{\textcircled{8}}\,(RRR)\,\widetilde{B}\,\mathrm{II}\,\text{dom};\quad
+&\frac{\widetilde{q}\bigl(e\bar{r}_{j+1},s;\Pi_{\mathrm{odd}}^{M}\bigr)}{\varepsilon_0\ln(1/\hbar)}
+\int_{e\bar{r}_{j+1}+e/\ln\ln(1/\hbar)}^{\infty} d\widetilde{R}
+\\[-0.3ex]
+&\qquad {}\times
+\frac{e^2}{\bigl(\widetilde{R}-[e\bar{r}_j-e\hbar^{5/18}]\bigr)
+\bigl(\widetilde{R}-[e\bar{r}_{j+1}-e\hbar^{5/18}]\bigr)}
+\end{aligned}
+\label{eq:s8-p015-e03}
+\end{equation}
+
+\medskip
+% TODO: Check feedback.md
+\noindent ii) Err $\widetilde{B}\,\mathrm{II}$ type;
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\text{\textcircled{1}}\,(LLL)\,\widetilde{B}\,\mathrm{II}\,\text{err};\quad
+&\frac{\widetilde{q}\bigl(\widetilde{R}=e\bar{r}_j\,\bar{r}_j,s;\Pi_{\mathrm{odd}}^{M}\bigr)}{\varepsilon_0\ln(1/\hbar)}
+\int_{\widetilde{\text{[unreadable]}}_j}^{e\bar{r}_j-e/\ln\ln(1/\hbar)} d\widetilde{R}
+\\[-0.3ex]
+&\qquad {}\times
+\frac{e^2\bigl(\widetilde{R}-e\bar{r}_j\bigr)}{\bigl(\widetilde{R}-[e\bar{r}_j+e\hbar^{5/18}]\bigr)
+\bigl(\widetilde{R}-[e\bar{r}_{j+1}+e\hbar^{5/18}]\bigr)}
+\\
+&\qquad \left(=\text{[unreadable]}_j\,e^{-\frac{\ln(R)-2}{R-2}}
+\approx\left(\frac{1+e}{2}\right)\bar{r}_j\right)
+\end{aligned}
+\label{eq:s8-p015-e04}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\text{\textcircled{2}}\,(LL)\,\widetilde{B}\,\mathrm{II}\,\text{err};\quad
+&\frac{\widetilde{q}\bigl(\widetilde{R}=e\bar{r}_j\,\bar{r}_j,s;\Pi_{\mathrm{odd}}^{M}\bigr)}{\varepsilon_0\ln(1/\hbar)}
+\int_{e\bar{r}_j-e/\ln\ln(1/\hbar)}^{e\bar{r}_{j-1}} d\widetilde{R}
+\\[-0.3ex]
+&\qquad {}\times
+\frac{e^2\bigl(\widetilde{R}-e\bar{r}_j\bigr)}{\bigl(\widetilde{R}-[e\bar{r}_j+e\hbar^{5/18}]\bigr)
+\bigl(\widetilde{R}-[e\bar{r}_{j+1}+e\hbar^{5/18}]\bigr)}
+\end{aligned}
+\label{eq:s8-p015-e05}
+\end{equation}
+
+% ======================================================================
+% 16 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{\scriptsize 3}}\; (\mathrm{L})\widetilde{B}\,\mathrm{II}\,\mathrm{err}\ ;\quad
+ \frac{\widetilde{q}(\widetilde{R}=e\bar{r}_{j},\bar{r}_{j},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_{0}\ln(1/k)}
+ \int_{e\bar{r}_{j-1}}^{e\bar{r}_{j}} d\widetilde{R}
+ \\
+&\qquad {}\times
+ \frac{e^{2}\bigl(\widetilde{R}-e\bar{r}_{j}\bigr)}{
+ \bigl(\widetilde{R}-[e\bar{r}_{j}+ek^{5/h^{p}}]\bigr)
+ \bigl(\widetilde{R}-[e\bar{r}_{j+1}+ek^{5/h^{p}}]\bigr)}
+\end{aligned}
+\label{eq:s8-p016-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{\scriptsize 4}}\; (\mathrm{ML})\widetilde{B}\,\mathrm{II}\,\mathrm{err}\ ;\quad
+ \frac{\widetilde{q}(\widetilde{R}=e\bar{r}_{j},\bar{r}_{j},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_{0}\ln(1/k)}
+ \int_{e\bar{r}_{j}}^{(er_{j}+er_{j+1})/2} d\widetilde{R}
+ \\
+&\qquad {}\times
+ \frac{e^{2}\bigl(\widetilde{R}-e\bar{r}_{j}\bigr)}{
+ \bigl(\widetilde{R}-[e\bar{r}_{j}\ManuscriptMathWave{{}-ek^{5/h^{p}-\varepsilon_{0}}}]\bigr)
+ \bigl(\widetilde{R}-[e\bar{r}_{j+1}+ek^{5/h^{p}}]\bigr)}
+\end{aligned}
+\label{eq:s8-p016-e02}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{\scriptsize 5}}\; (\mathrm{MR})\widetilde{B}\,\mathrm{II}\,\mathrm{err}\ ;\quad
+ \frac{\widetilde{q}(\widetilde{R}=e\bar{r}_{j+1},\bar{r}_{j},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_{0}\ln(1/k)}
+ \int_{(e\bar{r}_{j}+e\bar{r}_{j+1})/2}^{e\bar{r}_{j+1}} d\widetilde{R}
+ \\
+&\qquad {}\times
+ \frac{e^{2}\bigl(\widetilde{R}-e\bar{r}_{j+1}\bigr)}{
+ \bigl(\widetilde{R}-[e\bar{r}_{j}\ManuscriptMathWave{{}-ek^{5/h^{p}-\varepsilon_{0}}}]\bigr)
+ \bigl(\widetilde{R}-[e\bar{r}_{j+1}+ek^{5/h^{p}}]\bigr)}
+\end{aligned}
+\label{eq:s8-p016-e03}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{\scriptsize 6}}\; (\mathrm{R})\widetilde{B}\,\mathrm{II}\,\mathrm{err}\ ;\quad
+ \frac{\widetilde{q}(\widetilde{R}=e\bar{r}_{j+1},\bar{r}_{j},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_{0}\ln(1/k)}
+ \int_{e\bar{r}_{j+1}}^{e\bar{r}_{j+2}} d\widetilde{R}
+ \\
+&\qquad {}\times
+ \frac{e^{2}\bigl(\widetilde{R}-e\bar{r}_{j+1}\bigr)}{
+ \bigl(\widetilde{R}-[e\bar{r}_{j}-ek^{5/h^{p}}]\bigr)
+ \bigl(\widetilde{R}-[e\bar{r}_{j+1}\ManuscriptMathWave{{}-ek^{5/h^{p}-\varepsilon}}]\bigr)}
+\end{aligned}
+\label{eq:s8-p016-e04}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{\scriptsize 7}}\; (\mathrm{RR})\widetilde{B}\,\mathrm{II}\,\mathrm{err}\ ;\quad
+ \frac{\widetilde{q}(\widetilde{R}=e\bar{r}_{j+1},\bar{r}_{j},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_{0}\ln(1/k)}
+ \int_{e\bar{r}_{j+2}}^{e\bar{r}_{j+1}+e/\ell\ln(1/k)} d\widetilde{R}
+ \\
+&\qquad {}\times
+ \frac{e^{2}\bigl(\widetilde{R}-e\bar{r}_{j+1}\bigr)}{
+ \bigl(\widetilde{R}-[e\bar{r}_{j}-ek^{5/h^{p}}]\bigr)
+ \bigl(\widetilde{R}-[e\bar{r}_{j+1}-ek^{5/h^{p}}]\bigr)}
+\end{aligned}
+\label{eq:s8-p016-e05}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{\scriptsize 8}}\; (\mathrm{RRR})\widetilde{B}\,\mathrm{II}\,\mathrm{err}\ ;\quad
+ \frac{\widetilde{q}(\widetilde{R}=e\bar{r}_{j+1},\bar{r}_{j},s;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_{0}\ln(1/k)}
+ \int_{e\bar{r}_{j+1}+e/\ell\ln(1/k)}^{\infty} d\widetilde{R}
+ \\
+&\qquad {}\times
+ \frac{e^{2}\bigl(\widetilde{R}-e\bar{r}_{j+1}\bigr)}{
+ \bigl(\widetilde{R}-[e\bar{r}_{j}-ek^{5/h^{p}}]\bigr)
+ \bigl(\widetilde{R}-[e\bar{r}_{j+1}-ek^{5/h^{p}}]\bigr)}
+\end{aligned}
+\label{eq:s8-p016-e06}
+\end{equation}
+
+% ======================================================================
+% 17 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent Here) Dominant $\widetilde{B}\mathrm{I}$ type;
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{1}}\quad (\mathrm{LLL})\,\widetilde{B}\mathrm{I}\,\mathrm{dom}\,;\quad
+\frac{h(\widetilde{R}=e\bar r_j,\bar r_j,\delta;\Pi^{M}_{\mathrm{odd}})}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\qquad \int_{\widetilde{R}_j\left(\approx\left(\frac{1+e}{2}\right)\bar r_j\right)}^{e\bar r_j-e/\ln\ln(1/\hbar)}
+ d\widetilde{R}\,\frac{e}{\widetilde{R}-[e\bar r_{j+1}+e\hbar^{5/18}]}
+\end{aligned}
+\label{eq:s8-p017-e01}
+\end{equation}
+
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{2}}\quad (\mathrm{LL})\,\widetilde{B}\mathrm{I}\,\mathrm{dom}\,;\quad
+\frac{h(\widetilde{R}=e\bar r_j,\bar r_j,\delta;\Pi^{M}_{\mathrm{odd}})}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\qquad \int_{e\bar r_j-e/\ln\ln(1/\hbar)}^{e\bar r_{j-1}}
+ d\widetilde{R}\,\frac{e}{\widetilde{R}-[e\bar r_{j+1}+e\hbar^{5/18}]}
+\end{aligned}
+\label{eq:s8-p017-e02}
+\end{equation}
+
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{3}}\quad (\mathrm{L})\,\widetilde{B}\mathrm{I}\,\mathrm{dom}\,;\quad
+\frac{h(\widetilde{R}=e\bar r_j,\bar r_j,\delta;\Pi^{M}_{\mathrm{odd}})}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\qquad \int_{e\bar r_{j-1}}^{e\bar r_j}
+ d\widetilde{R}\,\frac{e}{\widetilde{R}-[e\bar r_{j+1}+e\hbar^{5/18}]}
+\end{aligned}
+\label{eq:s8-p017-e03}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{4}}\quad (\mathrm{ML})\,\widetilde{B}\mathrm{I}\,\mathrm{dom}\,;\quad
+\frac{h(\widetilde{R}=e\bar r_j,\bar r_j,\delta;\Pi^{M}_{\mathrm{odd}})}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\qquad \int_{e\bar r_j}^{e(\bar r_j+\bar r_{j+1})/2}
+ dR\,\frac{e}{\widetilde{R}-[e\bar r_{j+1}+e\hbar^{5/18}]}
+\end{aligned}
+\label{eq:s8-p017-e04}
+\end{equation}
+
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{5}}\quad (\mathrm{MR})\,\widetilde{B}\mathrm{I}\,\mathrm{dom}\,;\quad
+\frac{h(\widetilde{R}=e\bar r_{j+1},\bar r_j,\delta;\Pi^{M}_{\mathrm{odd}})}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\qquad \int_{e(\bar r_j+\bar r_{j+1})/2}^{e\bar r_{j+1}}
+ dR\,\frac{e}{\widetilde{R}-[e\bar r_{j+1}+e\hbar^{5/18}]}
+\end{aligned}
+\label{eq:s8-p017-e05}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{6}}\quad (\mathrm{R})\,\widetilde{B}\mathrm{I}\,\mathrm{dom}\,;\quad
+\frac{h(\widetilde{R}=e\bar r_{j+1},\bar r_j,\delta;\Pi^{M}_{\mathrm{odd}})}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\qquad \int_{e\bar r_{j+1}}^{e\bar r_{j+2}}
+ dR\,\frac{e}{\widetilde{R}-[e\bar r_{j+1}-e\ManuscriptMathWave{\hbar^{5/18-\varepsilon_0}}]}
+\end{aligned}
+\label{eq:s8-p017-e06}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{7}}\quad (\mathrm{RR})\,\widetilde{B}\mathrm{I}\,\mathrm{dom}\,;\quad
+\frac{h(\widetilde{R}=e\bar r_{j+1},\bar r_j,\delta;\Pi^{M}_{\mathrm{odd}})}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\qquad \int_{e\bar r_{j+2}}^{e\bar r_{j+1}+e/\ln\ln(1/\hbar)}
+ dR\,\frac{1}{\widetilde{R}-[e\bar r_{j+1}-e\hbar^{5/18}]}
+\end{aligned}
+\label{eq:s8-p017-e07}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{8}}\quad (\mathrm{RRR})\,\widetilde{B}\mathrm{I}\,\mathrm{dom}\,;\quad
+\frac{h(\widetilde{R}=e\bar r_{j+1},\bar r_j,\delta;\Pi^{M}_{\mathrm{odd}})}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\qquad \int_{\bar r_{j+1}+1/\ln\ln(1/\hbar)}^{\widetilde{R}_j\left(\approx\left(\frac{1+e}{2}\right)\bar r_j\right)}
+ dR\,\frac{1}{\widetilde{R}-[e\bar r_{j+1}-e\hbar^{5/18}]}
+\end{aligned}
+\label{eq:s8-p017-e08}
+\end{equation}
+
+% ======================================================================
+% 18 page
+% ======================================================================
+
+\noindent iv) Err $\widetilde{B}\,\mathrm{I}$ type;
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{1}}\quad (\mathrm{LLL})\,\widetilde{B}\,\mathrm{I}\,\mathrm{err}\,;\\
+&\qquad \frac{h(\widetilde{R}=e\bar{r}_{j},\bar{r}_{j},\delta;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_{0}\ln(1/\hbar)}
+\int_{\widetilde{\text{[unreadable]}}_{j}\left(\simeq\left(\frac{1+e}{2}\right)\bar{r}_{j}\right)}^{e\bar{r}_{j}-e/\ln\ln(1/\hbar)}
+\mathrm{d}\widetilde{R}\,
+\frac{e(\widetilde{R}-e\bar{r}_{j})}{\widetilde{R}-\bigl[e\bar{r}_{j+1}+e\hbar^{5/\delta}\bigr]}
+\end{aligned}
+\label{eq:s8-p018-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\text{\textcircled{2}}\quad (\mathrm{LL})\,\widetilde{B}\,\mathrm{I}\,\mathrm{err}\,;\quad
+\frac{h(\widetilde{R}=e\bar{r}_{j},\bar{r}_{j},\delta;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_{0}\ln(1/\hbar)}
+\int_{e\bar{r}_{j}-e/\ln\ln(1/\hbar)}^{e\bar{r}_{j-1}}
+\mathrm{d}\widetilde{R}\,
+\frac{e(\widetilde{R}-e\bar{r}_{j})}{\widetilde{R}-\bigl[e\bar{r}_{j+1}+e\hbar^{5/\delta}\bigr]}
+\label{eq:s8-p018-e02}
+\end{equation}
+
+\begin{equation}
+\text{\textcircled{3}}\quad (\mathrm{L})\,\widetilde{B}\,\mathrm{I}\,\mathrm{err}\,;\quad
+\frac{h(\widetilde{R}=e\bar{r}_{j},\bar{r}_{j},\delta;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_{0}\ln(1/\hbar)}
+\int_{e\bar{r}_{j-1}}^{e\bar{r}_{j}}
+\mathrm{d}\widetilde{R}\,
+\frac{e(\widetilde{R}-e\bar{r}_{j})}{\widetilde{R}-\bigl[e\bar{r}_{j+1}+e\hbar^{5/\delta}\bigr]}
+\label{eq:s8-p018-e03}
+\end{equation}
+
+\begin{equation}
+\text{\textcircled{4}}\quad (\mathrm{ML})\,\widetilde{B}\,\mathrm{I}\,\mathrm{err}\,;\quad
+\frac{h(\widetilde{R}=e\bar{r}_{j},\bar{r}_{j},\delta;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_{0}\ln(1/\hbar)}
+\int_{e\bar{r}_{j}}^{e(\bar{r}_{j}+\bar{r}_{j+1})/2}
+\mathrm{d}\widetilde{R}\,
+\frac{e(\widetilde{R}-e\bar{r}_{j})}{\widetilde{R}-\bigl[e\bar{r}_{j+1}+e\hbar^{5/\delta}\bigr]}
+\label{eq:s8-p018-e04}
+\end{equation}
+
+\begin{equation}
+\text{\textcircled{5}}\quad (\mathrm{MR})\,\widetilde{B}\,\mathrm{I}\,\mathrm{err}\,;\quad
+\frac{h(\widetilde{R}=e\bar{r}_{j+1},\bar{r}_{j},\delta;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_{0}\ln(1/\hbar)}
+\int_{e(\bar{r}_{j}+\bar{r}_{j+1})/2}^{e\bar{r}_{j+1}}
+\mathrm{d}\widetilde{R}\,
+\frac{e(\widetilde{R}-e\bar{r}_{j+1})}{\widetilde{R}-\bigl[e\bar{r}_{j+1}+e\hbar^{5/\delta}\bigr]}
+\label{eq:s8-p018-e05}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\text{\textcircled{6}}\quad (\mathrm{R})\,\widetilde{B}\,\mathrm{I}\,\mathrm{err}\,;\quad
+\frac{h(\widetilde{R}=e\bar{r}_{j+1},\bar{r}_{j},\delta;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_{0}\ln(1/\hbar)}
+\int_{e\bar{r}_{j+1}}^{e\bar{r}_{j+2}}
+\mathrm{d}\widetilde{R}\,
+\frac{e(\widetilde{R}-er_{j+1})}{\widetilde{R}-\bigl[e\bar{r}_{j+1}-e\ManuscriptMathWave{\hbar^{5/\delta}-\varepsilon_{A}}\bigr]}
+\label{eq:s8-p018-e06}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\text{\textcircled{7}}\quad (\mathrm{RR})\,\widetilde{B}\,\mathrm{I}\,\mathrm{err}\,;\quad
+\frac{h(\widetilde{R}=e\bar{r}_{j+1},\bar{r}_{j},\delta;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_{0}\ln(1/\hbar)}
+\int_{\bar{r}_{j+2}}^{e\bar{r}_{j+1}+e/\ln\ln(1/\hbar)}
+\mathrm{d}\widetilde{R}\,
+\frac{e(\widetilde{R}-e\bar{r}_{j+1})}{\widetilde{R}-\bigl[e\bar{r}_{j+1}-e\hbar^{5/\delta}\bigr]}
+\label{eq:s8-p018-e07}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{\textcircled{8}}\quad (\mathrm{RRR})\,\widetilde{B}\,\mathrm{I}\,\mathrm{err}\,;\\
+&\qquad \frac{h(\widetilde{R}=e\bar{r}_{j+1},\bar{r}_{j},\delta;\Pi_{\mathrm{odd}}^{M})}{\varepsilon_{0}\ln(1/\hbar)}
+\int_{e\bar{r}_{j+1}+e/\ln\ln(1/\hbar)}^{\text{[unreadable]}_{j}\left(\simeq\left(\frac{1+e}{2}\right)\bar{r}_{j}\right)}
+\mathrm{d}\widetilde{R}\,
+\frac{e(\widetilde{R}-e\bar{r}_{j+1})}{\widetilde{R}-\bigl[\bar{r}_{j+1}-\hbar^{5/\delta}\bigr]}
+\end{aligned}
+\label{eq:s8-p018-e08}
+\end{equation}
+
+% ======================================================================
+% 19 page
+% ======================================================================
+
+% TODO: Check feedback.md
+Calculating i)--iv) in the same way as in the case of A, we obtain the following lemma of exactly the same form:
+
+\medskip
+\noindent\textbf{Lemma 18-A}\quad (B base part 1\quad $\Omega_{\lambda}^{(t)}$ form for B area)
+
+% TODO: Check feedback.md
+\noindent\fcolorbox{blue}{white}{%
+\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+\begin{equation}
+\begin{aligned}
+&\left(\frac{\Omega_{\lambda}^{(t)}}{\varepsilon_0}\right)\!\cdot
+ \Bigl(\widetilde g\bigl(\widetilde R=\ManuscriptMathWave{e\bar r_{j+1}},\bar r_j,s;\Pi_{\mathrm{odd}}^{M}\bigr),\!\!\!\phantom{\Bigr)}\\
+&\qquad \widetilde g\bigl(\widetilde R=\ManuscriptMathWave{e\bar r_j},\bar r_j,s;\Pi_{\mathrm{odd}}^{M}\bigr),\
+ \varepsilon_0,\hbar\Bigr) =\\
+&\qquad \bigl(\ManuscriptMathWave{\text{for }0<\varepsilon_A<3/18,\quad 3/18\leq\varepsilon_A\text{ alike}}\bigr)\\[1ex]
+&\quad \left(
+ \frac{\begin{gathered}
+ \widetilde g\bigl(\widetilde R=e\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^{M}\bigr)\\
+ {}-\widetilde g\bigl(\widetilde R=e\bar r_j,\bar r_j,s;\Pi_{\mathrm{odd}}^{M}\bigr)
+ \end{gathered}}{\varepsilon_0\hbar^{3/18}}
+ \right)e^2
+ \left(-\frac{3}{18}+\frac{\ln\bigl(1+\frac{1}{2}\hbar^{\varepsilon_0-3/18}\bigr)}{\ln(1/\hbar)}\right)\\[1ex]
+&\quad {}+\frac{\widetilde h\bigl(\widetilde R=e\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^{M}\bigr)}{\varepsilon_0}\,
+ e\left(-\frac{3}{18}+\frac{\ln\bigl(1+\hbar^{\varepsilon_0-3/18}\bigr)}{\ln(1/\hbar)}\right)
+\end{aligned}
+\label{eq:s8-p019-e01}
+\end{equation}
+\end{minipage}}\par
+
+\medskip
+\noindent i) When $0<\varepsilon_0<3/18$:
+% TODO: Check feedback.md
+\begin{equation}
+{\color{red}\ManuscriptMathWave{\color{black}
+\text{As }\hbar\to 0,\quad
+\frac{\Omega_{\lambda}^{(t)}}{\varepsilon_0}
+\longrightarrow \frac{1}{\varepsilon_0}\cdot(-\varepsilon_0)\times
+\left\{
+\begin{aligned}
+&e^2\left(\partial_{\widetilde R}\widetilde g\bigl(\widetilde R,r,s;\Pi_{\mathrm{odd}}^{M}\bigr)\right)\Big|_{\widetilde R=er}\\
+&{}+e\,\widetilde h\bigl(\widetilde R=er,r,s;\Pi_{\mathrm{odd}}^{M}\bigr)
+\end{aligned}
+\right\}
+}}
+\label{eq:s8-p019-e02}
+\end{equation}
+
+\noindent ii) When $3/18\leq\varepsilon_A$:
+% TODO: Check feedback.md
+\begin{equation}
+{\color{red}\ManuscriptMathWave{\color{black}
+\text{As }\hbar\to 0,\quad
+\frac{\Omega_{\lambda}^{(t)}}{\varepsilon_0}
+\longrightarrow \frac{1}{\varepsilon_0}\left(-\frac{3}{18}\right)
+\left\{
+\begin{aligned}
+&e^2\left(\partial_{\widetilde R}\widetilde g\bigl(\widetilde R,r,s;\Pi_{\mathrm{odd}}^{M}\bigr)\Big|_{\widetilde R=er}\right)\\
+&{}+e\,\widetilde h\bigl(\widetilde R=er,r,s;\Pi_{\mathrm{odd}}^{M}\bigr)
+\end{aligned}
+\right\}
+}}
+\label{eq:s8-p019-e03}
+\end{equation}
+% TODO: Check feedback.md
+\noindent\hfill $\diagup\!\diagup$\par
+
+% ======================================================================
+% 20 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\section*{\S 8-3\quad (Agreement of $\Omega_{B,\lambda}^{(+)}$ with $\sum_p \operatorname{action}(p^{-s})$, and the asymptotic form of $\Omega_{A,\lambda}^{(+)}$)}
+
+% TODO: Check feedback.md
+Using the conclusion derived in 8-2, we show the following.
+
+First, a review of the definitions:
+
+\begin{empheq}[left=\empheqlbrace]{align}
+% TODO: Check feedback.md
+\bullet\;\widetilde{g}(\widetilde{R},r_j,s;\Pi_{\mathrm{odd}}^M)
+&\coloneqq f(\widetilde{R},s;\Pi_{\mathrm{odd}}^M)
+\frac{\sqrt{\bar{r}_j}\,e^{-\bar{r}_j/2}\,\widetilde{\theta}(\bar{r}_j-x)\,e^{J(\bar{r}_j,R(\widetilde{R}))}}{R(\widetilde{R})-\bar{r}_j}
+\label{eq:s8-p020-e01}\\
+% TODO: Check feedback.md
+\bullet\;\widetilde{h}(\widetilde{R},r_j,s;\Pi_{\mathrm{odd}}^M)
+&\coloneqq f(\widetilde{R},s;\Pi_{\mathrm{odd}}^M)\,\partial_{\bar{r}_j}
+\left(\frac{\sqrt{\bar{r}_j}\,e^{-\bar{r}_j/2}\,\widetilde{\theta}(\bar{r}_j-x)\,e^{J(\bar{r}_j,R(\widetilde{R}))}}{R(\widetilde{R})-\bar{r}_j}\right)
+\label{eq:s8-p020-e02}\\
+\bullet\;g(R,\bar{r}_j,s;\Pi_{\mathrm{odd}}^M)
+&\coloneqq f(\widetilde{R}(R),s;\Pi_{\mathrm{odd}}^M)\cdot\partial_R\left(Re^{1-\mu(R)}\right)
+\notag\\
+&\qquad{}\times\frac{\left(\sqrt{\bar{r}_j}\,e^{-\bar{r}_j/2}\,\widetilde{\theta}(\bar{r}_j-x)\,e^{J(\bar{r}_j,R)}\right)}{Re^{-\mu(R)}-\bar{r}_j}
+\label{eq:s8-p020-e03}\\
+\bullet\;h(R,\bar{r}_j,s;\Pi_{\mathrm{odd}}^M)
+&\coloneqq f(\widetilde{R}(R),s;\Pi_{\mathrm{odd}}^M)\cdot\partial_R\left(Re^{1-\mu(R)}\right)
+\notag\\
+&\qquad{}\times\left(\partial_{\bar{r}_j}\left\{\frac{\sqrt{\bar{r}_j}\,e^{-\bar{r}_j/2}\,\widetilde{\theta}(\bar{r}_j-x)\,e^{J(\bar{r}_j,R)}}{Re^{-\mu(R)}-\bar{r}_j}\right\}\right)
+\label{eq:s8-p020-e04}\\
+\bullet\;e^{J(\bar{r}_j,R(\widetilde{R}))}
+&\coloneqq \exp\left[
+\frac{-(\bar{r}_j-R(\widetilde{R}))}{2\bigl(1-e^{-\mu(R(\widetilde{R}))}\bigr)}
+\left(\mu(R(\widetilde{R}))-\bigl[1-e^{-\mu(R(\widetilde{R}))}\bigr]\right)
+\right]
+\label{eq:s8-p020-e05}\\
+% TODO: Check feedback.md
+\bullet\;f(\widetilde{R},s;\Pi_{\mathrm{odd}}^M)
+&\coloneqq \exp\left[-\int d\widetilde{R}\,\frac{b(\widetilde{R})}{a(\widetilde{R})}\right]
+\int d\widetilde{R}\,\exp\left[+\int d\widetilde{R}\,\frac{b(\widetilde{R})}{a(\widetilde{R})}\right]
+\notag\\
+&\qquad{}\cdot\left\{e^{-(s-1)\widetilde{R}}
+\left[\Pi_{\mathrm{odd}}^M(e^{\widetilde{R}})\times e^{-\widetilde{R}}
+-\frac{1}{\widetilde{R}}-\frac{1}{s\widetilde{R}^2}\right]\right\}
+\label{eq:s8-p020-e06}\\
+\bullet\;a(\widetilde{R})
+&\coloneqq \left.\left[\frac{1}{R(\widetilde{R})-r}\,\sqrt{r}\,e^{-r/2}\,e^{J(r,R(\widetilde{R}))}\right]\right|_{r=\widetilde{R}/e}
+\label{eq:s8-p020-e07}\\
+\bullet\;b(\widetilde{R})
+&\coloneqq \left(1/e^2\right)
+\left[\begin{aligned}
+&+e^2\,\partial_{\widetilde{R}}\left(\frac{1}{R(\widetilde{R})-r}\,\sqrt{r}\,e^{-r/2}\,e^{J(r,R(\widetilde{R}))}\right)\\
+&+e\,\partial_r\left(\frac{1}{R(\widetilde{R})-r}\,\sqrt{r}\,e^{-r/2}\,e^{J(r,R(\widetilde{R}))}\right)
+\end{aligned}\right]_{r=\widetilde{R}/e}
+\label{eq:s8-p020-e08}\\
+\intertext{\hspace*{1.5em}\parbox[t]{0.85\linewidth}{\textcolor{red}{$\ast$}\quad Note that, by the definition of $f$, $f$ is a solution of the following linear differential equation:}}
+% TODO: Check feedback.md
+\partial_{\widetilde{R}}f(\widetilde{R},s;\Pi_{\mathrm{odd}}^M)
+&=e^{-(s-1)\widetilde{R}}\,\widetilde{\theta}(R(\widetilde{R})-x)
+\notag\\
+&\qquad{}\times\left[\Pi_{\mathrm{odd}}^M(e^{\widetilde{R}})\,e^{-\widetilde{R}}
+-\frac{1}{\widetilde{R}}-\frac{1}{s\widetilde{R}^2}\right]\frac{1}{a(\widetilde{R})}
+\notag\\
+&\qquad{}-f(\widetilde{R},s;\Pi_{\mathrm{odd}}^M)\cdot\frac{b(\widetilde{R})}{a(\widetilde{R})}
+\label{eq:s8-p020-e09}
+\end{empheq}
+% TODO: Check feedback.md
+
+% ======================================================================
+% 21 page
+% ======================================================================
+
+Using these,
+
+% TODO: Check feedback.md
+\begin{align}
+&\bigl(B_\lambda\bigr)_0\bigl(S;\Pi_{\mathrm{odd}}^M,M\bigr)\notag\\
+&\quad\coloneqq\lim_{\hbar\to+0}
+\left[
+\begin{aligned}
+&\sum_{\bar r_j>23e}\hbar^{2/18}
+\left(
+\frac{\begin{aligned}
+&\tilde g\bigl(\tilde R=e\bar r_{j+1},\bar r_j,S;\Pi_{\mathrm{odd}}^M,X\bigr)\\
+&\quad{}-\tilde g\bigl(\tilde R=e\bar r_j,\bar r_j,S;\Pi_{\mathrm{add}}^M,X\bigr)
+\end{aligned}}{\varepsilon_0\hbar^{2/18}}
+\right)\\
+&\qquad\times e^2\left(-\frac{3}{18}+
+\frac{\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{\ln\bigl(1+\frac{1}{2}\hbar^{\varepsilon_0-3/18}\bigr)}}}\,\textcolor{blue}{\text{\scriptsize\textcircled{1}}}}{\ln(1/\hbar)}\right)\\
+&\quad{}+\sum_{\bar r_j>23e}\hbar^{2/18}
+\frac{\widetilde P_{\hbar}\bigl(\tilde R=e\bar r_{j+1},\bar r_j,S;\Pi_{\mathrm{add}}^M,X\bigr)}{\varepsilon_0}\\
+&\qquad\times e\left(-\frac{3}{18}+
+\frac{\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{\ln\bigl(1+\hbar^{\varepsilon_0-3/18}\bigr)}}}\,\textcolor{blue}{\text{\scriptsize\textcircled{2}}}}{\ln(1/\hbar)}\right)
+\end{aligned}
+\right]
+\label{eq:s8-p021-e01}\\
+\intertext{(Match $\textcolor{blue}{\ManuscriptMathWave{\phantom{xx}}\,\text{\textcircled{1}}}$ to the form of $\textcolor{blue}{\ManuscriptMathWave{\phantom{xx}}\,\text{\textcircled{2}}}$.)}
+&\quad=\lim_{\hbar\to+0}\left[
+\underset{\textcolor{blue}{\bigl(\eqqcolon B_\lambda(S,\hbar;\Pi_{\mathrm{add}}^M,X)\bigr)}}{
+\vcenter{\offinterlineskip
+\setbox0=\hbox{\kern.4em$\displaystyle
+\begin{aligned}
+&\sum_{\bar r_j>23e}\hbar^{2/18}\left\{
+\left(
+\frac{\begin{aligned}
+&\tilde g\bigl(\tilde R=e\bar r_{j+1},\bar r_j,S;\Pi_{\mathrm{odd}}^M,X\bigr)\\
+&\quad{}-\tilde g\bigl(\tilde R=e\bar r_j,\bar r_j,S;\Pi_{\mathrm{add}}^M,X\bigr)
+\end{aligned}}{\varepsilon_0\hbar^{2/18}}
+\right)e^2\right.\\
+&\qquad\left.{}+e\,\frac{\widetilde P_{\hbar}\bigl(\tilde R=e\bar r_{j+1},\bar r_j,S;\Pi_{\mathrm{add}}^M,X\bigr)}{\varepsilon_0}\right\}\\
+&\quad\times\left\{-\frac{3}{18}+
+\frac{\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{\ln\bigl(1+\hbar^{\varepsilon_0-3/18}\bigr)}}}\,\textcolor{blue}{\text{\scriptsize\textcircled{2}}}}{\ln(1/\hbar)}\right\}
+\end{aligned}$\kern.4em}
+\color{blue}
+\hbox to \dimexpr\wd0+.76em\relax{\leaders\hbox to .38em{\hss.\hss}\hfill}
+\hbox{\vbox to \dimexpr\ht0+\dp0+.6em\relax{\leaders\vbox to .38em{\vss\hbox to .38em{\hss.\hss}\vss}\vfill}%
+\vbox{\kern.3em\copy0\kern.3em}%
+\vbox to \dimexpr\ht0+\dp0+.6em\relax{\leaders\vbox to .38em{\vss\hbox to .38em{\hss.\hss}\vss}\vfill}}
+\hbox to \dimexpr\wd0+.76em\relax{\leaders\hbox to .38em{\hss.\hss}\hfill}
+}}
+\right]\notag\\
+&\qquad{}+\underset{\textcolor{blue}{\scriptstyle(\to 0\ \text{for }0<\forall\varepsilon_0<\infty)}}{
+\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{\displaystyle
+\lim_{\hbar\to+0}\left[\text{Correction term}_{B}
+\left(\sim\Theta\left(\frac{1}{\ln(1/\hbar)}\right),\ \text{for }0<\forall\varepsilon_0<\infty\right)\right]
+}}}}
+\label{eq:s8-old-20-1}
+\end{align}
+
+% TODO: Check feedback.md
+\begin{manuscriptparen}[0.94\linewidth]
+where
+\begin{equation}
+\begin{aligned}
+&\text{Correction term}_{B}\coloneqq\\
+&\quad\sum_{\bar r_j>23e}\hbar^{2/18}
+\left(
+\frac{\begin{aligned}
+&\tilde g\bigl(\tilde R=e\bar r_{j+1},\bar r_j,S;\Pi_{\mathrm{odd}}^M,X\bigr)\\
+&\quad{}-\tilde g\bigl(\tilde R=e\bar r_j,\bar r_j,S;\Pi_{\mathrm{add}}^M,X\bigr)
+\end{aligned}}{\varepsilon_0\hbar^{2/18}}
+\right)\\
+&\qquad\times e^2\,\textcolor{red}{\underbrace{\textcolor{black}{\left(
+\frac{\ln\left\{\dfrac{1+\frac{1}{2}\hbar^{\varepsilon_0-3/18}}{1+\hbar^{\varepsilon_0-3/18}}\right\}}{\ln(1/\hbar)}
+\right)}}_{\sim\Theta\left(\dfrac{1}{\ln(1/\hbar)}\right)\ \text{for }0<\forall\varepsilon_0<\infty}}
+\end{aligned}
+\label{eq:s8-p021-e02}
+\end{equation}
+\end{manuscriptparen}
+
+% ======================================================================
+% 22 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{align}
+&\mathord{\cdot}\,\bigl(A_{\lambda}\bigr)_0\bigl(s,\Pi_{\mathrm{odd}}^{M},X\bigr) \notag\\
+&\quad:=\lim_{\hbar\to0}\Biggl[
+  \sum_{\bar r_j>23e}\hbar^{2/18}
+  \left(
+    \frac{\begin{aligned}
+       &g(R=\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X)\\
+       &{}-g(R=\bar r_j,\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X)
+    \end{aligned}}{\varepsilon_0\hbar^{2/18}}
+  \right)
+  {\color{red}\ManuscriptMathWave{\textcolor{black}{e^{i\omega_A(\sigma,\eta,\hbar)}}}}
+  \notag\\
+&\qquad\quad\times e^2\left(
+  -\frac{3}{18}+
+  \frac{\displaystyle
+    {\color{blue}\ManuscriptMathWave{\textcolor{black}{\ln\left(1+\tfrac12\hbar^{{\color{red}\ManuscriptMathWave{\textcolor{black}{\varepsilon_A(\sigma,\eta,\hbar)}}}-3/18}\right)}}\,\text{\textcircled{\scriptsize 1}}}
+  }{\ln(1/\hbar)}\right)
+  \notag\\
+&\qquad\quad+\sum_{\bar r_j>23e}\hbar^{2/18}
+  \frac{h(R=\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X)}{\varepsilon_0}
+  {\color{red}\ManuscriptMathWave{\textcolor{black}{e^{i\omega_A(\sigma,\eta,\hbar)}}}}
+  \notag\\
+&\qquad\qquad\times e\left(
+  -\frac{3}{18}+
+  \frac{\displaystyle
+    {\color{blue}\ManuscriptMathWave{\textcolor{black}{\ln\left(1+\hbar^{{\color{red}\ManuscriptMathWave{\textcolor{black}{\varepsilon_A(\sigma,\eta,\hbar)}}}-3/18}\right)}}\,\text{\textcircled{\scriptsize 2}}}
+  }{\ln(1/\hbar)}\right)\Biggr]
+\label{eq:s8-p022-e01}\\
+\intertext{(Match \textcircled{\scriptsize 1} to the form of \textcircled{\scriptsize 2})}
+&\quad=\lim_{\hbar\to0}\Biggl[
+  \sum_{\bar r_j>23e}\hbar^{2/18}
+  \left(
+    \frac{\begin{aligned}
+       &g(R=\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X)\\
+       &{}-g(R=\bar r_j,\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X)
+    \end{aligned}}{\varepsilon_0\hbar^{2/18}}
+  \right)
+  {\color{red}\ManuscriptMathWave{\textcolor{black}{e^{i\omega_A(\sigma,\eta,\hbar)}}}}
+  \notag\\
+&\qquad\quad\times e^2\left(
+  -\frac{3}{18}+
+  \frac{\displaystyle
+    {\color{blue}\ManuscriptMathWave{\textcolor{black}{\ln\left(1+\hbar^{{\color{red}\ManuscriptMathWave{\textcolor{black}{\varepsilon_A(\sigma,\eta,\hbar)}}}-3/18}\right)}}\,\text{\textcircled{\scriptsize 2}}}
+  }{\ln(1/\hbar)}\right)
+  \notag\\
+&\qquad\quad+\sum_{\bar r_j>23e}\hbar^{2/18}
+  \frac{h(R=\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X)}{\varepsilon_0}
+  {\color{red}\ManuscriptMathWave{\textcolor{black}{e^{i\omega_A(\sigma,\eta,\hbar)}}}}
+  \notag\\
+&\qquad\qquad\times e\left(
+  -\frac{3}{18}+
+  \frac{\displaystyle
+    {\color{blue}\ManuscriptMathWave{\textcolor{black}{\ln\left(1+\hbar^{{\color{red}\ManuscriptMathWave{\textcolor{black}{\varepsilon_A(\sigma,\eta,\hbar)}}}-3/18}\right)}}\,\text{\textcircled{\scriptsize 2}}}
+  }{\ln(1/\hbar)}\right)\Biggr]
+  \notag\\
+% TODO: Check feedback.md
+&\quad+{\color{blue}\underbrace{\textcolor{black}{
+    \lim_{\hbar\to0}\left[
+      \text{Correction term}_{A}\left(
+        \sim O\left(\frac{1}{\ln(1/\hbar)}\right),\ \text{for }0<\forall\varepsilon_A<\infty
+      \right)
+    \right]
+  }}_{(\to0\ \text{for }0<\forall\varepsilon_A<\infty)}}
+\label{eq:s8-old-21-1}
+\end{align}
+
+% TODO: Check feedback.md
+\begin{manuscriptparen}[0.94\linewidth]
+\noindent\uline{where}
+\begin{equation}
+\begin{aligned}
+&\text{Correction term}_{A}:=\\
+&\quad\sum_{\bar r_j>23e}\hbar^{2/18}
+  \left(
+    \frac{\begin{aligned}
+       &g(R=\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X)\\
+       &{}-g(R=\bar r_j,\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X)
+    \end{aligned}}{\varepsilon_0\hbar^{2/18}}
+  \right)e^{i\omega_A(\sigma,\eta,\hbar)}\\
+&\qquad\times e^2\,{\color{red}\underbrace{\textcolor{black}{
+  \left(
+    \frac{\displaystyle\ln\left\{
+      \frac{1+\tfrac12\hbar^{\varepsilon_A-3/18}}{1+\hbar^{\varepsilon_A-3/18}}
+    \right\}}{\ln(1/\hbar)}
+  \right)
+}}_{\displaystyle\sim O\left(\frac{1}{\ln(1/\hbar)}\right)\ \text{for }0<\forall\varepsilon_A<\infty}}
+\end{aligned}
+\label{eq:s8-p022-e02}
+\end{equation}
+\end{manuscriptparen}
+
+% ======================================================================
+% 23 page
+% ======================================================================
+
+% TODO: Check feedback.md
+Under the above confirmation, the following holds for $s\in I\bigl(:\ \sigma\in(1+\frac{1}{2(e-1)},\,1+\frac{1}{2(e-1)}+\delta),\ \eta\in(\gamma_m-\delta,\,\gamma_m+\delta)\bigr)$:
+
+% TODO: Check feedback.md
+\begin{align}
+&\left(B_\lambda\right)_0(s,\Pi_{\mathrm{odd}}^M,X)
+ = \lim_{\hbar\to0}\sum_{\bar r_j>2\zeta e}\hbar^{2/18}
+   \frac{(\Omega_B)_\lambda}{\varepsilon_0} =
+\label{eq:s8-p023-e01}\\
+&\quad = \lim_{\hbar\to0}\sum_{\bar r_j>2\zeta e}\hbar^{2/18}
+\left(
+\begin{aligned}
+ &\frac{\begin{aligned}
+   &\widetilde q(\widetilde R=e\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)\\
+   &\quad {}-\widetilde q(\widetilde R=e\bar r_j,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+  \end{aligned}}{\varepsilon_0\hbar^{2/18}}\,e^2\\
+ &{}+\frac{\widetilde P_h(\widetilde R=e\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)}{\varepsilon_0}\,e
+\end{aligned}
+\right)
+\notag\\
+&\qquad {}\times
+ \ManuscriptMathWave{\left(-\frac{3}{18}
+  +\frac{\ln(1+\hbar^{\varepsilon_0-3/18})}{\ln(1/\hbar)}\right)}_{\text{\textcircled{\(\star\)}}}
+\notag\\
+&\qquad {}+\underset{\textcolor{blue}{(\to 0)}}{\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{%
+  \lim_{\hbar\to0}\left(\text{correction term}_{B}\left(\sim O\left(\frac{1}{\ln(1/\hbar)}\right),\ \text{for }0<{}^{\forall}\varepsilon_0<\infty\right)\right)
+ }}}}
+\label{eq:s8-p023-e02}
+\end{align}
+
+\begin{manuscriptparen}[0.94\linewidth]
+where
+\begin{align}
+\text{\textcircled{\(\star\)}}
+ &= -\frac{3}{18}
+ +\frac{\ln\left(\hbar^{-(3/18-\varepsilon_0)}\{1+\hbar^{3/18-\varepsilon_0}\}\right)}{\ln(1/\hbar)}
+\label{eq:s8-p023-e03}\\
+ &= -\varepsilon_0 + \frac{\ln(1+\hbar^{3/18-\varepsilon_0})}{\ln(1/\hbar)}
+\label{eq:s8-p023-e04}\\
+ &= -\varepsilon_0 + O\left(\frac{1}{\ln(1/\hbar)}\right),\quad
+ \ManuscriptMathWave{\text{for }3/18>\varepsilon_0}
+\label{eq:s8-p023-e05}
+\end{align}
+\end{manuscriptparen}
+
+% TODO: Check feedback.md
+\begin{align}
+&\quad = \int_{2\zeta e}^{\infty}dr\,
+\left(
+\begin{aligned}
+ &\frac{e^2}{\varepsilon_0}
+  \bigl\{\partial_{\widetilde R}\widetilde q(\widetilde R,r,s;\Pi_{\mathrm{odd}}^M,X)\bigr\}_{\widetilde R=er}\\
+ &\quad {}+\frac{e}{\varepsilon_0}\widetilde P_h(\widetilde R=er,r,s;\Pi_{\mathrm{odd}}^M,X)
+\end{aligned}
+\right)(-\varepsilon_0)
+\label{eq:s8-p023-e06}
+\end{align}
+
+% ======================================================================
+% 24 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+={}&\int_{23e}^{\infty}\mathrm{d}r\,
+\left.\left\{
+\begin{aligned}
+&(-e^2)(\partial_{\widetilde R}f)\cdot
+\bigl(\sqrt{r}\,e^{-r/2}\widetilde\theta(r-x)e^{J(r,R(\widetilde R))}/(R(\widetilde R)-r)\bigr)\\
+&{}+(-e^2)f\cdot\partial_{\widetilde R}
+\bigl(\sqrt{r}\,e^{-r/2}\widetilde\theta(r-x)e^{J(r,R(\widetilde R))}/(R(\widetilde R)-r)\bigr)
+\end{aligned}
+\right\}\right|_{\widetilde R=er}\\
+&{}+\int_{23e}^{\infty}\mathrm{d}r\,(-e)f(\widetilde R,s;\Pi_{\mathrm{odd}}^M)
+\left.\partial_r\bigl(\sqrt{r}\,e^{-r/2}\widetilde\theta(r-x)e^{J(r,R(\widetilde R))}/(R(\widetilde R)-r)\bigr)\right|_{\widetilde R=er}.
+\end{aligned}
+\label{eq:s8-p024-e01}
+\end{equation}
+
+\begin{manuscriptparen}[0.94\linewidth]
+As stated above, note that, by the definition of $f$, $f$ is a solution of the following linear differential equation:
+\begin{equation}
+\begin{aligned}
+\partial_{\widetilde R}f(\widetilde R,s;\Pi_{\mathrm{odd}}^M)
+={}&e^{-(s-1)\widetilde R}\widetilde\theta(R(\widetilde R)-x)
+\left[\Pi_{\mathrm{odd}}^M(e^{\widetilde R})e^{-\widetilde R}
+-\frac{1}{\widetilde R}-\frac{1}{s\widetilde R^2}\right]\frac{1}{a(\widetilde R)}\\
+&{}-f(\widetilde R,s;\Pi_{\mathrm{odd}}^M)\cdot\frac{b(\widetilde R)}{a(\widetilde R)}
+\end{aligned}
+\label{eq:s8-p024-e02}
+\end{equation}
+\end{manuscriptparen}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+={}&\int_{23e}^{\infty}\mathrm{d}r\,\left[
+\begin{aligned}
+&(-e^2)\left\{
+\begin{aligned}
+&e^{-(s-1)\widetilde R}\widetilde\theta(R(\widetilde R)-x)
+\left[\Pi_{\mathrm{odd}}^M(e^{\widetilde R})e^{-\widetilde R}
+-\frac{1}{\widetilde R}-\frac{1}{s\widetilde R^2}\right]\frac{1}{a(\widetilde R)}\\
+&{}-f(\widetilde R,s;\Pi_{\mathrm{odd}}^M)\cdot\frac{b(\widetilde R)}{a(\widetilde R)}
+\end{aligned}
+\right\}\\
+&\quad\times\left.\left\{\bigl(\sqrt{r}\,e^{-r/2}\widetilde\theta(r-x)e^{J(r,R(\widetilde R))}/(R(\widetilde R)-r)\bigr)\right\}\right|_{\widetilde R=er}\\
+&{}+(-e^2)f\cdot\left.\partial_{\widetilde R}
+\bigl(\sqrt{r}\,e^{-r/2}\widetilde\theta(r-x)e^{J(r,R(\widetilde R))}/(R(\widetilde R)-r)\bigr)\right|_{\widetilde R=er}\\
+&{}+(-e)f(\widetilde R,s;\Pi_{\mathrm{odd}}^M)\left.\partial_r
+\bigl(\sqrt{r}\,e^{-r/2}\widetilde\theta(r-x)e^{J(r,R(\widetilde R))}/(R(\widetilde R)-r)\bigr)\right|_{\widetilde R=er}
+\end{aligned}
+\right]
+\end{aligned}
+\label{eq:s8-p024-e03}
+\end{equation}
+
+% TODO: Check feedback.md
+(Split into four terms.)
+
+% ======================================================================
+% 25 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&=\int_{23e}^{\infty} dr\,(-e^{2})\,\Biggl\{
+ e^{-(s-1)\tilde{R}}
+ \left[\Pi_{\mathrm{odd}}^{M}(e^{\tilde{R}})e^{-\tilde{R}}
+       -\frac{1}{\tilde{R}}-\frac{1}{s\tilde{R}^{2}}\right]
+ \ManuscriptMathWave{\frac{1}{a(\tilde{R})}}\\
+&\qquad\times\ManuscriptMathWave{\Biggl\{\biggl(
+ \sqrt{r}\,e^{-r/2}\tilde{\theta}(r-x)e^{J(r,R(\tilde{R}))}
+ \big/\bigl(R(\tilde{R})-r\bigr)\biggr)\Biggr\}\Bigg|_{\tilde{R}=er}}
+ \quad\textcolor{blue}{\text{\textcircled{\scriptsize 1}}}\\
+&\quad+\int_{23e}^{\infty} dr\,(-e^{2})\,
+ \bigl(-f(\tilde{R},s;\Pi_{\mathrm{odd}}^{M})\bigr)
+ \frac{b(\tilde{R})}{a(\tilde{R})}\\
+&\qquad\times\Biggl\{\biggl(
+ \sqrt{r}\,e^{-r/2}\tilde{\theta}(r-x)e^{J(r,R(\tilde{R}))}
+ \big/\bigl(R(\tilde{R})-r\bigr)\biggr)\Biggr\}\Bigg|_{\tilde{R}=er}\\
+&\quad+\int_{23e}^{\infty} dr\,(-e^{2})\,f\cdot\\
+&\qquad\partial_{\tilde{R}}\biggl(
+ \sqrt{r}\,e^{-r/2}\tilde{\theta}(r-x)e^{J(r,R(\tilde{R}))}
+ \big/\bigl(R(\tilde{R})-r\bigr)\biggr)\Bigg|_{\tilde{R}=er}\\
+&\quad+\int_{23e}^{\infty} dr\,(-e)\,f(\tilde{R},s;\Pi_{\mathrm{odd}}^{M})\\
+&\qquad\partial_{r}\biggl(
+ \sqrt{r}\,e^{-r/2}\tilde{\theta}(r-x)e^{J(r,R(\tilde{R}))}
+ \big/\bigl(R(\tilde{R})-r\bigr)\biggr)\Bigg|_{\tilde{R}=er}
+\end{aligned}
+\label{eq:s8-p025-e01}
+\end{equation}
+
+\begin{manuscriptparen}[0.94\linewidth]
+Here,
+
+% TODO: Check feedback.md
+\begin{align}
+&\ManuscriptMathWave{\Biggl\{1\big/\bigl(a(\tilde{R})\bigr)\Big|_{\tilde{R}=er}\Biggr\}
+ \cdot\Biggl\{\sqrt{r}\,e^{-r/2}\tilde{\theta}(r-x)e^{J(r,R(\tilde{R}))}
+ \big/\bigl(R(\tilde{R})-r\bigr)\Biggr\}\Bigg|_{\tilde{R}=er}}
+ \quad\textcolor{blue}{\text{\textcircled{\scriptsize 1}}}\notag\\
+&\mathrel{\vcentcolon\!\equiv}\Biggl(\biggl(
+ \frac{1}{R(\tilde{R})-r}\sqrt{r}\,e^{-r/2}e^{J(r,R(\tilde{R}))}
+ \biggr)\Bigg|_{r=\tilde{R}/e}\Biggr)_{\tilde{R}=er}^{-1}\notag\\
+&\qquad\cdot\Biggl\{\sqrt{r}\,e^{-r/2}\tilde{\theta}(r-x)e^{J(r,R(\tilde{R}=er))}
+ \big/\bigl(R(\tilde{R}=er)-r\bigr)\Biggr\}
+ \label{eq:s8-p025-e02}\\
+&=\Biggl(\frac{1}{R(\tilde{R})-\tilde{R}/e}\sqrt{\tilde{R}/e}\,
+ e^{-(\tilde{R}/e)/2}e^{J(\tilde{R}/e,R(\tilde{R}))}\Biggr)_{\tilde{R}=er}^{-1}\notag\\
+&\qquad\Biggl\{\sqrt{r}\,e^{-r/2}\tilde{\theta}(r-x)e^{J(r,R(\tilde{R}=er))}
+ \big/\bigl(R(\tilde{R}=er)-r\bigr)\Biggr\}
+ \label{eq:s8-p025-e03}\\
+&=\Biggl(\frac{1}{R(\tilde{R}=er)-r}\sqrt{r}\,e^{-r/2}e^{J(r,R(\tilde{R}=er))}\Biggr)^{-1}\notag\\
+&\qquad\Biggl\{\sqrt{r}\,e^{-r/2}\tilde{\theta}(r-x)e^{J(r,R(\tilde{R}=er))}
+ \big/\bigl(R(\tilde{R}=er)-r\bigr)\Biggr\}
+ \label{eq:s8-p025-e04}\\
+% TODO: Check feedback.md
+&=\theta(r-x)
+ \label{eq:s8-p025-e05}
+\end{align}
+\end{manuscriptparen}
+
+% ======================================================================
+% 26 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&= \int_{2\zeta e}^{\infty}\!\mathrm{d}r\,(-e^{2})
+   \left\{e^{-(s-1)er}
+   \left[\Pi_{\mathrm{odd}}^{M}(er)e^{-er}
+   -\frac{1}{er}-\frac{1}{s(er)^{2}}\right]\cdot\theta(r-X)\right\}\\
+&\quad +\int_{2\zeta e}^{\infty}\!\mathrm{d}r\,(-e^{2})
+   \bigl(-f(\widetilde R,s;\Pi_{\mathrm{odd}}^{M})\bigr)
+   \ManuscriptMathWave{\left(\frac{b(\widetilde R)}{a(\widetilde R)}\right)}\\
+&\qquad \ManuscriptMathWave{{}\times
+   \left.\left\{\left(\sqrt{r}\,e^{-r/2}\widetilde\theta(r-X)
+   e^{J(r,R(\widetilde R))}\big/\bigl(R(\widetilde R)-r\bigr)\right)\right\}
+   \right|_{\widetilde R=er}}
+   \quad\text{\color{blue}\textcircled{\scriptsize 2}}\\
+&\quad +\int_{2\zeta e}^{\infty}\!\mathrm{d}r\,(-e^{2})\,f\cdot
+   \partial_{\widetilde R}\left(\sqrt{r}\,e^{-r/2}\widetilde\theta(r-X)
+   e^{J(r,R(\widetilde R))}\big/\bigl(R(\widetilde R)-r\bigr)\right)
+   \bigg|_{\widetilde R=er}\\
+&\quad +\int^{\infty}\!\mathrm{d}r\,(-e)\,
+   f(\widetilde R,s;\Pi_{\mathrm{odd}}^{M})\,
+   \partial_r\left(\sqrt{r}\,e^{-r/2}\widetilde\theta(r-X)
+   e^{J(r,R(\widetilde R))}\big/\bigl(R(\widetilde R)-r\bigr)\right)
+   \bigg|_{\widetilde R=er}
+\end{aligned}
+\label{eq:s8-p026-e01}
+\end{equation}
+
+\begin{manuscriptparen}[0.94\linewidth]
+Furthermore,
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\ManuscriptMathWave{
+   \left(\frac{b(\widetilde R)}{a(\widetilde R)}\right)\times
+   \left.\left\{\left(\sqrt{r}\,e^{-r/2}\widetilde\theta(r-X)
+   e^{J(r,R(\widetilde R))}\big/\bigl(R(\widetilde R)-r\bigr)\right)\right\}
+   \right|_{\widetilde R=er}}
+   \quad\text{\color{blue}\textcircled{\scriptsize 2}}\\
+&\mathrel{:\!\equiv}
+\left(
+\begin{aligned}
+&\frac{
+   (1/e^{2})\left[
+   \begin{aligned}
+   &+e^{2}\partial_{\widetilde R}\left(\frac{1}{R(\widetilde R)-r}
+      \sqrt{r}\,e^{-r/2}e^{J(r,R(\widetilde R))}\right)\\
+   &+e\,\partial_r\left(\frac{1}{R(\widetilde R)-r}
+      \sqrt{r}\,e^{-r/2}e^{J(r,R(\widetilde R))}\right)
+   \end{aligned}
+   \right]_{r=\widetilde R/e}
+}{
+   \left.\left[\frac{1}{R(\widetilde R)-r}
+      \sqrt{r}\,e^{-r/2}e^{J(r,R(\widetilde R))}\right]\right|_{r=\widetilde R/e}
+}\\
+&\quad \left\{\left(\sqrt{r}\,e^{-r/2}\widetilde\theta(r-X)
+   e^{J(r,R(\widetilde R))}\big/\bigl(R(\widetilde R)-r\bigr)\right)\right\}
+\end{aligned}
+\right)_{\widetilde R=er}
+\end{aligned}
+\label{eq:s8-p026-e02}
+\end{equation}
+\end{manuscriptparen}
+
+% ======================================================================
+% 27 page
+% ======================================================================
+
+\begingroup
+% TODO: Check feedback.md
+\newcommand{\MsSectionEightPageTwentySevenCancel}[1]{%
+  \begingroup
+  \setbox0=\hbox{$\displaystyle #1$}%
+  \rlap{\raisebox{-\dp0}[0pt][0pt]{%
+    \textcolor{blue}{\resizebox{\the\wd0}{\the\dimexpr\ht0+\dp0\relax}{%
+      \rotatebox{15}{\rule{4em}{0.35pt}}}}}}%
+  \box0
+  \endgroup
+}
+\begin{manuscriptparen}[0.94\linewidth]
+\begin{align}
+% TODO: Check feedback.md
+&= \left(
+  \begin{aligned}
+  &\frac{
+    (1/e^{2})\left[
+      \begin{aligned}
+      &+e^{2}\partial_{\tilde R}\left(\frac{1}{R(\tilde R)-r}\sqrt{r}\,e^{-r/2}e^{J(r,R(\tilde R))}\right)\\
+      &+e\,\partial_r\left(\frac{1}{R(\tilde R)-r}\sqrt{r}\,e^{-r/2}e^{J(r,R(\tilde R))}\right)
+      \end{aligned}
+    \right]_{r=\tilde R/e}
+  }{
+    \left[\frac{1}{R(\tilde R)-\frac{\tilde R}{e}}\sqrt{\frac{\tilde R}{e}}\,e^{-\frac{\tilde R/e}{2}}e^{J(\frac{\tilde R}{e},R(\tilde R))}\right]
+  }\\
+  &\qquad\left\{\left(\sqrt{r}\,e^{-r/2}\tilde\delta(r-x)e^{J(r,R(\tilde R))}\big/\bigl(R(\tilde R)-r\bigr)\right)\right\}
+  \end{aligned}
+  \right)_{\tilde R=er}
+  \label{eq:s8-p027-e01}\\
+% TODO: Check feedback.md
+&= \left(
+  \begin{aligned}
+  &\frac{
+    (1/e^{2})\left[
+      \begin{aligned}
+      &+e^{2}\partial_{\tilde R}\left(\frac{1}{R(\tilde R)-r}\sqrt{r}\,e^{-r/2}e^{J(r,R(\tilde R))}\right)\\
+      &+e\,\partial_r\left(\frac{1}{R(\tilde R)-r}\sqrt{r}\,e^{-r/2}e^{J(r,R(\tilde R))}\right)
+      \end{aligned}
+    \right]_{r=\tilde R/e}
+  }{
+    \MsSectionEightPageTwentySevenCancel{\left[\frac{1}{R(\tilde R=er)-r}\sqrt{r}\,e^{-\frac{r}{2}}e^{J(r,R(\tilde R=er))}\right]}
+  }\\
+  &\qquad\MsSectionEightPageTwentySevenCancel{\left\{\left(\sqrt{r}\,e^{-r/2}\tilde\delta(r-x)e^{J(r,R(\tilde R=er))}\big/\bigl(R(\tilde R=er)-r\bigr)\right)\right\}}
+  \end{aligned}
+  \right)_{\tilde R=er}
+  \label{eq:s8-p027-e02}\\
+&= \left(
+  (1/e^{2})\left[
+    \begin{aligned}
+    &+e^{2}\partial_{\tilde R}\left(\frac{1}{R(\tilde R)-r}\sqrt{r}\,e^{-r/2}e^{J(r,R(\tilde R))}\right)\\
+    &+e\,\partial_r\left(\frac{1}{R(\tilde R)-r}\sqrt{r}\,e^{-r/2}e^{J(r,R(\tilde R))}\right)
+    \end{aligned}
+  \right]_{r=\tilde R/e}
+  \right)_{\tilde R=er}
+  \label{eq:s8-p027-e03}\\
+% TODO: Check feedback.md
+&= \begin{aligned}[t]
+  &\left(
+    (1/e^{2})\left.\left[
+      \begin{aligned}
+       &e^{2}\phi(\tilde R,r)\\
+       &\quad+e\,\varphi(\tilde R,r)
+      \end{aligned}
+    \right]\right|_{r=\tilde R/e}
+   \right)_{\tilde R=er}\\
+  &\qquad\left(
+    \begin{aligned}
+      \phi(\tilde R,r)&\mathrel{:\!\equiv}\partial_{\tilde R}\left(\frac{1}{R(\tilde R)-r}\sqrt{r}\,e^{-r/2}e^{J(r,R(\tilde R))}\right)\\
+      \varphi(\tilde R,r)&\mathrel{:\!\equiv}\partial_r\left(\frac{1}{R(\tilde R)-r}\sqrt{r}\,e^{-r/2}e^{J(r,R(\tilde R))}\right)
+    \end{aligned}
+  \right)
+  \end{aligned}
+  \label{eq:s8-p027-e04}\\
+&= \left(\phi(\tilde R,\tilde R/e)+(1/e)\varphi(\tilde R,\tilde R/e)\right)_{\tilde R=er}
+  \label{eq:s8-p027-e05}\\
+&= \phi(er,r)+(1/e)\varphi(er,r)
+  \label{eq:s8-p027-e06}
+\end{align}
+\end{manuscriptparen}
+\endgroup
+
+% ======================================================================
+% 28 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{align}
+&= \int_{2\zeta e}^{\infty} dr\,(-e^{2})
+\left\{e^{-(s-1)er}
+\left[\Pi_{\mathrm{odd}}^{M}(e^{er})e^{-er}
+-\frac{1}{er}-\frac{1}{s\cdot(er)^{2}}\right]\cdot\theta(r-X)\right\}
+\notag\\
+&\quad +\int_{2\zeta e}^{\infty} dr\,(-e^{2})
+\left(-f(\widetilde{R},s;\Pi_{\mathrm{odd}}^{M})\right)
+\left(\phi(er,r)+(1/e)\varphi(er,r)\right)
+\notag\\
+&\quad +\int_{2\zeta e}^{\infty} dr\,(-e^{2})f\,\phi(er,r)
+\notag\\
+&\quad +\int^{\infty} dr\,(-e)f(\widetilde{R},s;\Pi_{\mathrm{odd}}^{M})\,\varphi(er,r)
+\label{eq:s8-p028-e01}
+\end{align}
+
+% TODO: Check feedback.md
+% Figure 1: x_min=154, y_min=219, x_max=676, y_max=612
+\noindent\textit{[Figure placeholder 1]}\par
+
+% TODO: Check feedback.md
+\begin{equation}
+{}= \int_{2\zeta e}^{\infty} dr\,(-e^{2})
+\left\{e^{-(s-1)er}
+\left[\Pi_{\mathrm{odd}}^{M}(e^{er})e^{-er}
+-\frac{1}{er}-\frac{1}{s\cdot(er)^{2}}\right]\cdot\theta(r-X)\right\}
+\label{eq:s8-p028-e02}
+\end{equation}
+
+(Divide the integration interval into $r\geq X+1$ and $2\zeta e\leq r<X+1$.)
+
+% ======================================================================
+% 29 page
+% ======================================================================
+
+% TODO: Check feedback.md
+Next, we analyze $A_\lambda(s,\Pi_{\mathrm{odd}}^{M},X)$. The domain \uwave{is extended to} $\ManuscriptMathWave{s\in D_0\cup I}$.
+
+Correspondingly, let us naturally extend
+``$\sum_p\operatorname{arctanh}(p^{-s})-E_1\bigl((s-1)e\cdot(X+1)\bigr)$'' in Eq.~\eqref{eq:s8-old-28-1} to
+``the analytic continuation of $\sum_p\operatorname{arctanh}(p^{-s})-E_1\bigl((s-1)e\cdot(X+1)\bigr)$
+$\bigl(=\ln\zeta(s)-\tfrac12\ln\zeta(2s)-E_1\bigl((s-1)e(X+1)\bigr)\bigr)$.'' Namely,
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\ManuscriptMathWave{(B_\lambda)_0(s)=-\frac{e}{s}\left[\ln\zeta(s)-\frac12\ln\zeta(2s)-E_1\bigl((s-1)e(X+1)\bigr)\right]}\\
+&\qquad\qquad\ManuscriptMathWave{{}+\bigl[\mathcal N(s),\;\text{holomorphic for }s\ne0\bigr]}
+\end{aligned}
+\label{eq:s8-old-29-1}
+\end{equation}
+
+Under this natural extension, note the following lemma.
+
+\medskip
+\noindent\textbf{Lemma.}\par
+% TODO: Check feedback.md
+Let $s\,(=\sigma+i\eta)\in D_0\cup I$. Also, let $0<\hbar<1/64$. $(B_\lambda)_0(s)$ is defined by Eq.~\eqref{eq:s8-old-29-1} and does not depend on the parameter $\varepsilon_0$. Also, $w_\lambda(s,\hbar)$ is defined for $\sigma>1/2$ by the following formula and does not depend on the parameter $\varepsilon_0$.
+% TODO: Check feedback.md
+\begin{align}
+w_\lambda(s,\hbar)&:=\varepsilon_0\,\overline{W}_\lambda(s,\hbar)
+\label{eq:s8-p029-e01}\\
+&=\sum_{\bar r_j>23/e}\hbar^{2/\beta}
+\left(
+\begin{aligned}
+&\frac{\begin{aligned}
+&g_\lambda(R=\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X)\\
+&\quad{}-g_\lambda(R=\bar r_j,\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X)
+\end{aligned}}{\hbar^{2/\beta}}\\
+&\quad{}+h_\lambda(R=\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X)
+\end{aligned}
+\right)
+\label{eq:s8-p029-e02}
+\end{align}
+
+% ======================================================================
+% 30 page
+% ======================================================================
+
+Then, for $s\in D_0\cup I$, suppose that there exist positive real constants $c,C$ ($c<C$) and that the following hold:
+\begin{align}
+\bullet\quad &c<\lvert w_\lambda(s,k)\rvert<C\qquad\text{for }\forall k\ (\in(0,1/64))
+\label{eq:s8-p030-e01}\\
+\bullet\quad &c<\lvert B_\lambda(s)\rvert<C.
+\label{eq:s8-p030-e02}
+\end{align}
+
+% TODO: Check feedback.md
+Furthermore, define $\varepsilon_A(\sigma,\eta,k)$ by the following formula.
+\begin{equation}
+\varepsilon_A(\sigma,\eta,k):=\frac{3}{18}-
+\frac{\ln\left(\left(\frac{1}{k}\right)^{\left\lvert\frac{\varepsilon_0(B_\lambda)_0(s)}{w_\lambda(s,k)}\right\rvert-3/18}-1\right)}{\ln(1/k)}.
+\label{eq:s8-p030-e03}
+\end{equation}
+Under these conditions, $\frac{3}{18}-\frac{\ln 2}{\ln(1/k)}>0$ and $\frac{c}{C}>0$ hold. Thus, $\varepsilon_0$ can be chosen to satisfy the following:
+\begin{equation}
+0<\varepsilon_0\leq\left(\frac{3}{18}-\frac{\ln 2}{\ln(1/k)}\right)\frac{c}{C}.
+\label{eq:s8-p030-e04}
+\end{equation}
+Then, if we adopt this $\varepsilon_0$,
+\begin{equation}
+0<\varepsilon_A(\sigma,\eta,k)<3/18\qquad\text{for }s\in D_0\cup I
+\label{eq:s8-p030-e05}
+\end{equation}
+holds.\quad //
+
+\medskip
+% TODO: Check feedback.md
+\noindent Note) Set $\varepsilon_0\lvert K(s,k)\rvert:=\varepsilon_0\lvert B_\lambda(s)/w_\lambda(s,k)\rvert$.
+
+First, from the condition $0<k<1/64$, we have $1/k>64$.
+\begin{align}
+&\therefore\quad \ln(1/k)>\ln 64\ (=6\ln 2)
+\label{eq:s8-p030-e06}\\
+&\Longleftrightarrow\quad \frac{1}{\ln(1/k)}<\frac{1}{6\ln 2}
+\quad\Longleftrightarrow\quad \frac{\ln 2}{\ln(1/k)}<\frac{1}{6}.
+\label{eq:s8-p030-e07}
+\end{align}
+i.e., $\frac{1}{6}-\frac{\ln 2}{\ln(1/k)}>0$ holds.
+
+% ======================================================================
+% 31 page
+% ======================================================================
+
+Therefore, the small positive parameter $\epsilon_0$ can be chosen so that the following holds:
+% TODO: Check feedback.md
+\begin{equation}
+\left(\frac{1}{6}-\frac{\ln 2}{\ln(1/\hbar)}\right)\frac{c}{C}
+\geq \epsilon_0>0.
+\label{eq:s8-old-31-1}
+\end{equation}
+
+Then
+\begin{equation}
+\eqref{eq:s8-old-31-1}\Longrightarrow
+\frac{c}{C}\geq
+\frac{\epsilon_0}{\dfrac{1}{6}-\dfrac{\ln 2}{\ln(1/\hbar)}}\;(>0).
+\label{eq:s8-p031-e01}
+\end{equation}
+
+Hence,
+\begin{align}
+\Longrightarrow\quad \frac{C}{c}
+&\leq \frac{\dfrac{1}{6}-\dfrac{\ln 2}{\ln(1/\hbar)}}{\epsilon_0}
+\label{eq:s8-p031-e02}\\
+\Longrightarrow\quad \epsilon_0\frac{C}{c}
+&\leq \frac{1}{6}-\frac{\ln 2}{\ln(1/\hbar)}.
+\label{eq:s8-old-31-2}
+\end{align}
+
+Now,
+% TODO: Check feedback.md
+\begin{align}
+(0<)\,c &< \left|(B_\lambda)_0(s)\right|<C
+\label{eq:s8-p031-e03}\\
+(0<)\,c &< \left|w_\lambda(s,t)\right|<C.
+\label{eq:s8-p031-e04}
+\end{align}
+From these,
+\begin{equation}
+\left|\frac{(B_\lambda)_0(s)}{w_\lambda(s,t)}\right|
+<\frac{C}{c}
+\qquad\therefore\quad
+\epsilon_0\left|\frac{(B_\lambda)_0(s)}{w_\lambda(s,t)}\right|
+<\epsilon_0\frac{C}{c}.
+\label{eq:s8-old-31-3}
+\end{equation}
+
+Substituting \eqref{eq:s8-old-31-3} into the left-hand side of \eqref{eq:s8-old-31-2},
+% TODO: Check feedback.md
+\begin{align}
+\epsilon_0\left|\frac{(B_\lambda)_0(s)}{w_\lambda(s,t)}\right|
+&<\frac{1}{6}-\frac{\ln 2}{\ln(1/\hbar)}
+\label{eq:s8-p031-e05}\\
+\Longleftrightarrow\quad \epsilon_0\left|\alpha(s,t)\right|-3/18
+&<-\ln 2/\ln(1/\hbar)
+\qquad\left(\alpha(s,t)\coloneqq\frac{(B_\lambda)_0(s)}{w_\lambda(s,t)}\right)
+\label{eq:s8-p031-e06}\\
+\Longleftrightarrow\quad \hbar^{\epsilon_0\left|\alpha(s,t)\right|-3/18}
+&>\hbar^{-\ln 2/\ln(1/\hbar)}.
+\label{eq:s8-p031-e07}
+\end{align}
+
+% ======================================================================
+% 32 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\left.
+\begin{aligned}
+&\Longleftrightarrow\quad
+\hbar^{\varepsilon_0\lvert\alpha(S,\hbar)\rvert-3/18}-1
+>\hbar^{-\ln 2/\ln(1/\hbar)}-1
+\\[-0.2ex]
+&\qquad\qquad
+\left(
+\begin{aligned}
+&=e^{(\ln\hbar)\left(-\frac{\ln 2}{\ln(1/\hbar)}\right)}-1\\
+&=e^{\ln 2}-1=1>0
+\end{aligned}
+\right)
+\end{aligned}
+\right\}
+\label{eq:s8-old-32-1}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{align}
+\Longrightarrow\quad &
+\ln\left(\hbar^{\varepsilon_0\lvert\alpha(S,\hbar)\rvert-3/18}-1\right)
+>\ln 1=0
+\label{eq:s8-p032-e01}\\
+\Longrightarrow\quad &
+\frac{\ln\left(\hbar^{\varepsilon_0\lvert\alpha(S,\hbar)\rvert-3/18}-1\right)}{\ln(1/\hbar)}>0
+\label{eq:s8-p032-e02}\\
+\Longrightarrow\quad &
+-\frac{\ln\left(\hbar^{\varepsilon_0\lvert\alpha(S,\hbar)\rvert-3/18}-1\right)}{\ln(1/\hbar)}<0
+\label{eq:s8-p032-e03}\\
+\Longrightarrow\quad &
+\frac{3}{18}-\frac{\ln\left(\hbar^{\varepsilon_0\lvert\alpha(S,\hbar)\rvert-3/18}-1\right)}{\ln(1/\hbar)}<\frac{3}{18}
+\label{eq:s8-p032-e04}\\
+\Longrightarrow\quad &
+\varepsilon_A(\sigma,\eta,\hbar)<\frac{3}{18}.
+\label{eq:s8-p032-e05}
+\end{align}
+
+Next, we show that $\varepsilon_A(\sigma,\eta,\hbar)>0$ holds.
+
+% TODO: Check feedback.md
+By assumption,
+\begin{equation}
+\varepsilon_0\lvert\alpha(S,\hbar)\rvert>0
+\label{eq:s8-p032-e06}
+\end{equation}
+holds.
+\begin{align}
+\eqref{eq:s8-p032-e06}\quad\Longleftrightarrow\quad &
+\varepsilon_0\lvert\alpha(S,\hbar)\rvert-\frac{3}{18}>-\frac{3}{18}
+\label{eq:s8-p032-e07}\\
+\Longleftrightarrow\quad &
+\hbar^{\varepsilon_0\lvert\alpha(S,\hbar)\rvert-3/18}
+<\hbar^{-3/18}\left(<\hbar^{-3/18}+1\right)
+\label{eq:s8-p032-e08}\\
+\Longrightarrow\quad &
+\hbar^{\varepsilon_0\lvert\alpha(S,\hbar)\rvert-3/18}<\hbar^{-3/18}+1
+\label{eq:s8-p032-e09}
+\end{align}
+
+% ======================================================================
+% 33 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\Longleftrightarrow\quad k^{\varepsilon_0\lvert\alpha(s,k)\rvert-3/18}-1 < k^{-3/18}
+\label{eq:s8-old-33-1}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{manuscriptparen}[0.94\linewidth]
+Here, since by Eq.~(32.1) the left-hand side of Eq.~\eqref{eq:s8-old-33-1} is $>1>0$, taking the logarithms of both sides gives
+\end{manuscriptparen}
+
+% TODO: Check feedback.md
+\begin{align}
+\Longleftrightarrow\quad
+&\ln\!\left(k^{\varepsilon_0\lvert\alpha(s,k)\rvert-3/18}-1\right)
+ < \ln k^{-3/18}\quad\left(=+\frac{3}{18}\ln(1/k)\right)
+\label{eq:s8-p033-e01}\\
+\Longleftrightarrow\quad
+&-\frac{\ln\!\left(k^{\varepsilon_0\lvert\alpha(s,k)\rvert-3/18}-1\right)}{\ln(1/k)}
+ > -\frac{3}{18}
+\label{eq:s8-p033-e02}\\
+\Longleftrightarrow\quad
+&\frac{3}{18}-\frac{\ln\!\left(k^{\varepsilon_0\lvert\alpha(s,k)\rvert-3/18}-1\right)}{\ln(1/k)}
+ > 0
+\label{eq:s8-p033-e03}\\
+\Longleftrightarrow\quad
+&\Sigma_A(\sigma,\eta,k)>0
+\label{eq:s8-p033-e04}
+\end{align}
+
+From the above, under the stated condition, indeed
+\begin{equation}
+0<\Sigma_A(\sigma,\eta,k)<3/18
+\label{eq:s8-p033-e05}
+\end{equation}
+% TODO: Check feedback.md
+with $0<\varepsilon_0<\left(\frac{1}{8}-\frac{\ln 2}{\ln(1/k)}\right)\frac{c}{c'}$ holds. $//$
+
+% ======================================================================
+% 34 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\textcolor{blue}{11/26}\par
+
+With the above preparations, the following holds for $s\in D_0\cup I$.
+
+% TODO: Check feedback.md
+(However, choose $\varepsilon_0$ so as to satisfy the condition of the preceding lemma: $0<\varepsilon_0\leq\left(\frac{3}{18}-\frac{\ln 2}{\ln(1/\hbar)}\right)\frac{c}{c'}$.)
+
+% TODO: Check feedback.md
+\begin{align}
+&A_\lambda(s,\Pi_{\mathrm{odd}}^{M},X)
+ =\lim_{\hbar\to 0}\sum_{\bar r_j>2\text{[unreadable]}e}
+ \hbar^{2/18}\frac{(\Omega_A)_\lambda}{\varepsilon_0}=
+ \label{eq:s8-p034-e01}\\
+&\quad=\lim_{\hbar\to 0}\sum_{\bar r_j>2\text{[unreadable]}e}
+ \hbar^{2/18}\,
+ \textcolor{red}{\ManuscriptMathWave{\textcolor{black}{e^{i\omega_A(\sigma,\eta,\hbar)}}}}
+ \Biggl\{\notag\\
+&\qquad \left(
+ \frac{g(R=\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X)
+       -g(R=\bar r_j,\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X)}
+      {\varepsilon_0\hbar^{2/18}}
+ \right)e^2\notag\\
+&\qquad\quad+\frac{h(R=\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X)}{\varepsilon_0}\,e
+ \Biggr\}\notag\\
+&\qquad\quad\times\Biggl\{-\frac{3}{18}+
+ \frac{\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{\ln\!\left(1+\hbar^{\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{\varepsilon_A(\sigma,\eta,\hbar)}}}-3/18}\right)}}}}{\ln(1/\hbar)}
+ \,\textcolor{blue}{\text{\raisebox{1ex}{\textcircled{\scriptsize 2}}}}
+ \Biggr\}\notag\\
+&\qquad+\lim_{\hbar\to 0}\left\{
+ \underset{\textcolor{blue}{(\to 0)}}{\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{
+ \text{correction term}_{A}\!\left(\sim O\!\left(\frac{1}{\ln(1/\hbar)}\right),\ \text{for }0<\forall\varepsilon_A(\sigma,\eta,\hbar)<\infty\right)
+ }}}}\right\}
+ \label{eq:s8-p034-e02}
+\end{align}
+
+\begin{manuscriptparen}[0.94\linewidth]
+
+Furthermore, if $0<\varepsilon_A(\sigma,\eta,\hbar)<3/18$, the following clearly holds:
+
+\begin{equation}
+\begin{aligned}
+&\lim_{\hbar\to 0}\left\{-\frac{3}{18}+
+ \frac{\ln\!\left(1+\hbar^{\varepsilon_A(\sigma,\eta,\hbar)-3/18}\right)}{\ln(1/\hbar)}\right\}\\
+&\quad=\lim_{\hbar\to 0}\bigl(-\varepsilon_A(\sigma,\eta,\hbar)\bigr).
+\end{aligned}
+\label{eq:s8-p034-e03}
+\end{equation}
+
+\end{manuscriptparen}
+
+% ======================================================================
+% 35 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\ifdefined\textmusicalnote\textmusicalnote\,\textmusicalnote\else\textit{[two musical notes]}\fi\par
+
+% TODO: Check feedback.md
+\begin{align}
+&\sim \lim_{\hbar\to 0} e^{i\omega_A(\sigma,\eta,\hbar)}
+ \sum_{\bar r_j>23e}\hbar^{2/18}
+ \left\{
+ \begin{aligned}
+ &\left(
+ \frac{\begin{aligned}
+ &g(R=\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)\\
+ &\quad{}-g(R=\bar r_j,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+ \end{aligned}}{\varepsilon_0\hbar^{2/18}}
+ \right)e^2\\
+ &\quad{}+\frac{h(R=\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)}{\varepsilon_0}\,e
+ \end{aligned}
+ \right\}\notag\\
+&\qquad\times\bigl(-\varepsilon_A(\sigma,\eta,\hbar)\bigr)
+ \label{eq:s8-p035-e01}\\[0.5em]
+&\sim \int_{23e}^{\infty} dr\,\frac{1}{\varepsilon_0}
+ \left\{
+ \begin{aligned}
+ &\bigl(\partial_R g(R,r,s;\Pi_{\mathrm{odd}}^M,X)\bigr)_{R=r}e^2\\
+ &\quad{}+h(R=r,r,s;\Pi_{\mathrm{odd}}^M,X)\,e
+ \end{aligned}
+ \right\}\notag\\
+&\qquad\times\bigl(-(\varepsilon_A)_0(\sigma,\eta)\bigr)
+ e^{i(\omega_A)_0(\sigma,\eta)}
+ \label{eq:s8-p035-e02}
+\end{align}
+
+% TODO: Check feedback.md
+\begin{manuscriptparen}[0.94\linewidth]
+where we have set
+\begin{align}
+\lim_{\hbar\to 0}\varepsilon_A(\sigma,\eta,\hbar)
+ &\equiv\!:\; (\varepsilon_A)_0(\sigma,\eta),
+ \label{eq:s8-p035-e03}\\
+\lim_{\hbar\to 0}\omega_A(\sigma,\eta,\hbar)
+ &= (\omega_A)_0(\sigma,\eta).
+ \label{eq:s8-p035-e04}
+\end{align}
+\end{manuscriptparen}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\sim \frac{(\varepsilon_A)_0(\sigma,\eta)}{\varepsilon_0}
+ e^{i(\omega_A)_0(\sigma,\eta)}\frac{s-1}{s}\,e^{2(s-1/4)}
+ \int_{23e}^{\infty}dr\cdot r^{-s-1/2}e^{-(s-\frac{1}{2})r}\\
+&\qquad\bigl(\sim A_\lambda(s;\Pi_{\mathrm{odd}}^M,X)\bigr)
+\end{aligned}
+\label{eq:s8-p035-e05}
+\end{equation}
+
+% TODO: Check feedback.md
+And, although this will be proved rigorously at \ifdefined\textmusicalnote\textmusicalnote\,\textmusicalnote\else\textit{[two musical notes]}\fi, at the same time $A_\lambda(s;\Pi_{\mathrm{odd}}^M,X)$ is also something that satisfies the following:
+\begin{equation}
+\lim_{\hbar\to 0}A_\lambda(s;\Pi_{\mathrm{odd}}^M,X)
+ = -(B_\lambda)_0(s)
+\label{eq:s8-p035-e06}
+\end{equation}
+This is also the case.
+
+% TODO: Check feedback.md
+\hfill (End of \S\ 8)\quad $/\!/$\par
+

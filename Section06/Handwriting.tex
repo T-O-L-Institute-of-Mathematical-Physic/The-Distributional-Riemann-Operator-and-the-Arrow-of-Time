@@ -1,0 +1,761 @@
+% ======================================================================
+% 1 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\section*{\S 6\quad Superoscillatory integration on the quantum space $\tilde{\xi}$ (at the initial time), and renormalization of the $A$ term \& renormalization of the $B$ term}
+
+% TODO: Check feedback.md
+Here, for each $\overline{r_j}$, we adopt the following classification with respect to $\sum_{R_n>22\epsilon}$.
+
+% TODO: Check feedback.md
+\begin{equation}
+\bullet\quad \mathrm{In}_{2L}(j) \mathrel{:\!\equiv}
+\left(\begin{array}{@{}l@{}}
+\text{the set of $n$ such that the point $R_n$}\\
+\text{(on the $\tilde{\xi}$-axis) lies in the range shown}\\
+\text{in the figure on the right ($\tilde{\xi}$-axis)}
+\end{array}\right)
+\label{eq:s6-p001-e01}
+\end{equation}
+% Figure 1 bbox (normalized): x_min=556, y_min=313, x_max=775, y_max=343
+\noindent\textit{[Figure placeholder 1]}\par
+
+\begin{equation}
+\bullet\quad \mathrm{In}_{2M}(j) \mathrel{:\!\equiv}
+\left(\begin{array}{@{}l@{}}
+\text{the set of $n$ such that $R_n$ lies in the range}\\
+\text{shown in the figure on the right}
+\end{array}\right)
+\label{eq:s6-p001-e02}
+\end{equation}
+% Figure 2 bbox (normalized): x_min=563, y_min=386, x_max=746, y_max=419
+\noindent\textit{[Figure placeholder 2]}\par
+
+\begin{equation}
+\bullet\quad \mathrm{In}_{2R}(j) \equiv
+\left(\begin{array}{@{}l@{}}
+\text{the set of $n$ such that $R_n$ lies in the range}\\
+\text{shown in the figure on the right}
+\end{array}\right)
+\label{eq:s6-p001-e03}
+\end{equation}
+% Figure 3 bbox (normalized): x_min=570, y_min=476, x_max=746, y_max=512
+\noindent\textit{[Figure placeholder 3]}\par
+
+% TODO: Check feedback.md
+\begin{manuscriptparen}[0.94\linewidth]
+where
+
+\noindent $\star_j\mathrel{:\!\equiv}{}$\enspace
+\begin{manuscriptparen}[0.76\linewidth]
+the solution $R$ of the equation in $R$:
+\begin{equation}
+\frac{R+Re^{-\mu(R)}}{2}=\overline{r_j}
+\label{eq:s6-p001-e04}
+\end{equation}
+\end{manuscriptparen}
+\end{manuscriptparen}
+
+% TODO: Check feedback.md
+\begin{equation}
+\bullet\quad \mathrm{In}_{4L}(j) \equiv
+\left(\begin{array}{@{}l@{}}
+\text{the set of $n$ such that $R_ne^{-\mu_n}$ lies in the range}\\
+\text{shown in the figure on the right}
+\end{array}\right)
+\label{eq:s6-p001-e05}
+\end{equation}
+% Figure 4 bbox (normalized): x_min=569, y_min=648, x_max=750, y_max=694
+\noindent\textit{[Figure placeholder 4]}\par
+
+\begin{equation}
+\bullet\quad \mathrm{In}_{4M}(j) \equiv
+\left(\begin{array}{@{}l@{}}
+\text{the set of $n$ such that $R_ne^{-\mu_n}$ lies in the range}\\
+\text{shown in the figure on the right}
+\end{array}\right)
+\label{eq:s6-p001-e06}
+\end{equation}
+% Figure 5 bbox (normalized): x_min=565, y_min=740, x_max=748, y_max=781
+\noindent\textit{[Figure placeholder 5]}\par
+
+\begin{equation}
+\bullet\quad \mathrm{In}_{4R}(j) \equiv
+\left(\begin{array}{@{}l@{}}
+\text{the set of $n$ such that $R_ne^{-\mu_n}$ lies in the range}\\
+\text{shown in the figure on the right}
+\end{array}\right)
+\label{eq:s6-p001-e07}
+\end{equation}
+% TODO: Check feedback.md
+% Figure 6 bbox (normalized): x_min=579, y_min=838, x_max=757, y_max=882
+\noindent\textit{[Figure placeholder 6]}\par
+
+Using this classification,
+
+% ======================================================================
+% 2 page
+% ======================================================================
+
+% TODO: Check feedback.md
+Decompose $\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{\sum\limits_{R_n>22\varepsilon}}}}$ in Eq.~\eqref{eq:s5-old-13-1} of \S~5 into \textcolor{purple}{\uwave{\phantom{MMM}}} and \textcolor{green!50!black}{\uwave{\phantom{MMM}}} as follows.
+
+% TODO: Check feedback.md
+\begin{equation}
+\frac{1}{\varepsilon_0\ln(1/f_3)}
+\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{\sum\limits_{P_j>29\varepsilon}}}}
+\left[
+\begin{aligned}
+ &\left(\textcolor{purple}{\ManuscriptMathWave{\textcolor{black}{\sum\limits_{n\in M_{2L}(j)}}}}L_{jn}\right)
+ +\left(\textcolor{purple}{\ManuscriptMathWave{\textcolor{black}{\sum\limits_{n\in M_{2M}(j)}}}}L_{jn}\right)
+ +\left(\textcolor{purple}{\ManuscriptMathWave{\textcolor{black}{\sum\limits_{n\in M_{2R}(j)}}}}L_{jn}\right)\\
+ &{}+\left(\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{\sum\limits_{n\in M_{4L}(j)}}}}L_{jn}\right)
+ +\left(\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{\sum\limits_{n\in M_{4M}(j)}}}}L_{jn}\right)
+ +\left(\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{\sum\limits_{n\in M_{4R}(j)}}}}L_{jn}\right)
+\end{aligned}
+\right]
+\label{eq:s6-old-2-1}
+\end{equation}
+
+where
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+L_{jn} :\equiv {}& \bar{F}(R_n,S;\Pi_{\mathrm{odd}}^{M})\\
+ &\times \int_{-\infty}^{\infty} d\tilde{\xi}\,
+ \left\{\theta\bigl(\hat{\xi}-k_j(m)\bigr)\cdot
+ \theta\bigl(-\bigl(\hat{\xi}-k_{j+1}(m)\bigr)\bigr)\right\}\\
+ &\qquad\times \sqrt{\hat{\xi}}\,e^{-\hat{\xi}/2}\,\theta(\hat{\xi}-X)\,
+ e^{i\left(\frac{M}{2\beta\hbar}\right)
+ \frac{(\hat{\xi}-R_n e^{-\mu_n})^2}{(1-e^{-\mu_n})e^{-\mu_n}}}\\
+ &\times H_{m\mu}^{\alpha}\bigl(\lvert\hat{\xi}-R_n\rvert\bigr)\,
+ \operatorname{sgn}(\hat{\xi}-R_n)\,C_n
+ \sqrt{\left(\frac{1}{\pi i}\right)\left(\frac{M}{2\beta\hbar}\right)
+ \left(\frac{1}{1-e^{-\mu_n}}\right)}\\
+% TODO: Check feedback.md
+ &\times \exp\left[
+ \frac{-1}{2(1-e^{-\mu_n})}
+ \left\{
+ \begin{aligned}
+ &0\bigl([1-e^{-\mu_n}]-e^{-\mu_n}\mu_n\bigr)\\
+ &{}+(\hat{\xi}-R_n)\bigl(\mu_n-[1-e^{-\mu_n}]\bigr)
+ \end{aligned}
+ \right\}\right]\\
+ &\times \exp\left[i\left(\frac{2\beta\hbar}{M}\right)
+ \left(\frac{1}{16(1-e^{-\mu_n})}\right)
+ \bigl([1-e^{-\mu_n}]^2-\mu_n^2 e^{-\mu_n}\bigr)\right]
+\end{aligned}
+\label{eq:s6-p002-e01}
+\end{equation}
+
+% ======================================================================
+% 3 page
+% ======================================================================
+
+% TODO: Check feedback.md
+However, the positional relationship of $R_n$ and $R_ne^{-\mu_n}$ to the $\widetilde{\xi}$ integration interval is as follows:
+
+% TODO: Check feedback.md
+% figure_bbox: id=1 x_min=73 y_min=217 x_max=938 y_max=470
+\noindent\textit{[Figure placeholder 1]}\par
+
+\medskip
+\noindent$\Longrightarrow$\par
+
+% TODO: Check feedback.md
+% figure_bbox: id=2 x_min=163 y_min=517 x_max=903 y_max=931
+\noindent\textit{[Figure placeholder 2]}\par
+
+\smallskip
+\noindent\begin{tabular}{@{}p{0.47\linewidth}@{\hspace{0.04\linewidth}}p{0.47\linewidth}@{}}
+\uline{Fixed $j=j_0$} & \uline{Fixed $j=j_0$} \\[0.4em]
+\textbullet\ For $n\in\mathbb{N}_{2L}(j_0)$;\newline
+Range of motion of $R_n$\newline
+$\widetilde{\xi}$ integration range
+&
+\textbullet\ For $n\in\mathbb{N}_{4L}(j_0)$;\newline
+Range of motion of $R_ne^{-\mu_n}$\newline
+$\widetilde{\xi}$ integration range \\[0.4em]
+\textbullet\ For $n\in\mathbb{N}_{2M}(j_0)$;\newline
+Range of motion of $R_n$\newline
+$\widetilde{\xi}$ integration range
+&
+\textbullet\ For $n\in\mathbb{N}_{4M}(j_0)$;\newline
+Range of motion of $R_ne^{-\mu_n}$\newline
+$\widetilde{\xi}$ integration range \\[0.4em]
+\textbullet\ For $n\in\mathbb{N}_{2R}(j_0)$;\newline
+$\widetilde{\xi}$ integration range\newline
+Range of motion of $R_n$
+&
+\textbullet\ For $n\in\mathbb{N}_{4R}(j_0)$;\newline
+$\widetilde{\xi}$ integration range\newline
+Range of motion of $R_ne^{-\mu_n}$
+\end{tabular}\par
+
+\begin{center}
+(Figure~3-1)
+\end{center}
+
+% ======================================================================
+% 4 page
+% ======================================================================
+
+Keeping Fig.~3-1 in mind, if we calculate each integral using the oscillatory integral formula in \S~2, we obtain the following lemma.
+
+\begin{manuscriptparen}[0.94\linewidth]
+where
+% TODO: Check feedback.md
+\begin{align}
+\mu_n &\coloneqq \mu(R_n),
+\label{eq:s6-p004-e01}\\
+e^{i\hbar(\ldots)_{\mu(R_n)}}
+&\coloneqq \exp\!\left[
+ i\left(\frac{2\beta\hbar}{M}\right)
+ \left(\frac{1}{16(1-e^{-\mu_n})}\right)
+ \left([1-e^{-\mu_n}]^2-\mu_n^2 e^{-\mu_n}\right)
+\right]
+\label{eq:s6-p004-e02}\\
+\widetilde R_\ell &\coloneqq \widetilde R(R_\ell)
+\label{eq:s6-p004-e03}\\
+g(R,r) &\coloneqq \sqrt{r}\,e^{-r/2}\,\tilde\theta(r-X)\,e^{J(r,R)}\,e^{i\hbar(\ldots)_{\mu(R)}}
+\label{eq:s6-p004-e04}
+\end{align}
+\end{manuscriptparen}
+
+\noindent\textbf{Lemma.}
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\lim_{M\to\infty}\lim_{\hbar\to0}\Biggl(\Biggl[
+ \frac{1}{\varepsilon_0\ln(1/\hbar)}
+ \sum_{r_j>23e}
+ \left\{
+ \begin{aligned}
+ &\textcolor{magenta!75!black}{\Bigl(\sum_{n\in n_{2L}(j)}+\sum_{n\in n_{2M}(j)}+\sum_{n\in n_{2R}(j)}\Bigr)}\\
+ &+\textcolor{green!50!black}{\Bigl(\sum_{n\in n_{4L}(j)}+\sum_{n\in n_{4M}(j)}+\sum_{n\in n_{4R}(j)}\Bigr)}
+ \end{aligned}
+ \right\}\\
+&\qquad F(\widetilde R_n,s;\Pi_{\mathrm{odd}}^M,X)
+ \int_{-\infty}^{\infty}d\tilde\xi\\
+&\qquad {}\times\Bigl(\theta(\tilde\xi-r_j(n))\cdot
+ \theta\bigl(-(\tilde\xi-r_{j+1}(n))\bigr)\Bigr)\\
+&\qquad {}\times\Biggl(\sqrt{\tilde\xi}\,e^{-\tilde\xi/2}\,\tilde\theta(\tilde\xi-X)\,
+ \textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{
+ \exp\!\left[i\left(\frac{M}{2\beta\hbar}\right)
+ \frac{(\tilde\xi-R_n e^{-\mu_n})^2}{(1-e^{-\mu_n})e^{-\mu_n}}\right]}}}\\
+&\qquad\qquad {}\times e^{i\hbar(\ldots)_n}\Biggr)
+ \Biggl(H_{M_\mu}^{\infty}(|\tilde\xi-R_n|)\,
+ \textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{\operatorname{sgn}(\tilde\xi-R_n)}}}\,C_n'\sqrt{\frac{M_\mu}{\pi i}}\\
+&\qquad\qquad {}\times\exp\!\left[
+ \frac{-1}{2(1-e^{-\mu_n})}
+ \left\{
+ \begin{aligned}
+ &0\cdot\bigl([1-e^{-\mu_n}]-e^{-\mu_n}\mu_n\bigr)\\
+ &+(\xi-R_n)\bigl(\mu_n-[1-e^{-\mu_n}]\bigr)
+ \end{aligned}
+ \right\}\right]\Biggr)\Biggr]\\
+&\qquad {}-\left[\frac{1}{\varepsilon_0\ln(1/\hbar)}
+ \sum_{R_\ell>22e}F(\widetilde R_\ell,s;\Pi_{\mathrm{odd}}^M)\right]\\
+&\qquad {}+\Biggl[\frac{1}{\varepsilon_0\ln(1/\hbar)}
+ \sum_{R_n>22e}F(\widetilde R_n,s;\Pi_{\mathrm{odd}}^M,X)\,
+ 2e^{iM_\alpha R_n^2}\left(\frac{-i/2}{M_\alpha R_n}\right)\\
+&\qquad\qquad {}\times\left(\sqrt{R_n}\,e^{-R_n/2}\,\tilde\theta(R_n-X)\,
+ H_{M_\mu}^{\infty}(0)\sqrt{M_\mu/(\pi i)}\right)\Biggr]\\
+&\qquad\qquad \left(\sigma\geq 1+\frac{1}{2(e-1)}\right)
+\end{aligned}
+\label{eq:s6-p004-e05}
+\end{equation}
+
+% ======================================================================
+% 5 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+={}&\left(
+\begin{aligned}
+&\frac{1}{\varepsilon_0\ln(1/\hbar)}
+ \sum_{\bar r_j>23e}\sum_{n\in\mathrm{IN}_{2L}(j)}
+ \overline{F}(\widetilde{R}_n,s;\Pi_{\mathrm{odd}}^{M},X)\,
+ d_n\sqrt{\frac{m_\mu}{\pi i}}\\
+&\quad\times\left\{
+\begin{aligned}
+&-\frac{(-i/2)}{m_\mu(R_n-r_j(n))}\cdot
+ \frac{(-i/2)}{M_{\mu\mu}(R_ne^{-\mu_n}-r_j(n))}\,
+ g(R_n,r_j(n))\\
+&+\frac{(-i/2)}{m_\mu(R_n-r_{j+1}(n))}\cdot
+ \frac{(-1/2)}{M_{\mu\mu}(R_ne^{-\mu_n}-r_{j+1}(n))}\,
+ g(R_n,r_{j+1}(n))
+\end{aligned}
+\right\}
+\end{aligned}
+\right)_{2L}\\[1ex]
+&+\left(
+\begin{aligned}
+&\frac{1}{\varepsilon_0\ln(1/\hbar)}
+ \sum_{\bar r_j>23e}\sum_{n\in\mathrm{IN}_{2M}(j)}
+ \overline{F}(\widetilde{R}_n,s;\Pi_{\mathrm{odd}}^{M},X)\,
+ d_n\sqrt{\frac{m_\mu}{\pi i}}\\
+&\quad\times\left\{
+\begin{aligned}
+&-\frac{(-i/2)}{m_\mu(R_n-r_j(n))}\cdot
+ \frac{(-i/2)}{M_{\mu\mu}(R_ne^{-\mu_n}-r_j(n))}\,
+ g(R_n,r_j(n))\\
+&+\frac{(-i/2)}{m_\mu(R_n-r_{j+1}(n))}\cdot
+ \frac{(-1/2)}{M_{\mu\mu}(R_ne^{-\mu_n}-r_{j+1}(n))}\,
+ g(R_n,r_{j+1}(n))
+\end{aligned}
+\right\}\\
+% TODO: Check feedback.md
+&\quad+\ManuscriptMathWave{\begin{aligned}[t]
+&\frac{1}{\varepsilon_0\ln(1/\hbar)}
+ \sum_{R_n>22e}
+ \overline{F}(\widetilde{R}_n,s;\Pi_{\mathrm{odd}}^{M},X)\,
+ 2e^{im_\mu R_n^2}\left(\frac{-i/2}{m_\mu R_n}\right)\\
+&\qquad\times\left(\sqrt{R_n}\,e^{-R_n/2}\,
+ \widetilde{\theta}(R_n-X)\,H_{m_\mu}^{\infty}(0)
+ \sqrt{M_{\mu\mu}/(\pi i)}\right)\Biggr]
+\end{aligned}}
+\end{aligned}
+\right)_{2M}\\[1ex]
+&+\left(
+\begin{aligned}
+&\frac{1}{\varepsilon_0\ln(1/\hbar)}
+ \sum_{\bar r_j>23e}\sum_{n\in\mathrm{IN}_{2R}(j)}
+ \overline{F}(\widetilde{R}_n,s;\Pi_{\mathrm{odd}}^{M},X)\,
+ d_n\sqrt{\frac{m_\mu}{\pi i}}\\
+&\quad\times\left\{
+\begin{aligned}
+&-\frac{(-i/2)}{m_\mu(R_n-r_j(n))}\cdot
+ \frac{(-i/2)}{M_{\mu\mu}(R_ne^{-\mu_n}-r_j(n))}\,
+ g(R_n,r_j(n))\\
+&+\frac{(-i/2)}{m_\mu(R_n-r_{j+1}(n))}\cdot
+ \frac{(-1/2)}{M_{\mu\mu}(R_ne^{-\mu_n}-r_{j+1}(n))}\,
+ g(R_n,r_{j+1}(n))
+\end{aligned}
+\right\}
+\end{aligned}
+\right)_{2R}
+\end{aligned}
+\label{eq:s6-p005-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+\noindent $\ast$ This term arises when $\operatorname{sgn}(\xi-R_n)$ on the left-hand side is within the interval of integration.
+
+% ======================================================================
+% 6 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\label{eq:s6-p006-e01}
+{}+\left(
+\begin{aligned}
+&\frac{1}{\epsilon_0\ln(1/\hbar)}
+ \sum_{\bar r_j>23e}\sum_{n\in\mathrm{In}_{4L}(j)}
+ F(\widetilde{R}_n,s;\Pi_{\mathrm{odd}}^M,X)\,d_n
+ \sqrt{\frac{m_\mu}{\pi i}}\\
+&\quad\times\left\{
+ \begin{aligned}
+ &-\frac{(-i/2)}{m_\mu(R_n-r_j(n))}\cdot
+   \frac{(-i/2)}{m_{\mu\mu}(R_ne^{-\mu_n}-r_j(n))}
+   \,g(R_n,r_j(n))\\
+ &+\frac{(-i/2)}{m_\mu(R_n-r_{j+1}(n))}\cdot
+   \frac{(-1/2)}{m_{\mu\mu}(R_ne^{-\mu_n}-r_{j+1}(n))}
+   \,g(R_n,r_{j+1}(n))
+ \end{aligned}\right\}
+\end{aligned}
+\right)_{4L}
+\end{equation}
+
+% TODO: Check feedback.md
+\noindent\makebox[0.04\linewidth][l]{$+$}%
+\begin{minipage}[c]{0.94\linewidth}
+\begin{manuscriptparen}[0.92\linewidth]
+\begin{equation}
+\label{eq:s6-p006-e02}
+\begin{aligned}
+&\frac{1}{\epsilon_0\ln(1/\hbar)}
+ \sum_{\bar r_j>23e}\sum_{n\in\mathrm{In}_{4M}(j)}
+ F(\widetilde{R}_n,s;\Pi_{\mathrm{odd}}^M,X)\,d_n
+ \sqrt{\frac{m_\mu}{\pi i}}\\
+&\quad\times\left\{
+ \begin{aligned}
+ &-\frac{(-i/2)}{m_\mu(R_n-r_j(n))}\cdot
+   \frac{(-i/2)}{m_{\mu\mu}(R_ne^{-\mu_n}-r_j(n))}
+   \,g(R_n,r_j(n))\\
+ &+\frac{(-i/2)}{m_\mu(R_n-r_{j+1}(n))}\cdot
+   \frac{(-1/2)}{m_{\mu\mu}(R_ne^{-\mu_n}-r_{j+1}(n))}
+   \,g(R_n,r_{j+1}(n))
+ \end{aligned}\right\}\\
+&\quad+\ManuscriptMathWave{%
+ \frac{1}{\epsilon_0\ln(1/\hbar)}
+ \sum_{R_n>22e} F(\widetilde{R}_n,s;\Pi_{\mathrm{odd}}^M,X)}
+\end{aligned}
+\end{equation}
+
+\noindent$\ast$ This term arises when the center of oscillation of the oscillatory factor on the left-hand side,
+$\displaystyle\exp\!\left[i\left(\frac{M}{2\hbar t}\right)
+\frac{(\xi-R_ne^{-\mu_n})^2}{(1-e^{-\mu_n})e^{-\mu_n}}\right]$,
+namely $(\xi=)R_ne^{-\mu_n}$, lies inside the interval of integration.
+\end{manuscriptparen}
+\par\nobreak\noindent\makebox[\linewidth][r]{$\scriptstyle 4M$}
+\end{minipage}\par
+
+% TODO: Check feedback.md
+\begin{equation}
+\label{eq:s6-p006-e03}
+{}+\left(
+\begin{aligned}
+&\frac{1}{\epsilon_0\ln(1/\hbar)}
+ \sum_{\bar r_j>23e}\sum_{n\in\mathrm{In}_{4R}(j)}
+ F(\widetilde{R}_n,s;\Pi_{\mathrm{odd}}^M,X)\,d_n
+ \sqrt{\frac{m_\mu}{\pi i}}\\
+&\quad\times\left\{
+ \begin{aligned}
+ &-\frac{(-i/2)}{m_\mu(R_n-r_j(n))}\cdot
+   \frac{(-i/2)}{m_{\mu\mu}(R_ne^{-\mu_n}-r_j(n))}
+   \,g(R_n,r_j(n))\\
+ &+\frac{(-i/2)}{m_\mu(R_n-r_{j+1}(n))}\cdot
+   \frac{(-1/2)}{m_{\mu\mu}(R_ne^{-\mu_n}-r_{j+1}(n))}
+   \,g(R_n,r_{j+1}(n))
+ \end{aligned}\right\}
+\end{aligned}
+\right)_{4R}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\label{eq:s6-p006-e04}
+\begin{aligned}
+&{}-\left[\frac{1}{\epsilon_0\ln(1/\hbar)}
+ \sum_{R_\ell>22e}F(\widetilde{R}_\ell,s;\Pi_{\mathrm{odd}}^M)\right]\\
+&{}+\left[
+ \begin{aligned}
+ &\frac{1}{\epsilon_0\ln(1/\hbar)}
+ \sum_{R_n>22e}F(\widetilde{R}_n,s;\Pi_{\mathrm{odd}}^M,X)
+ \,2e^{im_\alpha R_n^2}\left(\frac{-i/2}{m_\alpha R_n}\right)\\
+ &\quad\times\left(\sqrt{R_n}\,e^{-R_n/2}\,
+ \widehat{\theta}(R_n-X)\,H_{m_\mu}^{\infty}(0)
+ \sqrt{m_{\mu\mu}/(\pi i)}\right)
+ \end{aligned}\right]
+\end{aligned}
+\end{equation}
+
+% ======================================================================
+% 7 page
+% ======================================================================
+
+\begingroup
+\newcommand{\SectionSixPageSevenStrike}[1]{%
+  \begingroup
+  \setbox0=\hbox{$\displaystyle #1$}%
+  \rlap{\raisebox{\dimexpr-\dp0\relax}[0pt][0pt]{%
+    \textcolor{violet}{\resizebox{\wd0}{\dimexpr\ht0+\dp0\relax}{\rotatebox{25}{\rule{1em}{0.7pt}}}}}}%
+  \box0\endgroup
+}
+% TODO: Check feedback.md
+% The upper purple connector pairs the opening struck term with the struck term in the first brace.
+% The lower purple connector pairs the struck term in the second brace with the final subtracted term.
+\begin{equation}
+\begin{adjustbox}{max width=0.92\linewidth}
+$\displaystyle
+={}
+\lim_{M\to\infty}\lim_{k\to0}
+\left(
+\begin{aligned}
+&\SectionSixPageSevenStrike{\frac{1}{\epsilon_0\ln(1/k)}
+  \sum_{R_n>22e}\vec{F}(R_n,S;\Pi_{\mathrm{odd}}^M)
+  \times\bigl(C'\tau\,\text{[unreadable]}\bigr)}
+\\
+&\quad+\sum_{T_j>22e}
+\left[
+\begin{aligned}
+&+\frac{1}{\epsilon_0\ln(1/k)}
+ \left(
+ \sum_{{\color{magenta}\ManuscriptMathWave{\textcolor{black}{n\in m_{2L}(j)}}}}
+ +\sum_{{\color{magenta}\ManuscriptMathWave{\textcolor{black}{n\in m_{2M}(j)}}}}
+ +\sum_{{\color{magenta}\ManuscriptMathWave{\textcolor{black}{n\in m_{2R}(j)}}}}
+ \right)\vec{F}(R_n,S;\Pi_{\mathrm{odd}}^M)
+\\
+&\quad\times e^{i\omega_A(0,1;\Pi_{\mathrm{odd}}^M)}
+\left\{
+\begin{aligned}
+&-\frac{(-i/2)}{m_{\mu\mu}(k_j(n)-R_ne^{-\mu_n})}
+  \frac{(-i/2)}{m_{\mu}(k_j(n)-R_n)}
+  g(k_j(n),R_n)\,C'_n
+\\
+&+\frac{(-i/2)}{m_{\mu\mu}(k_j(n)-R_ne^{-\mu_n})}
+  \frac{(-i/2)}{m_{\mu}(k_j(n)-R_n)}
+  g(k_{j+1}(n),R_n)\,C'_n
+\\
+&+\SectionSixPageSevenStrike{\bigl(-C'\tau\,\text{[unreadable]}\bigr)}
+\end{aligned}
+\right\}
+\\[0.6ex]
+&+\frac{1}{\epsilon_0\ln(1/k)}
+ \left(
+ \sum_{{\color{green!50!black}\ManuscriptMathWave{\textcolor{black}{n\in m_{4M}(j)}}}}
+ +\sum_{{\color{green!50!black}\ManuscriptMathWave{\textcolor{black}{n\in m_{4L}(j)}}}}
+ +\sum_{{\color{green!50!black}\ManuscriptMathWave{\textcolor{black}{n\in m_{4R}(j)}}}}
+ \right)\vec{F}(R_n,S;\Pi_{\mathrm{odd}}^M)
+\\
+&\quad\times
+\left\{
+\begin{aligned}
+&-\frac{(-i/2)}{m_{\mu\mu}(k_j(n)-R_ne^{-\mu_n})}
+  \cdot\frac{(-i/2)}{m_{\mu}(k_j(n)-R_n)}
+  g(k_j(n),R_n)\,C'_n
+\\
+&+\frac{(-i/2)}{m_{\mu\mu}(k_j(n)-R_ne^{-\mu_n})}
+  \frac{(-i/2)}{m_{\mu}(k_j(n)-R_n)}
+  g(k_{j+1}(n),R_n)\,C'_n
+\\
+&+\SectionSixPageSevenStrike{\vec{F}(R_n,S;\Pi_{\mathrm{odd}}^M)}
+\end{aligned}
+\right\}
+\end{aligned}
+\right]
+\\
+&\quad-\SectionSixPageSevenStrike{\frac{1}{\epsilon_0\ln(1/k)}
+  \sum_{R_n>22e}\vec{F}(R_n,S;\Pi_{\mathrm{odd}}^M)}
+\end{aligned}
+\right)
+$
+\end{adjustbox}
+\label{eq:s6-old-7-1}
+\end{equation}
+\endgroup
+
+\noindent Where
+\begin{itemize}
+\item
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+g(R_n,k_j(n))\mathrel{:\equiv}{}&
+ \sqrt{k_j(n)}\,e^{-k_j(n)/2}\,
+ \widetilde{\theta}\bigl(k_j(n)-X\bigr)
+ \sqrt{\left(\frac{1}{\pi i}\right)
+       \left(\frac{M}{2\beta\hbar}\right)
+       \left(\frac{1}{1-e^{-\mu_n}}\right)}
+\\
+&\times\exp\left[
+ \frac{-1}{2(1-e^{-\mu_n})}\bigl(k_j(n)-R_n\bigr)
+ \bigl(\mu_n-[1-e^{-\mu_n}]\bigr)
+ \right]
+\\
+&\times\exp\left[
+ i\left(\frac{2\beta\hbar}{M}\right)
+ \left(\frac{1}{16(1-e^{-\mu_n})}\right)
+ \bigl([1-e^{-\mu_n}]^2-\mu_n^2e^{-\mu_n}\bigr)
+ \right].
+\end{aligned}
+\label{eq:s6-p007-e01}
+\end{equation}
+\item
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\vec{F}(R_n,S;\Pi_{\mathrm{odd}}^M)\mathrel{:\equiv}{}&
+ f(\widetilde{R}(n),S;\Pi_{\mathrm{odd}}^M)\cdot
+\\[-0.4ex]
+&\hspace{-8em}\left\{
+ \frac{\begin{gathered}
+ \sqrt{\pi i}\,\exp\left[
+ -i\left(\frac{M}{2\beta\hbar}\right)
+ \left(\frac{1}{16(1-e^{-\mu_n})}\right)
+ \bigl([1-e^{-\mu_n}]^2-\mu_n^2e^{-\mu_n}\bigr)
+ \right]
+ \\[0.3ex]
+ {}\cdot\partial_R\bigl(R e^{1-\mu(R)}\bigr)
+ \end{gathered}}{(-2i)R_n\cdot(1-e^{-\mu_n})^{1.5}e^{-\mu_n}}
+ \right\}
+\end{aligned}
+\label{eq:s6-p007-e02}
+\end{equation}
+\end{itemize}
+\noindent\hfill$\mathord{/}\mathord{/}$\par
+
+% ======================================================================
+% 8 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent Proof) For each of
+\[
+\left\{
+{\color[HTML]{A12C70}\sum\limits_{n\in\mathrm{In}_{2L}(j)}},\;
+{\color[HTML]{A12C70}\sum\limits_{n\in\mathrm{In}_{2M}(j)}},\;
+{\color[HTML]{A12C70}\sum\limits_{n\in\mathrm{In}_{2R}(j)}},\;
+{\color[HTML]{117B3B}\sum\limits_{n\in\mathrm{In}_{4L}(j)}},\;
+{\color[HTML]{117B3B}\sum\limits_{n\in\mathrm{In}_{4M}(j)}},\;
+{\color[HTML]{117B3B}\sum\limits_{n\in\mathrm{In}_{4R}(j)}}
+\right\},
+\]
+if one carefully uses the oscillatory-integral formula of \S~3 while bearing in mind whether or not $\operatorname{sgn}(\xi-R_n)$ and $\exp\!\left[i\left(\frac{M}{2\beta\hbar}\right)\frac{(\xi-R_ne^{-\mu_n})^2}{(1-e^{-\mu_n})e^{-\mu_n}}\right]$ enter the present integration interval, it should be easy to derive. $//$
+
+\medskip
+% TODO: Check feedback.md
+Here, the infinitesimal coefficients $(1/mm\mu\mu)\cdot(1/mm\mu)$ produced by the superoscillatory effect of the oscillatory integral and the infinite normalization coefficient $c_n:\sqrt{\left(\frac{1}{\pi i}\right)\left(\frac{M}{2\beta\hbar}\right)\left(\frac{1}{1-e^{-\mu_n}}\right)}$ of the original Fresnel-type delta function balance exquisitely, and it can be confirmed as follows that they fortunately constitute just the measure $\Delta n$ ($\sim\mathcal{O}(\sqrt{2\beta\hbar/M})$) for turning the $\sum_{R_n}$ series into an integral (!):
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\overline{F}(R_n,S;\Pi_{\mathrm{odd}}^M)
+ \frac{(-i/2)}{mm\mu\mu\bigl(r_j(n)-R_ne^{-\mu_n}\bigr)}
+ \frac{(-i/2)}{mm\mu\bigl(r_j(n)-R_n\bigr)}
+ \\
+&\qquad{}\times g(R_n,r_j(n))\cdot c_n
+ \\
+&\mathrel{:\!\equiv}\; f(\widetilde{R}(R_n),S;\Pi_{\mathrm{odd}}^M)
+ \\
+&\qquad\left\{
+ \frac{2\sqrt{2}\pi\exp\!\left[
+ -i\left(\frac{2\beta\hbar}{M}\right)
+ \left(\frac{1}{16(1-e^{-\mu_n})}\right)
+ \left([1-e^{-\mu_n}]^2-\mu_n^2e^{-\mu_n}\right)
+ \right]\cdot\partial_R\!\left(Re^{-\mu_n(R)}\right)}
+ {\sqrt{i}\,R_n\cdot(1-e^{-\mu_n})^{1.5}e^{-\mu_n}}
+ \right\}
+ \\
+&\qquad{}\times
+ \frac{(-i/2)}{\left(\dfrac{M}{2\beta\hbar}\right)
+ \dfrac{1}{(1-e^{-\mu_n})e^{-\mu_n}}\bigl(r_j(n)-R_ne^{-\mu_n}\bigr)}
+ \frac{(-i/2)}{\left(\dfrac{M}{2\beta\hbar}\right)
+ \dfrac{1}{1-e^{-\mu_n}}\bigl(r_j(n)-R_n\bigr)}
+ \\
+&\qquad{}\times \sqrt{r_j(n)}\,e^{-r_j(n)/2}\,
+ \widetilde{\theta}\bigl(r_j(n)-X\bigr)
+ \sqrt{\left(\frac{1}{\pi i}\right)\left(\frac{M}{2\beta\hbar}\right)
+ \left(\frac{1}{1-e^{-\mu_n}}\right)}
+ \\
+&\qquad{}\times\exp\!\left[
+ \frac{-1}{2(1-e^{-\mu_n})}\bigl(r_j(n)-R_n\bigr)
+ \bigl(\mu_n-[1-e^{-\mu_n}]\bigr)
+ \right]
+ \\
+&\qquad{}\times\exp\!\left[
+ i\left(\frac{2\beta\hbar}{M}\right)
+ \left(\frac{1}{16(1-e^{-\mu_n})}\right)
+ \left([1-e^{-\mu_n}]^2-\mu_n^2e^{-\mu_n}\right)
+ \right](-2i)\left(\frac{M}{2\beta\hbar}\right)R_n
+\end{aligned}
+\label{eq:s6-p008-e01}
+\end{equation}
+
+% ======================================================================
+% 9 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{align}
+&= \Biggl\{ f\bigl(\widehat{R}(R_n),s;\Pi_{\mathrm{odd}}^{M}\bigr)
+  \partial_{R_n}\bigl(R_n e^{1-\mu(R_n)}\bigr)
+  \sqrt{r_j(n)}\,e^{-r_j(n)/2}\,
+  \widetilde{\Theta}\bigl(r_j(n)-X'\bigr)
+  \notag\\
+&\qquad\times\exp\left[
+  \frac{-1}{2(1-e^{-\mu_n})}\bigl(r_j(n)-R_n\bigr)
+  \bigl(\mu_n-[1-e^{-\mu_n}]\bigr)
+  \right]\Biggr\}
+  \notag\\
+&\qquad\left\{
+  \left(\frac{1}{r_j(n)-R_n e^{-\mu_n}}\right)
+  \left(\frac{1}{r_j(n)-R_n}\right)
+  \right\}
+  \underset{(=\Delta_n)}{\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{\sqrt{\frac{2\beta K}{M}(2\pi)}}}}}
+  \label{eq:s6-p009-e01}\\
+&= \Delta_n f\bigl(\widehat{R}(R_n),s;\Pi_{\mathrm{odd}}^{M}\bigr)
+  \cdot\partial_{R_n}\bigl(R_n e^{1-\mu_n}\bigr)
+  \notag\\
+&\qquad\left[\widetilde{g}\bigl(r_j(n),R_n\bigr)
+  \left\{
+  \left(\frac{1}{r_j(n)-R_n e^{-\mu_n}}\right)
+  \left(\frac{1}{r_j(n)-R_n}\right)
+  \right\}\right].
+  \label{eq:s6-p009-e02}
+\end{align}
+
+% TODO: Check feedback.md
+\begin{manuscriptparen}[0.94\linewidth]
+where
+\begin{equation}
+\begin{aligned}
+\widetilde{g}\bigl(r_j(n),R_n\bigr) :\equiv{}&
+  \sqrt{r_j(n)}\,e^{-r_j(n)/2}\,
+  \widetilde{\Theta}\bigl(r_j(n)-1000\bigr)\\
+&\times\exp\left[
+  \frac{-1}{2(1-e^{-\mu_n})}\bigl(r_j(n)-R_n\bigr)
+  \bigl(\mu_n-[1-e^{-\mu(R_n)}]\bigr)
+  \right].
+\end{aligned}
+\label{eq:s6-p009-e03}
+\end{equation}
+
+% TODO: Check feedback.md
+Using this, $(7.1=)$
+\begin{equation}
+\begin{adjustbox}{max width=0.93\linewidth}
+$\displaystyle
+\lim_{M\to\infty}\lim_{K\to0}
+\left(
+\begin{aligned}
+&\textcolor{purple}{\left.
+  \textcolor{black}{\begin{aligned}
+  &\sum_{r_j>29e}\Biggl[
+    \frac{1}{\varepsilon_0\ln(1/K)}
+    \left(
+      \textcolor{purple}{\ManuscriptMathWave{\textcolor{black}{\sum_{n\in M_{2L}(j)}}}}
+      +\textcolor{purple}{\ManuscriptMathWave{\textcolor{black}{\sum_{n\in M_{4H}(j)}}}}
+      +\textcolor{purple}{\ManuscriptMathWave{\textcolor{black}{\sum_{n\in M_{2R}(j)}}}}
+    \right)\\
+  &\qquad\mathord{\ooalign{\hfil$\Delta_n$\hfil\cr\hfil\textcolor{red}{\scalebox{1.35}{$\bigcirc$}}\hfil\cr}}
+    f\bigl(\widehat{R}(R_n),s;\Pi_{\mathrm{odd}}^{M}\bigr)
+    \cdot\partial_{R_n}\bigl(R_n e^{1-\mu_n}\bigr)
+    \cdot e^{iW_A(n,M;\Pi_{\mathrm{odd}}^{M})}\\
+  &\qquad{}\times\Biggl[
+    -\widetilde{g}\bigl(r_j(n),R_n\bigr)\Biggl\{
+    \left(\frac{1}{r_j(n)-R_n e^{-\mu_n}}\right)
+    \left(\frac{1}{r_j(n)-R_n}\right)\\
+  &\qquad\qquad{}+\widetilde{g}\bigl(r_{j+1}(n),R_n\bigr)
+    \left\{
+    \left(\frac{1}{r_{j+1}(n)-R_n e^{-\mu_n}}\right)
+    \left(\frac{1}{r_{j+1}(n)-R_n}\right)
+    \right\}\Biggr]
+  \end{aligned}}\right\}\ \text{Area A}}\\[0.8em]
+&\textcolor{green!50!black}{\left.
+  \textcolor{black}{\begin{aligned}
+  &{}+\sum_{r_j>23e}
+    \frac{1}{\varepsilon_0\ln(1/K)}
+    \left(
+      \textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{\sum_{n\in M_{2L}(j)}}}}
+      +\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{\sum_{n\in M_{4H}(j)}}}}
+      +\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{\sum_{n\in M_{2R}(j)}}}}
+    \right)\\
+  &\qquad\mathord{\ooalign{\hfil$\Delta_n$\hfil\cr\hfil\textcolor{red}{\scalebox{1.35}{$\bigcirc$}}\hfil\cr}}
+    f\bigl(\widehat{R}(R_n),s;\Pi_{\mathrm{odd}}^{M}\bigr)
+    \cdot\partial_{R_n}\bigl(R_n e^{1-\mu_n}\bigr)\\
+  &\qquad{}\times\Biggl[
+    -\widetilde{g}\bigl(r_j(n),R_n\bigr)\Biggl\{
+    \left(\frac{1}{r_j(n)-R_n e^{-\mu_n}}\right)
+    \left(\frac{1}{r_j(n)-R_n}\right)\\
+  &\qquad\qquad{}+\widetilde{g}\bigl(r_{j+1}(n),R_n\bigr)
+    \left\{
+    \left(\frac{1}{r_{j+1}(n)-R_n e^{-\mu_n}}\right)
+    \left(\frac{1}{r_{j+1}(n)-R_n}\right)
+    \right\}\Biggr]
+  \end{aligned}}\right\}\ \text{Area B}}
+\end{aligned}
+\right)
+$
+\end{adjustbox}
+\label{eq:s6-old-9-1}
+\end{equation}
+
+% TODO: Check feedback.md
+\noindent\hfill(End of \S~6)\,$/\!/$\par
+

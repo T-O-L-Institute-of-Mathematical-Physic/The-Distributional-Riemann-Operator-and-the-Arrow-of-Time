@@ -1,0 +1,2118 @@
+% ======================================================================
+% 1 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\section*{\S 7\quad After renormalization, conversion to a fraction-type difference delta-function form:}
+
+Let us begin the analysis with the \textcolor{green!50!black}{$\beta$ area} of Eq.~\eqref{eq:s6-old-9-1} in \S~6.
+
+\medskip
+\noindent\textbf{Lemma.}
+When $\hbar\to0$, one can make the conversion
+% TODO: Check feedback.md
+\begin{equation}
+  \sum_{\left(\substack{n\in\mathrm{In}_{4L}(j)\\
+                           +\,\mathrm{In}_{4M}(j)\\
+                           +\,\mathrm{In}_{4R}(j)}\right)}\Delta_n
+  \longrightarrow \int\limits_{\star_j}^{\infty}\!dR
+  \label{eq:s7-p001-e01}
+\end{equation}
+($\star_j\coloneqq$ the solution $R$ of the equation in $R$, $(R+Re^{-\mu(R)})/2=\bar r_j$; i.e., $\star_j\approx\bigl(\frac{2e}{e+1}\bigr)\bar r_j$), and the error in this conversion can be made zero with respect to the region $I$ under consideration by taking the positive constant $\varepsilon_0$ sufficiently small and then letting $\hbar\to0$.\enspace $/\!/$
+
+\medskip
+\noindent Proof) It will become clear in a subsequent section.\enspace $/\!/$
+
+At the same time as converting
+$\left(\sum\limits_{\left(\substack{n\in\mathrm{In}_{4L}(j)\\
+                                      +\,\mathrm{In}_{4M}(j)\\
+                                      +\,\mathrm{In}_{4R}(j)}\right)}\Delta_n\right)$
+into $\int\limits_{\star_j\bigl(\approx(\frac{2e}{e+1})\bar r_j\bigr)}^{\infty}\!dR$,
+when considering the $\beta$ area, let us move the factors $\frac{1}{R-r_j(n)}$ and $\frac{1}{R-r_{j+1}(n)}$, which are sufficiently far from the singular points, to the numerators so that they are easy to recognize.
+
+% TODO: Check feedback.md
+\begin{equation}
+{\color{green!50!black}\left.
+\textcolor{black}{\begin{aligned}
+ &\sum_{\bar r_j>23e}\frac{1}{\varepsilon_0\ln(1/\hbar)}
+  \left(
+     \textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{\displaystyle\sum_{n\in\mathrm{In}_{4L}(j)}}}}
+     +\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{\displaystyle\sum_{n\in\mathrm{In}_{4M}(j)}}}}
+     +\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{\displaystyle\sum_{n\in\mathrm{In}_{4R}(j)}}}}
+  \right)\Delta_n
+  \\
+ &\quad\cdot f\bigl(\widetilde r(R_n),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+            \cdot\partial_{R_n}\bigl(R_n e^{1-\mu_n}\bigr)
+  \\
+ &\quad\times\left[
+  \begin{aligned}
+    &-\widetilde g(r_j(n),R_n)
+      \left\{\left(\frac{1}{r_j(n)-R_n e^{-\mu_n}}\right)
+             \left(\frac{1}{r_j(n)-R_n}\right)\right\}
+      \\
+    &+\widetilde g(r_{j+1}(n),R_n)
+      \left\{\left(\frac{1}{r_{j+1}(n)-R_n e^{-\mu_n}}\right)
+             \left(\frac{1}{r_{j+1}(n)-R_n}\right)\right\}
+  \end{aligned}\right]
+\end{aligned}}
+\right\}\;\text{$\beta$ area}}
+\label{eq:s7-old-1-1}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+ &\sim\sum_{\bar r_j>23e}\frac{1}{\varepsilon_0\ln(1/\hbar)}
+   \int\limits_{\star_j\bigl(\approx(\frac{2e}{e+1})\bar r_j\bigr)}^{\infty}\!dR\,
+   f\bigl(\widetilde r(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+   \\
+ &\quad\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+   \\
+ &\quad\times\left[
+ \begin{aligned}
+ &\frac{\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{-\sqrt{r_j(n)}\,e^{-r_j(n)/2}\,
+       \widehat{\theta}\bigl(r_j(n)-X\bigr)\,e^{J(r_j(n),R)}\big/\bigl(R-r_j(n)\bigr)}}}
+       \;\textcolor{red}{\text{\textcircled{\scriptsize 1}}}}
+       {Re^{-\mu(R)}-r_j(n)}
+ \\
+ &\quad+\frac{\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{\sqrt{r_{j+1}(n)}\,e^{-r_{j+1}(n)/2}\,
+       \widehat{\theta}\bigl(r_{j+1}(n)-X\bigr)\,e^{J(r_{j+1}(n),R)}\big/\bigl(R-r_{j+1}(n)\bigr)}}}
+       \;\textcolor{red}{\text{\textcircled{\scriptsize 2}}}}
+       {Re^{-\mu(R)}-r_{j+1}(n)}
+ \end{aligned}\right].
+\end{aligned}
+\label{eq:s7-p001-e02}
+\end{equation}
+
+% ======================================================================
+% 2 page
+% ======================================================================
+
+\begin{manuscriptparen}[0.94\linewidth]
+Where
+% TODO: Check feedback.md
+\begin{equation}
+e^{J(r_j(h),R)} := \exp\left[
+  \frac{-(r_j(h)-R_h)}{2(1-e^{-\mu(R)})}
+  \Bigl(\mu(R_h)-[1-e^{-\mu(R_h)}]\Bigr)
+\right]
+\label{eq:s7-p002-e01}
+\end{equation}
+\end{manuscriptparen}
+
+\subsection*{Supplement}
+
+% TODO: Check feedback.md
+Even if $r_j(h)$ and $r_{j+1}(h)$, which move in an extremely delicate way, are replaced by the very simple $\bar{r}_j$ and $\bar{r}_{j+1}$, the factors in the numerator that are unrelated to the singularity can be bounded from above by an error of the following order. Therefore, this too can be separated as an $S$-type error function that vanishes as $h\to 0$, by bringing $\varepsilon_0$ sufficiently close to $0$ for the region $\mathrm{I}$ under consideration.
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\frac{\textcolor{red}{\sim\!\!\sim\,\text{\textcircled{\scriptsize 1}}}}{R e^{-\mu(R)}-r_j(h)}
+&= \frac{-\sqrt{\bar{r}_j}\,e^{-\bar{r}_j/2}\,
+   \widetilde{\theta}(\bar{r}_j-x)\,e^{J(\bar{r}_j,R)}/(R-\bar{r}_j)}
+  {R e^{-\mu(R)}-r_j(h)} \\[0.7em]
+&\quad + \frac{O\!\left(\dfrac{h^{\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{1/2-(\delta'+\varepsilon_0)}}}}}{R^2}\right)}
+  {R e^{-\mu(R)}-r_j(h)}
+\end{aligned}
+\label{eq:s7-p002-e02}
+\end{equation}
+
+\begin{manuscriptparen}[0.94\linewidth]
+Where
+% TODO: Check feedback.md
+\begin{align}
+\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{\frac{1}{2}-(\delta'+\varepsilon_0)}}}
+&= \frac{9}{18}-\left(\frac{4}{18}+\varepsilon_0\right)
+\label{eq:s7-p002-e03}\\
+&= \frac{5}{18}-\varepsilon_0
+\label{eq:s7-p002-e04}\\
+&\quad \left(>0,\ \text{for }0<\varepsilon_0<\frac{3}{18}\right) \notag
+\end{align}
+\end{manuscriptparen}
+
+% TODO: Check feedback.md
+Exactly the same holds for $\textcolor{red}{\sim\!\!\sim\,\text{\textcircled{\scriptsize 2}}}$ as well.\hfill\(/\!/\)
+
+Note) This will become clear in a later Section. \(/\!/\)
+
+% ======================================================================
+% 3 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\sim \sum_{\bar r_j>23e}\frac{1}{\varepsilon_0\ln(1/\hbar)}
+  \int_{R_{j,s}\left(\approx\left[\frac{2e}{e+1}\right]\bar r_j\right)}^{\infty}
+  dR\,f\bigl(\widetilde R(R),\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X\bigr)
+  \\
+&\quad {}\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+  \\
+&\quad {}\times\left[
+  \begin{aligned}
+  &\frac{-\sqrt{\bar r_j}\,e^{-\bar r_j/2}\,
+    \widetilde{\theta}(\bar r_j-X)\,e^{J(\bar r_j,R)}/(R-\bar r_j)}
+    {Re^{-\mu(R)}-r_j(h)}
+  \\
+  &\quad {}+\frac{\sqrt{\bar r_{j+1}}\,e^{-\bar r_{j+1}/2}\,
+    \widetilde{\theta}(\bar r_{j+1}-X)\,e^{J(\bar r_{j+1},R)}/(R-\bar r_{j+1})}
+    {Re^{-\mu(R)}-r_{j+1}(h)}
+  \end{aligned}
+  \right]
+\end{aligned}
+\label{eq:s7-p003-e01}
+\end{equation}
+
+\begin{manuscriptparen}[0.94\linewidth]
+% TODO: Check feedback.md
+Transform the $R$ integral into a $\widetilde R$ integral by $Re^{-\mu(R)}=: \widetilde R e^{-1}$. At the same time, let us make $r_j(h)$ and $r_{j+1}(h)$ in the denominators explicit, based on their definitions.
+\end{manuscriptparen}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\sim \sum_{\bar r_j>23e}\frac{1}{\varepsilon_0\ln(1/\hbar)}
+  \int_{(R_{\delta\text{ area}})_{B}^{\sim}}
+  d\widetilde R\,f\bigl(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X\bigr)
+  \\
+&\quad {}\times\left[
+  \begin{aligned}
+  &\frac{-\sqrt{\bar r_j}\,e^{-\bar r_j/2}\,
+    \widetilde{\theta}(\bar r_j-X)\,e^{J(\bar r_j,R(\widetilde R))}/(R(\widetilde R)-\bar r_j)}
+    {\widetilde R-\left[e\bar r_j+e\cdot\operatorname{sgn}(\bar r_j-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j,\widetilde R}}\right]}
+    \,e
+  \\
+  &\quad {}+\frac{\ManuscriptMathWave{\sqrt{\bar r_{j+1}}\,e^{-\bar r_{j+1}/2}\,
+    \widetilde{\theta}(\bar r_{j+1}-X)\,e^{J(\bar r_{j+1},R(\widetilde R))}/(R(\widetilde R)-\bar r_{j+1})}
+    \mathrlap{\textcolor{blue}{\text{\textcircled{3}}}}}
+    {\widetilde R-\left[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\right]}
+    \,e
+  \end{aligned}
+  \right]
+\end{aligned}
+\label{eq:s7-p003-e02}
+\end{equation}
+
+\begin{manuscriptparen}[0.94\linewidth]
+% TODO: Check feedback.md
+According to the definition diagram on p.~\textcircled{11} of \S~5, $\delta_{j,\widetilde R}$ is a small positive real quantity that varies delicately with each relative position of $\bar r_j$ and $Re^{-\mu(R)}\,(=\widetilde R e^{-1})$, and
+\begin{equation}
+\delta_{j,\widetilde R}
+\leq \frac{1}{2}-(\delta'+\varepsilon_A)
+=\frac{1}{2}-\frac{2}{9}-\varepsilon_A
+=\frac{9-4}{18}-\varepsilon_A
+=\frac{5}{18}-\varepsilon_A.
+\label{eq:s7-p003-e03}
+\end{equation}
+\end{manuscriptparen}
+
+% ======================================================================
+% 4 page
+% ======================================================================
+
+\begin{manuscriptparen}[0.94\linewidth]
+Let us apply Taylor's theorem to $\ManuscriptMathWave{\phantom{00}}\,\text{\textcircled{3}}$ and rewrite it as an expansion about $\bar{r}_j$:
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\ManuscriptMathWave{\sqrt{\bar{r}_{j+1}}\,e^{-\bar{r}_{j+1}/2}
+\tilde{\theta}(\bar{r}_{j+1}-x)\,e^{J(\bar{r}_{j+1},R(\tilde{R}))}
+\big/\bigl(R(\tilde{R})-\bar{r}_{j+1}\bigr)}\,\text{\textcircled{3}}
+\\[0.5ex]
+&=\ManuscriptMathWave{\sqrt{\bar{r}_j}\,e^{-\bar{r}_j/2}
+\tilde{\theta}(\bar{r}_j-x)\,e^{J(\bar{r}_j,R(\tilde{R}))}
+\big/\bigl(R(\tilde{R})-\bar{r}_j\bigr)}\,\text{\textcircled{3}}
+\\[0.5ex]
+&\quad+\left.\left[\partial_r\left(\sqrt{r}\,e^{-r/2}\,
+\tilde{\theta}(r-x)\,e^{J(\bar{r}_j,R)}\big/(R-r)\right)\right]\right|_{r=\bar{r}_j}
+\cdot\ManuscriptMathWave{\hbar^{\delta}}
+\\[0.5ex]
+&\quad+\underset{(\to 0)}{\ManuscriptMathWave{\left.\left[\partial_r^2\left(\sqrt{r}\,e^{-r/2}\,
+\tilde{\theta}(r-x)\,e^{J(\bar{r}_j,R)}\big/(R-r)\right)\right]\right|_{\substack{r=(\text{average})_j\\(\in(\bar{r}_j,\bar{r}_{j+1}))}}
+\cdot\left(\hbar^{2\delta}\big/2!\right)}}\,\text{\textcircled{7}}
+\end{aligned}
+\label{eq:s7-p004-e01}
+\end{equation}
+\end{manuscriptparen}
+
+\medskip
+\noindent\textbf{Lemma}\par
+% TODO: Check feedback.md
+The error term constituted by the immediately preceding $\ManuscriptMathWave{\phantom{00}}\,\text{\textcircled{7}}$ can, with regard to the exterior of the region, be made to vanish as $\hbar\to 0$ after separation by taking $\varepsilon_0$ sufficiently close to $0$. //
+
+% TODO: Check feedback.md
+The proof, too) is clear from the Section in the appendix. //
+
+% ======================================================================
+% 5 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\sim \sum_{\bar r_j>23e}
+ \frac{1}{\varepsilon_0\ln(1/\hbar)}
+ \int_{(\mathcal{R}_{\delta}\mathrm{I}\vert\bar r)^{\sim}_{B}}
+ d\widetilde R\,f(\widetilde R,\bar r_j,s;\Pi^{M}_{\mathrm{odd}},X) \\
+&\quad\times
+\left[
+\begin{aligned}
+&\frac{-\sqrt{\bar r_j}\,e^{-\bar r_j/2}\widehat\theta(\bar r_j-X)
+ e^{J(\bar r_j,R(\widetilde R))}/(R(\widetilde R)-\bar r_j)}
+ {\widetilde R-\bigl[e\bar r_j+e\cdot\operatorname{sgn}(\bar r_j-\widehat R e^{-1})\hbar^{1/2-\delta_{j,\widetilde R}}\bigr]}\,e \\
+&\quad+\frac{\sqrt{\bar r_j}\,e^{-\bar r_j/2}\widehat\theta(\bar r_j-X)
+ e^{J(\bar r_j,R(\widetilde R))}/(R(\widetilde R)-\bar r_j)}
+ {\widetilde R-\bigl[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widehat R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\bigr]}\,e \\
+&\quad+\frac{\mathord{\cdot}\;\left.\left[\partial_r\left(\sqrt r\,e^{-r/2}\widehat\theta(r-X)
+ e^{J(\bar r_j,R)}/(R-r)\right)\right]\right|_{r=\bar r_j}\cdot\ManuscriptMathWave{\hbar^{\delta}}}
+ {\widetilde R-\bigl[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widehat R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\bigr]}\,e
+\end{aligned}
+\right]
+\end{aligned}
+\label{eq:s7-p005-e01}
+\end{equation}
+
+(Combine the first term and the second term inside $[\,]$ into one.)
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\sim \sum_{\bar r_j>23e}
+ \frac{1}{\varepsilon_0\ln(1/\hbar)}
+ \int_{(\mathcal{R}_{\delta}\mathrm{I}\vert\bar r)^{\sim}_{B}}
+ d\widetilde R\,f(\widetilde R,\bar r_j,s;\Pi^{M}_{\mathrm{odd}},X) \\
+&\quad {}\times\sqrt{\bar r_j}\,e^{-\bar r_j/2}\widehat\theta(\bar r_j-X)
+ e^{J(\bar r_j,R(\widetilde R))}/(R(\widetilde R)-\bar r_j) \\
+&\quad\begin{array}{@{}r@{}}
+\displaystyle \times e\left(
+\ManuscriptMathWave{\begin{aligned}
+&\frac{-1}{\widetilde R-\bigl[e\bar r_j+e\cdot\operatorname{sgn}(\bar r_j-\widehat R e^{-1})\hbar^{1/2-\delta_{j,\widetilde R}}\bigr]} \\
+&\quad+\frac{+1}{\widetilde R-\bigl[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widehat R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\bigr]}
+\end{aligned}}
+\right) \\
+\text{\textcircled{4}}\quad
+\end{array}
+\end{aligned}
+\label{eq:s7-p005-e02}
+\end{equation}
+
+% ======================================================================
+% 6 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&{}+\sum_{\bar r_j>23e}\frac{1}{\varepsilon_0\ln(1/\hbar)}
+  \int_{(\delta I\parallel\bar r)^{\sim}_{B}}\!d\widetilde R\,
+  f\bigl(\widetilde R,\bar r_j,s;\Pi^{M}_{\mathrm{odd},X}\bigr)\\
+&\qquad\times
+  \frac{\left.\left[\partial_r\left(\sqrt{r}\,e^{-r/2}\widehat{\theta}(r-x)\,e^{J(\bar r_j,R)}/(R-r)\right)\right]\right|_{r=\bar r_j}\cdot\ManuscriptMathWave{\hbar^{\delta}}}
+  {\widetilde R-\left[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\right]}\,e
+\end{aligned}
+\label{eq:s7-p006-e01}
+\end{equation}
+
+\begin{manuscriptparen}[0.94\linewidth]
+Here,
+
+% TODO: Check feedback.md
+\begin{align}
+\ManuscriptMathWave{\phantom{xx}}\!\text{\textcircled{4}}
+&=\begin{adjustbox}{max width=0.80\linewidth}
+$\displaystyle
+\frac{
+-\left(\widetilde R-\left[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\right]\right)
++\left(\widetilde R-\left[e\bar r_j+e\cdot\operatorname{sgn}(\bar r_j-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j,\widetilde R}}\right]\right)
+}{
+\left(\widetilde R-\left[e\bar r_j+e\cdot\operatorname{sgn}(\bar r_j-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j,\widetilde R}}\right]\right)
+\left(\widetilde R-\left[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\right]\right)
+}$
+\end{adjustbox}
+\label{eq:s7-p006-e02}\\
+&=\begin{adjustbox}{max width=0.80\linewidth}
+$\displaystyle
+\frac{
+e(\bar r_{j+1}-\bar r_j)
++e\left(\operatorname{sgn}(\bar r_{j+1}-\widetilde R e^{-1})\hbar^{1/2-\delta_{j+1,\widetilde R}}\right)
+-e\operatorname{sgn}(\bar r_j-\widetilde R e^{-1})\hbar^{1/2-\delta_{j,\widetilde R}}
+}{
+\left(\widetilde R-\left[e\bar r_j+e\cdot\operatorname{sgn}(\bar r_j-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j,\widetilde R}}\right]\right)
+\left(\widetilde R-\left[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\right]\right)
+}$
+\end{adjustbox}
+\label{eq:s7-p006-e03}\\
+&=\begin{adjustbox}{max width=0.73\linewidth}
+$\displaystyle
+\ManuscriptMathWave{\frac{e\,\ManuscriptMathWave{\hbar^{\delta}}}{
+\left(\widetilde R-\left[e\bar r_j+e\cdot\operatorname{sgn}(\bar r_j-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j,\widetilde R}}\right]\right)
+\left(\widetilde R-\left[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\right]\right)
+}}$
+\end{adjustbox}\quad\text{\textcircled{5}}
+\notag\\
+&\quad\begin{adjustbox}{max width=0.73\linewidth}
+$\displaystyle
+\ManuscriptMathWave{{}+\frac{
++e\left(\operatorname{sgn}(\bar r_{j+1}-\widetilde R e^{-1})\hbar^{1/2-\delta_{j+1,\widetilde R}}\right)
+}{
+\left(\widetilde R-\left[e\bar r_j+e\cdot\operatorname{sgn}(\bar r_j-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j,\widetilde R}}\right]\right)
+\left(\widetilde R-\left[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\right]\right)
+}}$
+\end{adjustbox}\quad\text{\textcircled{6}}
+\notag\\
+&\quad\begin{adjustbox}{max width=0.73\linewidth}
+$\displaystyle
+\ManuscriptMathWave{{}-\frac{
+e\operatorname{sgn}(\bar r_j-\widetilde R e^{-1})\hbar^{1/2-\delta_{j,\widetilde R}}
+}{
+\left(\widetilde R-\left[e\bar r_j+e\cdot\operatorname{sgn}(\bar r_j-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j,\widetilde R}}\right]\right)
+\left(\widetilde R-\left[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\right]\right)
+}}$
+\end{adjustbox}\quad\text{\textcircled{7}}
+\label{eq:s7-p006-e04}
+\end{align}
+\end{manuscriptparen}
+
+% ======================================================================
+% 7 page
+% ======================================================================
+
+\noindent\textbf{Lemma}\par
+% TODO: Check feedback.md
+For region $B$, the error terms constituted by the immediately preceding \textcolor{blue}{$\sim\!\sim$\textcircled{6}} and \textcolor{blue}{$\sim\!\sim$\textcircled{7}} can be made to vanish as $\hbar\to 0$ after separating them by taking $\varepsilon_0$ sufficiently close to $0$.\quad //
+
+\medskip
+\noindent Proof) It becomes clear from a later Section.\quad //
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\sim \sum_{\bar r_j>23e}\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\int_{(\text{[unreadable]}_{6}\,\mathrm{I}.17)_{B}^{\sim}}
+\!d\tilde R\,f\bigl(\tilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X\bigr)
+\\
+&\quad \sqrt{\bar r_j}\,e^{-\bar r_j/2}\,\hat\theta(\bar r_j-X)
+\,e^{J(\bar r_j,R(\tilde R))}/\bigl(R(\tilde R)-\bar r_j\bigr)
+\\
+&\quad \times e^2\left(
+\frac{\ManuscriptMathWave{\hbar^{\delta}}}{
+\begin{gathered}
+\Bigl(\tilde R-\bigl[e\bar r_j+e\cdot\operatorname{sgn}(\bar r_j-\hat R e^{-1})\,\hbar^{1/2-\delta_{j,\tilde R}}\bigr]\Bigr)
+\\
+{}\times\Bigl(\tilde R-\bigl[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\hat R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\tilde R}}\bigr]\Bigr)
+\end{gathered}}
+\right)
+\\[0.6em]
+&\quad +\sum_{\bar r_j>23e}\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\int_{(\text{[unreadable]}_{6}\,\mathrm{I}.17)_{B}^{\sim}}
+\!d\tilde R\,f\bigl(\tilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X\bigr)
+\\
+&\qquad \times e\,
+\frac{\left.\left[\partial_r\left(\sqrt r\,e^{-r/2}\,\hat\theta(r-x)\,e^{J(\bar r_j,R)}/(R-r)\right)\right]\right|_{r=\bar r_j}\cdot\ManuscriptMathWave{\hbar^{\delta}}}{
+\tilde R-\bigl[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\hat R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\tilde R}}\bigr]}.
+\end{aligned}
+\label{eq:s7-p007-e01}
+\end{equation}
+
+% ======================================================================
+% 8 page
+% ======================================================================
+
+That is, we obtain the following lemma.
+
+\noindent\textbf{Lemma.}
+% TODO: Check feedback.md
+\begin{align}
+&\textcolor{green!50!black}{\left.
+\textcolor{black}{\begin{aligned}
+&\lim_{M\to\infty}\lim_{\hbar\to0}
+ \sum_{\bar r_j>23e}\frac{1}{\epsilon_0\ln(1/\hbar)}
+ \left(
+ \textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{\sum_{n\in m_{4L}(j)}}}}
+ +\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{\sum_{n\in m_{4M}(j)}}}}
+ +\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{\sum_{n\in m_{4R}(j)}}}}
+ \right) \\
+&\quad \Delta_n f\bigl(\widetilde R(R_n),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+ \cdot\partial_{R_n}\bigl(R_ne^{1-\mu_n}\bigr) \\
+&\quad\times\left[
+ \begin{aligned}
+ &-\widetilde g\bigl(r_j(n),R_n\bigr)
+ \left\{\left(\frac{1}{r_j(n)-R_ne^{1-\mu_n}}\right)
+ \left(\frac{1}{r_j(n)-R_n}\right)\right. \\
+ &\quad+\widetilde g\bigl(r_{j+1}(n),R_n\bigr)
+ \left\{\left(\frac{1}{r_{j+1}(n)-R_ne^{1-\mu_n}}\right)
+ \left(\frac{1}{r_{j+1}(n)-R_n}\right)\right\}
+ \end{aligned}\right]
+\end{aligned}}\right\}\,\mathrm{BII17}}
+\label{eq:s7-old-1-1}\\
+% TODO: Check feedback.md
+&=\lim_{M\to\infty}\lim_{\hbar\to0}
+ \sum_{\bar r_j>23e}\frac{1}{\epsilon_0\ln(1/\hbar)}
+ \int_{(R_\delta\,\mathrm{II17})_{\widetilde B}}\!d\widetilde R\,
+ f\bigl(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+ \notag\\
+&\quad\times\sqrt{\bar r_j}\,e^{-\bar r_j/2}\,\widehat\theta(\bar r_j-X)
+ e^{J(\bar r_j,R(\widetilde R))}\big/\bigl(R(\widetilde R)-\bar r_j\bigr)
+ \notag\\
+&\quad\begin{adjustbox}{max width=0.88\linewidth}
+$\displaystyle
+ \times e\left(
+ \frac{e\,\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{\hbar^\delta}}}}
+ {\left(\widetilde R-\left[e\bar r_j+e\cdot\operatorname{sgn}(\bar r_j-\widehat R e^{-1})\cdot\hbar^{1/2-\delta_{j,\widetilde R}}\right]\right)
+  \left(\widetilde R-\left[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widehat R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\right]\right)}
+ \right)
+$
+\end{adjustbox}
+ \notag\\
+% TODO: Check feedback.md
+&\quad+\lim_{M\to\infty}\lim_{\hbar\to0}
+ \sum_{\bar r_j>23e}\frac{1}{\epsilon_0\ln(1/\hbar)}
+ \int_{(R_\delta\,\mathrm{II17})_{\widetilde B}}\!d\widetilde R\,
+ f\bigl(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+ \notag\\
+&\quad\times
+ \frac{\left.\left[\partial_r\left(\sqrt r\,e^{-r/2}\,\widehat\theta(r-x)\,
+ e^{J(\bar r_j,R)}\big/(R-r)\right)\right]\right|_{r=\bar r_j}
+ \cdot\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{\hbar^\delta}}}}
+ {\widetilde R-\left[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widehat R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\right]}
+ \,e
+\label{eq:s7-old-P-1}
+\end{align}
+
+% TODO: Check feedback.md
+By chance, just the measure $\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{\hbar^\delta}}}$ for the $\sum_{\bar r_j>23e}$ series arises (!)\hfill$\mathord{/\mkern-5mu/}$
+
+% ======================================================================
+% 9 page
+% ======================================================================
+
+Next, let us move on to the $A$ region of Eq.~\eqref{eq:s6-old-9-1} in \S~6.
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\sum_{\bar r_j>23e}\Biggl[ \\
+&\quad\left.\begin{aligned}
+&+\frac{1}{\varepsilon_0\ln(1/k)}
+  \left(
+    \sum_{\ManuscriptMathWave{n\in m_{2L}(j)}}
+    +\sum_{\ManuscriptMathWave{n\in m_{2M}(j)}}
+    +\sum_{\ManuscriptMathWave{n\in m_{2R}(j)}}
+  \right) \\
+&\qquad \Delta_n f\bigl(\tilde{k}(R_n),s;\Pi^M_{\mathrm{odd}}\bigr)
+  \cdot\partial_{R_n}\bigl(R_n e^{1-\mu_n}\bigr)
+  \cdot e^{i\omega_A(R_n;\Pi^M_{\mathrm{odd}})} \\
+&\qquad\times\left[
+\begin{aligned}
+&-\tilde{g}\bigl(r_j(n),R_n\bigr)\biggl\{
+  \left(\frac{1}{r_j(n)-R_ne^{-\mu_n}}\right)
+  \left(\frac{1}{r_j(n)-R_n}\right) \\
+&+\tilde{g}\bigl(r_{j+1}(n),R_n\bigr)\biggl\{
+  \left(\frac{1}{r_{j+1}(n)-R_ne^{-\mu_n}}\right)
+  \left(\frac{1}{r_{j+1}(n)-R_n}\right)\biggr\}
+\end{aligned}
+\right]
+\end{aligned}\right\}\;\textcolor{magenta!65!black}{\text{$A$ region}}
+\end{aligned}
+\label{eq:s7-p009-e01}
+\end{equation}
+
+As before, this can be converted into an integral. Moreover, when considering the $A$ region, let us move the factors $\frac{1}{Re^{-\mu(R)}-r_j(n)}$ and $\frac{1}{Re^{-\mu(R)}-r_{j+1}(n)}$, which are sufficiently far from the singularity, into the numerators so that they are easy to recognize.
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\sim \sum_{\bar r_j>23e}\frac{1}{\varepsilon_0\ln(1/k)}
+  \int_{22e}^{B_j\left(\simeq\left(\frac{2e}{e+1}\right)\bar r_j\right)}
+  \mathrm{d}R\;
+  f\bigl(\tilde{k}(R),\bar r_j,s;\Pi^M_{\mathrm{odd}},X\bigr) \\
+&\qquad\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr) \\
+&\qquad\times\left[
+\begin{aligned}
+&\frac{\ManuscriptMathWave{
+  -\sqrt{r_j(n)}\,e^{-r_j(n)/2}\,\tilde{\theta}\bigl(r_j(n)-X\bigr)
+  e^{J(r_j(n),R)}\big/\bigl(Re^{-\mu(R)}-r_j(n)\bigr)
+}}{\bigl(R-r_j(n)\bigr)}\;\textcolor{red}{\text{\textcircled{\scriptsize 1}}} \\
+&+\frac{\ManuscriptMathWave{
+  \sqrt{r_{j+1}(n)}\,e^{-r_{j+1}(n)/2}\,\tilde{\theta}\bigl(r_{j+1}(n)-X\bigr)
+  e^{J(r_{j+1}(n),R)}\big/\bigl(Re^{-\mu(R)}-r_{j+1}(n)\bigr)
+}}{\bigl(R-r_{j+1}(n)\bigr)}\;\textcolor{red}{\text{\textcircled{\scriptsize 2}}}
+\end{aligned}
+\right]
+\end{aligned}
+\label{eq:s7-p009-e02}
+\end{equation}
+
+% ======================================================================
+% 10 page
+% ======================================================================
+
+% TODO: Check feedback.md
+As before, for the factors in the numerator that are unrelated to the singularity ($\textcolor{red}{\ManuscriptMathWave{\phantom{xxx}}\,\text{\textcircled{\scriptsize 8}}}$, $\textcolor{red}{\ManuscriptMathWave{\phantom{xxx}}\,\text{\textcircled{\scriptsize 9}}}$), the error made by replacing $r_j(h)$ and $r_{j+1}(h)$, which move in an ultrafine way, with the very simple $\bar r_j$ and $\bar r_{j+1}$ vanishes as $\hbar\to 0$.
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\sim \sum_{\bar r_j>23e}\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\int_{22e}^{B_j}\mathrm{d}R\,
+ f\bigl(\widetilde{R}(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+ \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+\\[2pt]
+&\quad\times\left[
+\begin{aligned}
+&\frac{-\sqrt{\bar r_j}\,e^{-\bar r_j/2}\,\widetilde{\theta}(\bar r_j-X)\,e^{J(\bar r_j,R)}\big/\bigl(Re^{-\mu(R)}-\bar r_j\bigr)}{R-r_j(h)}
+\\[3pt]
+&\quad +\frac{\sqrt{\bar r_{j+1}}\,e^{-\bar r_{j+1}/2}\,\widetilde{\theta}(\bar r_{j+1}-X)\,e^{J(\bar r_{j+1},R)}\big/\bigl(Re^{-\mu(R)}-\bar r_{j+1}\bigr)}{R-r_{j+1}(h)}
+\end{aligned}
+\right]
+\end{aligned}
+\label{eq:s7-p010-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{manuscriptparen}[0.94\linewidth]
+For the denominator in area A, it is better to leave the integral in $R$ as it is. As before, let us make the hypothetical $r_j(h)$ and $r_{j+1}(h)$ explicit on the basis of their definitions.
+\end{manuscriptparen}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\sim \sum_{\bar r_j>23e}\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\int_{22e}^{B_j}\mathrm{d}R\,
+ f\bigl(\widetilde{R}(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+ \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+\\[2pt]
+&\quad\times\left[
+\begin{aligned}
+&\frac{-\sqrt{\bar r_j}\,e^{-\bar r_j/2}\,\widetilde{\theta}(\bar r_j-X)\,e^{J(\bar r_j,R)}\big/\bigl(Re^{-\mu(R)}-\bar r_j\bigr)}{R-\bigl[\bar r_j+\operatorname{sgn}(\bar r_j-R)\cdot\hbar^{1/2-\delta_{j,R}}\bigr]}
+\\[3pt]
+&\quad +\frac{\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{\sqrt{\bar r_{j+1}}\,e^{-\bar r_{j+1}/2}\,\widetilde{\theta}(\bar r_{j+1}-X)\,e^{J(\bar r_{j+1},R)}\big/\bigl(Re^{-\mu(R)}-\bar r_{j+1}\bigr)}}\,\text{\textcircled{\tiny 10}}}}{R-\bigl[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1,R}}\bigr]}
+\end{aligned}
+\right]
+\end{aligned}
+\label{eq:s7-p010-e02}
+\end{equation}
+
+% ======================================================================
+% 11 page
+% ======================================================================
+
+\begin{manuscriptparen}[0.94\linewidth]
+
+% TODO: Check feedback.md
+Let us apply Taylor's theorem to $\ManuscriptMathWave{\phantom{00}}\,\text{\textcircled{\scriptsize 10}}$ and rewrite it as an expansion about $\bar r_j$:
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\ManuscriptMathWave{\frac{\sqrt{\bar r_{j+1}}\,e^{-\bar r_{j+1}/2}\,\widehat{\theta}(\bar r_{j+1}-x)\,e^{J(\bar r_{j+1},R(\widetilde{R}))}}{R e^{-\mu(R)}-\bar r_{j+1}}}
+\quad\text{\textcircled{\scriptsize 10}}
+\\
+&\quad = \frac{\sqrt{\bar r_j}\,e^{-\bar r_j/2}\,\widehat{\theta}(\bar r_j-x)\,e^{J(\bar r_j,R(\widetilde{R}))}}{R e^{-\mu(R)}-\bar r_j}
+\\
+&\qquad + \left.\left[\partial_r\left(\frac{\sqrt r\,e^{-r/2}\,\widehat{\theta}(r-x)\,e^{J(\bar r_j,R)}}{R e^{-\mu(R)}-r}\right)\right]\right|_{r=\bar r_j}
+\cdot\ManuscriptMathWave{\hbar^\delta}
+\\
+&\qquad + \underset{(\to 0)}{\ManuscriptMathWave{\left.\left[\partial_r^2\left(\frac{\sqrt r\,e^{-r/2}\,\widehat{\theta}(r-x)\,e^{J(\bar r_j,R)}}{R e^{-\mu(R)}-r}\right)\right]\right|_{r=(\text{average})_j\,\left(\in(\bar r_j,\bar r_{j+1})\right)}
+\cdot\left(\hbar^{2\delta}/2!\right)}}\quad\text{\textcircled{\scriptsize 11}}.
+\end{aligned}
+\label{eq:s7-p011-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+As before, \textcircled{\scriptsize 11} can also be separated and made to vanish as $\hbar\to 0$.
+
+\end{manuscriptparen}
+
+% ======================================================================
+% 12 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\sim \sum_{\bar r_j>23e}\frac{1}{\varepsilon_0\ln(1/\hbar)}
+  \int_{22e}^{A_j} dR\, f\bigl(\xi(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+  \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr) \\
+&\quad\times\left[
+\begin{aligned}
+&\frac{-\sqrt{\bar r_j}\,e^{-\bar r_j/2}\widehat{\theta}(\bar r_j-X)\,
+ e^{J(\bar r_j,R)}\big/\bigl(Re^{-\mu(R)}-\bar r_j\bigr)}
+ {R-\bigl[\bar r_j+\operatorname{sgn}(\bar r_j-R)\cdot\hbar^{1/2-\delta_{j,R}}\bigr]} \\[1ex]
+&\quad+\frac{\sqrt{\bar r_j}\,e^{-\bar r_j/2}\widehat{\theta}(\bar r_j-X)\,
+ e^{J(\bar r_j,R)}\big/\bigl(Re^{-\mu(R)}-\bar r_j\bigr)}
+ {R-\bigl[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1,R}}\bigr]} \\[1ex]
+&\quad+\frac{\left.\left[\partial_r\left(\sqrt r\,e^{-r/2}\widehat{\theta}(r-X)\,
+ e^{J(\bar r_j,R)}\big/\bigl(Re^{-\mu(R)}-r\bigr)\right)\right]\right|_{r=\bar r_j}
+ \cdot\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{\hbar^\delta}}}}
+ {R-\bigl[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1,R}}\bigr]}
+\end{aligned}
+\right]
+\end{aligned}
+\label{eq:s7-p012-e01}
+\end{equation}
+
+\noindent(Combine the first and second terms inside the square brackets into one)
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\sim \sum_{\bar r_j>23e}\frac{1}{\varepsilon_0\ln(1/\hbar)}
+  \int_{22e}^{A_j} dR\, f\bigl(\xi(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+  \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr) \\
+&\quad\times\sqrt{\bar r_j}\,e^{-\bar r_j/2}\widehat{\theta}(\bar r_j-X)\,
+ e^{J(\bar r_j,R)}\big/\bigl(Re^{-\mu(R)}-\bar r_j\bigr) \\
+&\quad\times\begin{array}[t]{@{}r@{}}
+\displaystyle\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{
+\left(
+\begin{aligned}
+&\frac{-1}{R-\bigl[\bar r_j+\operatorname{sgn}(\bar r_j-R)\cdot\hbar^{1/2-\delta_{j,R}}\bigr]} \\[1ex]
+&\quad+\frac{1}{R-\bigl[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1,R}}\bigr]}
+\end{aligned}
+\right)
+}}} \\
+\text{\textcolor{blue}{\textcircled{\scriptsize 12}}}
+\end{array}
+\end{aligned}
+\label{eq:s7-p012-e02}
+\end{equation}
+
+% ======================================================================
+% 13 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&{}+\sum_{\bar r_j>23e}\frac{1}{\epsilon_0\ln(1/\hbar)}
+  \int_{22e}^{\text{[unreadable]}_{j}^{-}}\mathrm{d}R\,
+  f\bigl(\widetilde{R}(R),\bar r_j,s;\Pi_{\mathrm{odd}}^{M},x\bigr)
+  \cdot\partial_R\bigl(R e^{1-\mu(R)}\bigr)
+\\[0.5ex]
+&\qquad{}\times
+  \frac{\left.\left[\partial_r\left(\sqrt{r}\,e^{-r/2}\,\widehat{\theta}(r-x)\,
+          \frac{e^{J(\bar r_j,R)}}{R e^{-\mu(R)}-r}\right)\right]\right|_{r=\bar r_j}
+        \cdot\textcolor{red}{\ManuscriptMathWave{{\color{black}\hbar^{\delta}}}}}
+       {R-\bigl[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1}R}\bigr]}.
+\end{aligned}
+\label{eq:s7-p013-e01}
+\end{equation}
+
+\begin{manuscriptparen}[0.94\linewidth]
+Here,
+
+% TODO: Check feedback.md
+\begin{align}
+\textcolor{blue}{\ManuscriptMathWave{\phantom{xx}}\;\text{\textcircled{\scriptsize 12}}}
+&=\frac{-\bigl(R-[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1}R}]\bigr)
+        +\bigl(R-[\bar r_j+\operatorname{sgn}(\bar r_j-R)\cdot\hbar^{1/2-\delta_jR}]\bigr)}
+       {\bigl(R-[\bar r_j+\operatorname{sgn}(\bar r_j-R)\cdot\hbar^{1/2-\delta_jR}]\bigr)
+        \bigl(R-[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1}R}]\bigr)}
+\label{eq:s7-p013-e02}\\[0.5ex]
+&=\frac{\textcolor{red}{\ManuscriptMathWave{{\color{black}\hbar^{\delta}}}}}
+       {\bigl(R-[\bar r_j+\operatorname{sgn}(\bar r_j-R)\cdot\hbar^{1/2-\delta_jR}]\bigr)
+        \bigl(R-[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1}R}]\bigr)}
+\notag\\[0.5ex]
+&\quad+\textcolor{blue}{\ManuscriptMathWave{{\color{black}
+  \frac{\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1}R}}
+       {\bigl(R-[\bar r_j+\operatorname{sgn}(\bar r_j-R)\cdot\hbar^{1/2-\delta_jR}]\bigr)
+        \bigl(R-[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1}R}]\bigr)}
+  }}\;\text{\textcircled{\scriptsize 13}}}
+\notag\\[0.5ex]
+&\quad-\textcolor{blue}{\ManuscriptMathWave{{\color{black}
+  \frac{\operatorname{sgn}(\bar r_j-R)\cdot\hbar^{1/2-\delta_jR}}
+       {\bigl(R-[\bar r_j+\operatorname{sgn}(\bar r_j-R)\cdot\hbar^{1/2-\delta_jR}]\bigr)
+        \bigl(R-[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1}R}]\bigr)}
+  }}\;\text{\textcircled{\scriptsize 14}}}
+\label{eq:s7-p013-e03}
+\end{align}
+
+% TODO: Check feedback.md
+\textcolor{blue}{\textcircled{\scriptsize 13}} and \textcolor{blue}{\textcircled{\scriptsize 14}} vanish just as before, and we can omit them.
+\end{manuscriptparen}
+
+% ======================================================================
+% 14 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\sim{}&
+\sum_{\bar r_j>23e}\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\int_{22e}^{\text{[unreadable]}_j}\!dR\,
+f\bigl(\widetilde{R}(R),\bar r_j,s;\Pi^M_{\mathrm{odd},X}\bigr)
+\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+\\
+&{}\times\sqrt{\bar r_j}\,e^{-\bar r_j/2}\,
+\widehat{\theta}(\bar r_j-X)\,
+e^{J(\bar r_j,R)/(Re^{-\mu(R)}-\bar r_j)}
+\\
+% TODO: Check feedback.md
+&{}\times\left(
+\frac{\ManuscriptMathWave{\hbar^\delta}}{
+\bigl(R-[\bar r_j+\operatorname{sgn}(\bar r_j-R)\cdot\hbar^{1/2-\delta_{j,R}}]\bigr)
+\bigl(R-[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1,R}}]\bigr)
+}
+\right)
+\\
+% TODO: Check feedback.md
+&{}+\sum_{\bar r_j>23e}\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\int_{22e}^{\text{[unreadable]}_j}\!dR\,
+f\bigl(\widetilde{R}(R),\bar r_j,s;\Pi^M_{\mathrm{odd},X}\bigr)
+\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+\\
+&\quad
+\frac{
+\left.\left[
+\partial_r\Bigl(\sqrt{r}\,e^{-r/2}\,\widehat{\theta}(r-X)\,
+e^{J(\bar r_j,R)/(Re^{-\mu(R)}-r)}\Bigr)
+\right]\right|_{r=\bar r_j}\cdot\ManuscriptMathWave{\hbar^\delta}
+}{
+R-[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1,R}}]
+}
+\end{aligned}
+\label{eq:s7-old-14-1}
+\end{equation}
+
+% ======================================================================
+% 15 page
+% ======================================================================
+
+That is, we obtain the following lemma.
+
+\noindent\textbf{Lemma}\par
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\left.\begin{aligned}
+&\lim_{M\to\infty}\lim_{\hbar\to0}\sum_{\bar r_j>23e}
+\Biggl[\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\biggl(\sum_{\ManuscriptMathWave{n\in m_{2-}(j)}}
+      +\sum_{\ManuscriptMathWave{n\in m_{2m}(j)}}
+      +\sum_{\ManuscriptMathWave{n\in m_{2+}(j)}}\biggr)\Delta_n
+\\[-0.25ex]
+&\quad{}\times f\bigl(\widetilde{\rho}(R_n),s;\Pi_{\mathrm{odd}}^M\bigr)
+\cdot\partial_{R_n}\bigl(R_n e^{1-\mu_n}\bigr)
+\cdot e^{i\omega_{A_\eta}(n;\Pi_{\mathrm{odd}}^M)}
+\\
+&\quad{}\times\Biggl\{-\widetilde g\bigl(r_j(n),R_n\bigr)
+\left\{\biggl(\frac{1}{r_j(n)-R_n e^{-\mu_n}}\biggr)
+\biggl(\frac{1}{r_j(n)-R_n}\biggr)\right.
+\\
+&\qquad\quad{}+\widetilde g\bigl(r_{j+1}(n),R_n\bigr)
+\left\{\biggl(\frac{1}{r_{j+1}(n)-R_n e^{-\mu_n}}\biggr)
+\biggl(\frac{1}{r_{j+1}(n)-R_n}\biggr)\right\}\Biggr\}\Biggr]
+\end{aligned}\right\}\;\textcolor{violet}{\text{Area A}}
+\\[0.6ex]
+% TODO: Check feedback.md
+&=\lim_{M\to\infty}\lim_{\hbar\to0}\sum_{\bar r_j>23e}
+\frac{1}{\varepsilon_0\ln(1/\hbar)}\int_{22e}^{D'_j}\!dR\,
+ f\bigl(\widetilde{\rho}(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+\\
+&\quad{}\times\sqrt{\bar r_j}\,e^{-\bar r_j/2}\,
+\hat\theta(\bar r_j-X)\,e^{J(\bar r_j,R)}\big/\bigl(Re^{-\mu(R)}-\bar r_j\bigr)
+\\
+&\quad{}\times\left(
+\frac{\ManuscriptMathWave{\hbar^\delta}}
+{\bigl(R-[\bar r_j+\operatorname{sgn}(\bar r_j-R)\cdot\hbar^{1/2-\delta_{j,R}}]\bigr)
+ \bigl(R-[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1,R}}]\bigr)}
+\right)
+\\[0.6ex]
+&\quad{}+\lim_{M\to\infty}\lim_{\hbar\to0}\sum_{\bar r_j>23e}
+\frac{1}{\varepsilon_0\ln(1/\hbar)}\int_{22e}^{D'_j}\!dR\,
+ f\bigl(\widetilde{\rho}(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+\\
+&\qquad{}\frac{
+\left[\partial_r\left(\sqrt r\,e^{-r/2}\,\hat\theta(r-X)\,
+ e^{J(\bar r_j,R)}\big/\bigl(Re^{-\mu(R)}-r\bigr)\right)\right]
+ \big|_{r=\bar r_j}\cdot\ManuscriptMathWave{\hbar^\delta}
+}{R-[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot\hbar^{1/2-\delta_{j+1,R}}]}
+\end{aligned}
+\label{eq:s7-old-15-1}
+\end{equation}
+
+% TODO: Check feedback.md
+As before, / by coincidence, the measure $\ManuscriptMathWave{\hbar^\delta}$ for the $\sum_{\bar r_j>23e}$ series arises just so (!)
+
+% ======================================================================
+% 16 page
+% ======================================================================
+
+% TODO: Check feedback.md
+From \eqref{eq:s7-old-8-1}, \eqref{eq:s7-old-15-1}
+
+\noindent (Eq.~\eqref{eq:s6-old-9-1} of Section~6 $={}$)
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{adjustbox}{max width=0.90\linewidth}
+$\displaystyle
+\begin{aligned}
+&\left.
+\begin{aligned}
+={}&\lim_{M\to\infty}\lim_{\hbar\to0}
+\sum_{\bar r_j>23e}\hbar^{\delta}\,
+\frac{1}{\varepsilon_0 h_M(1/X)}
+\int_{\widetilde R_j\left(\substack{
+  :=R_j e^{1-M(R_j)}\\
+  =R_j\cdot e^{\frac{h_M(R_j)-2}{R_j-2}}\approx R_j+h_M(R_j)
+}\right)}^{\infty}\mathrm{d}\widetilde R
+\\[0.8ex]
+&\left[
+\begin{aligned}
+&f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+ \sqrt{\bar r_j}\,e^{-\bar r_j/2}\,
+ \widehat{\theta}(\bar r_j-X)\,
+ e^{J(\bar r_j,R(\widetilde R))}\big/\bigl(R(\widetilde R)-\bar r_j\bigr)
+\\[0.8ex]
+&\quad\times e^2
+\left(
+\frac{1}{\begin{gathered}
+\left(\widetilde R-\left[e\bar r_j+e\cdot\operatorname{sgn}(\bar r_j-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j,\widetilde R}}\right]\right)
+\\[-0.1ex]
+\times\left(\widetilde R-\left[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\right]\right)
+\end{gathered}}
+\right)
+\\[0.8ex]
+&\quad+f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+\\[-0.1ex]
+&\qquad\times
+\frac{\left.\left[\partial_r\left(\sqrt r\,e^{-r/2}\,
+ \widehat{\theta}(r-X)\,e^{J(\bar r_j,R)}\big/(R-r)\right)\right]\right|_{r=\bar r_j}}
+{\widetilde R-\left[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\widetilde R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\widetilde R}}\right]}\,e
+\end{aligned}
+\right]
+\end{aligned}
+\right\}\;\textcolor{green!50!black}{\text{Area B}}
+\\
+&\quad {}+{}
+\end{aligned}
+$
+\end{adjustbox}
+\label{eq:s7-p016-e01}
+\end{equation}
+
+% ======================================================================
+% 17 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\left.
+\begin{aligned}
+&\lim_{M\to\infty}\lim_{\hbar\to0}
+  \sum_{\bar r_j>23e}\hbar^{\delta}\left[
+  \begin{aligned}
+  &\frac{1}{\varepsilon_0\ln(1/\hbar)}
+    \int_{22e}^{\mathcal D'_j}\!\mathrm dR\,
+    f\bigl(\tilde r(R),\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X\bigr)
+  \\
+  &\quad\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+  \\
+  &\quad\times\sqrt{\bar r_j}\,e^{-\bar r_j/2}\,
+    \widehat{\theta}(\bar r_j-X)\,
+    e^{J(\bar r_j,R)}\big/\bigl(Re^{-\mu(R)}-\bar r_j\bigr)
+  \\
+  &\quad\times\left(
+    \frac{1}{\begin{gathered}
+      \bigl(R-[\bar r_j+\operatorname{sgn}(\bar r_j-R)\cdot
+        \hbar^{1/2-\delta_{j,R}}]\bigr)\\
+      {}\times\bigl(R-[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot
+        \hbar^{1/2-\delta_{j+1,R}}]\bigr)
+    \end{gathered}}\right)
+  \end{aligned}\right]
+  \\
+&{}+\lim_{M\to\infty}\lim_{\hbar\to0}
+  \sum_{\bar r_j>23e}\hbar^{\delta}\left[
+  \begin{aligned}
+  &\frac{1}{\varepsilon_0\ln(1/\hbar)}
+    \int_{22e}^{\mathcal D'_j}\!\mathrm dR\,
+    f\bigl(\tilde r(R),\bar r_j,s;\Pi_{\mathrm{odd}}^{M},X\bigr)
+  \\
+  &\quad\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+  \\
+  &\quad\frac{
+    \left.\left[\partial_r\bigl(
+      \sqrt r\,e^{-r/2}\,\widehat{\theta}(r-X)\,
+      e^{J(\bar r_j,R)}\big/\bigl(Re^{-\mu(R)}-r\bigr)
+    \bigr)\right]\right|_{r=\bar r_j}
+  }{R-[\bar r_{j+1}+\operatorname{sgn}(\bar r_{j+1}-R)\cdot
+       \hbar^{1/2-\delta_{j+1,R}}]}
+  \end{aligned}\right]
+\end{aligned}
+\right\}\,\text{Area A}
+\label{eq:s7-p017-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{manuscriptparen}[0.94\linewidth]
+Furthermore, in order to make expressions such as
+$\left[e\bar r_{j+1}+e\cdot\operatorname{sgn}(\bar r_{j+1}-\tilde R e^{-1})\cdot\hbar^{1/2-\delta_{j+1,\tilde R}}\right]$
+and
+$\left[\bar r_j+\operatorname{sgn}(\bar r_j-R)\cdot\hbar^{1/2-\delta_{j,R}}\right]$
+in the denominators completely explicit, the $\tilde R$ integral and the $R$ integral must be subdivided further as follows.
+\end{manuscriptparen}
+
+% ======================================================================
+% 18 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\label{eq:s7-p018-e01}
+\begin{adjustbox}{max width=0.92\linewidth}
+$\displaystyle
+\begin{aligned}
+={}&\lim_{M\to\infty}\lim_{\hbar\to0}
+    \sum_{\bar r_j>23e}\frac{\hbar^{\delta}}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\quad\left[
+\begin{aligned}
+&\left(
+\int\limits_{\substack{\widetilde R_1\,\bigl(\equiv R_j\exp[\frac{\ln(R)-2}{R-2}]\\
+                       \approx(\frac{2e}{e+1})\bar r_j\bigr)}}^{e\bar r_j-e/\ln\ln(1/\hbar)}
+ d\widetilde R\,
+\frac{\begin{gathered}
+ f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)\,\sqrt{\bar r_j}\,e^{-\bar r_j/2}
+ \,\widehat\theta(\bar r_j-X)\\
+ {}\times e^{J(\bar r_j,R(\widetilde R))}/\bigl(R(\widetilde R)-\bar r_j\bigr)
+\end{gathered}}{
+ \bigl(\widetilde R-[e\bar r_j+e\hbar^{5/18}]\bigr)
+ \bigl(\widetilde R-[e\bar r_{j+1}+e\hbar^{5/18}]\bigr)}\,e^2
+\right)
+\\[-0.4ex]
+&\hfill\substack{\swarrow\\\text{\textcircled{1}}\,(\mathrm{LLL})\,\widetilde B\,\mathrm{II}}
+\\
+% TODO: Check feedback.md
+&+\left(
+\int\limits_{\substack{\widetilde R_1\,\bigl(\equiv R_j\exp[\frac{\ln(R)-2}{R-2}]\\
+                       \approx(\frac{2e}{e+1})\bar r_j\bigr)}}^{e\bar r_j-e/\ln\ln(1/\hbar)}
+ d\widetilde R\,
+\frac{\begin{gathered}
+ f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)\\
+ {}\times\left.\left[\partial_r\left(
+ \sqrt r\,e^{-r/2}\,\widehat\theta(r-X)\,
+ e^{J(\bar r_j,R)}/\bigl(R(\widetilde R)-r\bigr)
+ \right)\right]\right|_{r_j=\bar r_j}
+\end{gathered}}{\widetilde R-[e\bar r_{j+1}+e\hbar^{5/18}]}\,e
+\right)
+\\[-0.4ex]
+&\hfill\substack{\swarrow\\\text{\textcircled{1}}'\,(\mathrm{LLL})\,\widetilde B\,\mathrm{I}}
+\end{aligned}
+\right]
+\\
+% TODO: Check feedback.md
+&+\lim_{M\to\infty}\lim_{\hbar\to0}
+    \sum_{\bar r_j>23e}\frac{\hbar^{\delta}}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\quad\left[
+\begin{aligned}
+&\left(
+\int\limits_{e\bar r_j-e/\ln\ln(1/\hbar)}^{e\bar r_{j-1}}
+ d\widetilde R\,
+\frac{\begin{gathered}
+ f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)\,\sqrt{\bar r_j}\,e^{-\bar r_j/2}
+ \,\widehat\theta(\bar r_j-X)\\
+ {}\times e^{J(\bar r_j,R(\widetilde R))}/\bigl(R(\widetilde R)-\bar r_j\bigr)
+\end{gathered}}{
+ \bigl(\widetilde R-[e\bar r_j+e\hbar^{5/18}]\bigr)
+ \bigl(\widetilde R-[e\bar r_{j+1}+e\hbar^{5/18}]\bigr)}\,e^2
+\right)
+\\[-0.4ex]
+&\hfill\substack{\swarrow\\\text{\textcircled{2}}\,(\mathrm{LL})\,\widetilde B\,\mathrm{II}}
+\\
+&+\left(
+\int\limits_{e\bar r_j-e/\ln\ln(1/\hbar)}^{e\bar r_{j-1}}
+ d\widetilde R\,
+\frac{\begin{gathered}
+ f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)\\
+ {}\times\left.\left[\partial_r\left(
+ \sqrt r\,e^{-r/2}\,\widehat\theta(r-X)\,
+ e^{J(\bar r_j,R)}/\bigl(R(\widetilde R)-r\bigr)
+ \right)\right]\right|_{r=\bar r_j}
+\end{gathered}}{\widetilde R-[e\bar r_{j+1}+e\hbar^{5/18}]}\,e
+\right)
+\\[-0.4ex]
+&\hfill\substack{\swarrow\\\text{\textcircled{2}}'\,(\mathrm{LL})\,\widetilde B\,\mathrm{I}}
+\end{aligned}
+\right]
+\end{aligned}
+$
+\end{adjustbox}
+\end{equation}
+
+% ======================================================================
+% 19 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&{}+\lim_{M\to\infty}\lim_{\hbar\to0}
+\sum_{\bar r_j>23}\frac{\hbar^\delta}{e^{\epsilon_0\ln(1/\hbar)}}
+\\
+&\quad\left[
+\begin{aligned}
+&\underbrace{\left(
+\int_{e\bar r_{j-1}}^{e\bar r_j}d\widetilde R\,
+\frac{\begin{gathered}
+f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+\sqrt{\bar r_j}\,e^{-\bar r_j/2}\widehat{\theta}(\bar r_j-x)
+\\
+{}\times e^{J(\bar r_j,R(\widetilde R))}\big/\bigl(R(\widetilde R)-\bar r_j\bigr)
+\end{gathered}}{
+\bigl(\widetilde R-[e\bar r_j+e\hbar^{5/\delta}]\bigr)
+\bigl(\widetilde R-[e\bar r_{j+1}+e\hbar^{5/\delta}]\bigr)}\,e^2
+\right)}_{\text{\textcircled{3}}\,(L)\widetilde B\,\mathrm{II}}
+\\
+&{}+\underbrace{\left(
+\int_{e\bar r_{j-1}}^{e\bar r_j}d\widetilde R\,
+\frac{\begin{gathered}
+f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+\\
+{}\times\left.\left[\partial_r\left(
+\sqrt r\,e^{-r/2}\widehat{\theta}(r-x)
+ e^{J(\bar r_j,R)}\big/\bigl(R(\widetilde R)-r\bigr)
+\right)\right]\right|_{r_j=\bar r_j}
+\end{gathered}}{\widetilde R-[e\bar r_{j+1}+e\hbar^{5/\delta}]}\,e
+\right)}_{\text{\textcircled{3}}^{\prime}\,(L)\widetilde B\,\mathrm{I}}
+\end{aligned}
+\right]
+\\
+% TODO: Check feedback.md
+&{}+\lim_{M\to\infty}\lim_{\hbar\to0}
+\sum_{\bar r_j>23}\frac{\hbar^\delta}{e^{\epsilon_0\ln(1/\hbar)}}
+\\
+&\quad\left[
+\begin{aligned}
+&\underbrace{\left(
+\int_{e\bar r_j}^{(e\bar r_j+e\bar r_{j+1})/2}d\widetilde R\,
+\frac{\begin{gathered}
+f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+\sqrt{\bar r_j}\,e^{-\bar r_j/2}\widehat{\theta}(\bar r_j-x)
+\\
+{}\times e^{J(\bar r_j,R(\widetilde R))}\big/\bigl(R(\widetilde R)-\bar r_j\bigr)
+\end{gathered}}{
+\bigl(\widetilde R-[e\bar r_j-e\hbar^{5/\delta-\epsilon_0}]\bigr)
+\bigl(\widetilde R-[e\bar r_{j+1}+e\hbar^{5/\delta}]\bigr)}\,e^2
+\right)}_{\text{\textcircled{4}}\,(ML)\widetilde B\,\mathrm{II}}
+\\
+&{}+\underbrace{\left(
+\int_{e\bar r_j}^{e(\bar r_j+\bar r_{j+1})/2}dR\,
+\frac{\begin{gathered}
+f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+\\
+{}\times\left.\left[\partial_r\left(
+\sqrt r\,e^{-r/2}\widehat{\theta}(r-x)
+ e^{J(\bar r_j,R)}\big/\bigl(R(\widetilde R)-r\bigr)
+\right)\right]\right|_{r_j=\bar r_j}
+\end{gathered}}{\widetilde R-[e\bar r_{j+1}+e\hbar^{5/\delta}]}\,e
+\right)}_{\text{\textcircled{4}}^{\prime}\,(ML)\widetilde B\,\mathrm{I}}
+\end{aligned}
+\right]
+\end{aligned}
+\label{eq:s7-p019-e01}
+\end{equation}
+
+% ======================================================================
+% 20 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{adjustbox}{max width=0.91\linewidth}
+$\displaystyle
+\begin{aligned}
+&{}+\lim_{M\to\infty}\lim_{\hbar\to0}
+  \sum_{\bar r_j>23e}\frac{\hbar^{\delta}}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\quad\left[
+\begin{aligned}
+&\begin{array}[t]{@{}r@{}}
+\displaystyle\left(
+\int_{(e\bar r_j+e\bar r_{j+1})/2}^{e\bar r_{j+1}}\mathrm{d}\widetilde R\,
+\frac{
+  \begin{gathered}
+  f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^{M},x)
+  \sqrt{\bar r_j}\,e^{-\bar r_j/2}\,\widetilde\theta(\bar r_j-x)
+  \\
+  e^{J(\bar r_j,R(\widetilde R))}/(R(\widetilde R)-\bar r_j)
+  \end{gathered}
+}{
+  \bigl(\widetilde R-[e\bar r_j-\ManuscriptMathWave{e\hbar^{5/18-\varepsilon_0}}]\bigr)
+  \bigl(\widetilde R-[e\bar r_{j+1}+e\hbar^{5/18}]\bigr)
+}\,e^2
+\right)\\
+\text{\textcircled{5}}(MR)\widetilde B\,\underline{\mathrm{II}}
+\end{array}
+\\
+&{}+\begin{array}[t]{@{}r@{}}
+\displaystyle\left(
+\int_{e(\bar r_j+\bar r_{j+1})/2}^{e\bar r_{j+1}}\mathrm{d}R\,
+\frac{
+  \begin{gathered}
+  f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^{M},x)
+  \\
+  \left.\left[\partial_r\left(\sqrt r\,e^{-r/2}\,\widetilde\theta(r-x)
+  \,e^{J(\bar r_j,R)}/(R(\widetilde R)-r)\right)\right]\right|_{r_j=\bar r_j}
+  \end{gathered}
+}{\widetilde R-[e\bar r_{j+1}+e\hbar^{5/18}]}\,e
+\right)\\
+\swarrow\;\text{\textcircled{5}}^{\prime}(MR)\widetilde B\,\mathrm{I}
+\end{array}
+\end{aligned}
+\right]\quad\text{[unreadable]}
+\\
+&{}+\lim_{M\to\infty}\lim_{\hbar\to0}
+  \sum_{\bar r_j>23e}\frac{\hbar^{\delta}}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\quad\left[
+\begin{aligned}
+&\begin{array}[t]{@{}r@{}}
+\displaystyle\left(
+\int_{e\bar r_j}^{(e\bar r_j+e\bar r_{j+1})/2}\mathrm{d}\widetilde R\,
+\frac{
+  \begin{gathered}
+  f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^{M},x)
+  \sqrt{\bar r_j}\,e^{-\bar r_j/2}\,\widetilde\theta(\bar r_j-x)
+  \\
+  e^{J(\bar r_j,R(\widetilde R))}/(R(\widetilde R)-\bar r_j)
+  \end{gathered}
+}{
+  \bigl(\widetilde R-[e\bar r_j-e\hbar^{5/18-\varepsilon_0}]\bigr)
+  \bigl(\widetilde R-[e\bar r_{j+1}+e\hbar^{5/18}]\bigr)
+}\,e^2
+\right)\\
+\text{\textcircled{6}}(R)\widetilde B\,\underline{\mathrm{II}}
+\end{array}
+\\
+&{}+\begin{array}[t]{@{}r@{}}
+\displaystyle\left(
+\int_{e\bar r_{j+1}}^{e\bar r_{j+2}}\mathrm{d}R\,
+\frac{
+  \begin{gathered}
+  f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^{M},x)
+  \\
+  \left.\left[\partial_r\left(\sqrt r\,e^{-r/2}\,\widetilde\theta(r-x)
+  \,e^{J(\bar r_j,R)}/(R(\widetilde R)-r)\right)\right]\right|_{r_j=\bar r_j}
+  \end{gathered}
+}{\widetilde R-[e\bar r_{j+1}-e\ManuscriptMathWave{\hbar^{5/18-\varepsilon_0}}]}\,e
+\right)\\
+\text{\textcircled{6}}^{\prime}(R)\widetilde B\,\mathrm{I}
+\end{array}
+\end{aligned}
+\right]
+\end{aligned}
+$
+\end{adjustbox}
+\label{eq:s7-p020-e01}
+\end{equation}
+
+% ======================================================================
+% 21 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&+\lim_{M\to\infty}\lim_{\hbar\to0}
+ \sum_{\bar r_j>23e}\frac{\hbar^\delta}{\varepsilon_0\ln(1/\hbar)}\Biggl[\
+&\quad\left(
+ \begin{aligned}
+ &\int_{e r_{j+2}}^{e\bar r_{j+1}+e/\ln\ln(1/\hbar)} d\widetilde R\\
+ &\qquad{}\times
+ \frac{\begin{gathered}
+ f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+ \sqrt{\bar r_j}\,e^{-\bar r_j/2}\widehat\theta(\bar r_j-x)\\
+ {}\times e^{J(\bar r_j,R(\widetilde R))}/(R(\widetilde R)-\bar r_j)
+ \end{gathered}}
+ {\bigl(\widetilde R-[e\bar r_j-e\hbar^{5/18}]\bigr)
+  \bigl(\widetilde R-[e\bar r_{j+1}-e\hbar^{5/18}]\bigr)}\,e^2
+ \end{aligned}
+ \right)_{\text{\textcircled{7}}\,(RR)\,\widetilde B\,\mathrm{II}}\\
+&\quad+\left(
+ \begin{aligned}
+ &\int_{e\bar r_{j+2}}^{e\bar r_{j+1}+e/\ln\ln(1/\hbar)} dR\\
+ &\qquad{}\times
+ \frac{\begin{gathered}
+ f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)\\
+ {}\times\left.\left[\partial_r\left(
+ \sqrt r\,e^{-r/2}\widehat\theta(r-x)
+ e^{J(\bar r_j,R)}/(R(\widetilde R)-r)
+ \right)\right]\right|_{r_j=\bar r_j}
+ \end{gathered}}
+ {\widetilde R-[e\bar r_{j+1}-e\hbar^{5/18}]}\,e
+ \end{aligned}
+ \right)_{\text{\textcircled{7}}'\,(RR)\,\widetilde B\,\mathrm{I}}\Biggr]\\
+&+\lim_{M\to\infty}\lim_{\hbar\to0}
+ \sum_{\bar r_j>23e}\frac{\hbar^\delta}{\varepsilon_0\ln(1/\hbar)}\Biggl[\\
+&\quad\left(
+ \begin{aligned}
+ &\int_{e\bar r_{j+1}+e/\ln\ln(1/\hbar)}^{\infty} d\widetilde R\\
+ &\qquad{}\times
+ \frac{\begin{gathered}
+ f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+ \sqrt{\bar r_j}\,e^{-\bar r_j/2}\widehat\theta(\bar r_j-x)\\
+ {}\times e^{J(\bar r_j,R(\widetilde R))}/(R(\widetilde R)-\bar r_j)
+ \end{gathered}}
+ {\bigl(\widetilde R-[e\bar r_j-e\hbar^{5/18}-]\bigr)
+  \bigl(\widetilde R-[e\bar r_{j+1}-e\hbar^{5/18}]\bigr)}\,e^2
+ \end{aligned}
+ \right)_{\text{\textcircled{8}}\,(RRR)\,\widetilde B\,\mathrm{II}}\\
+&\quad+\left(
+ \begin{aligned}
+ &\int_{\bar r_{j+1}+1/\ln\ln(1/\hbar)}^{\widetilde R_j\,\bigl(\simeq(\frac{1+e}{2})\bar r_j\bigr)} dR\\
+ &\qquad{}\times
+ \frac{\begin{gathered}
+ f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)\\
+ {}\times\left.\left[\partial_r\left(
+ \sqrt r\,e^{-r/2}\widehat\theta(r-x)
+ e^{J(\bar r_j,R)}/(R(\widetilde R)-r)
+ \right)\right]\right|_{r_j=\bar r_j}
+ \end{gathered}}
+ {\widetilde R-[e\bar r_{j+1}-e\hbar^{5/18}]}\,e
+ \end{aligned}
+ \right)_{\text{\textcircled{8}}'\,(RRR)\,\widetilde B\,\mathrm{I}}\Biggr]
+\end{aligned}
+\label{eq:s7-p021-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+\noindent (These are $B\mathrm{I}$!?)
+
+% ======================================================================
+% 22 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\label{eq:s7-p022-e01}
+\begin{adjustbox}{max width=0.90\linewidth}
+$\displaystyle
+\begin{aligned}
+&{}+\lim_{M\to\infty}\lim_{\hbar\to0}
+\sum_{\bar r_j>23e}\frac{\hbar^{\delta}}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\quad\left[
+\begin{aligned}
+&\left(
+\int\limits_{X}^{\bar r_j-1/\ln\ln(1/\hbar)}\!\mathrm{d}R\,
+\frac{\left\{
+\begin{aligned}
+&f\bigl(\tilde r(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&\quad{}\times\sqrt{\bar r}\,e^{-\bar r_j\,2/}\,
+\widehat{\theta}(\bar r_j-X)\,
+e^{J(\bar r_j,R)/(Re^{-\mu(R)}-\bar r_j)}
+\end{aligned}
+\right\}}
+{\bigl(R-[\bar r_j+\hbar^{5/8}]\bigr)
+ \bigl(R-[\bar r_{j+1}+\hbar^{5/8}]\bigr)}
+\right)_{\text{\textcircled{1}}\,(LL)\,\mathrm{A\,II}}
+\\[1ex]
+&{}+\left(
+\int\limits_{X}^{\bar r_j-1/\ln\ln(1/\hbar)}\!\mathrm{d}R\,
+\frac{\left\{
+\begin{aligned}
+&f\bigl(\tilde r(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&\quad{}\times
+\left.\left[\partial_r\left(\sqrt{r}\,e^{-r/2}\,
+\widehat{\theta}(r-X)\,e^{J(\bar r_j,R)/(Re^{\mu(R)}-r)}\right)\right]\right|_{r=\bar r_j}
+\end{aligned}
+\right\}}
+{R-[\bar r_{j+1}+\hbar^{5/8}]}
+\right)_{\text{\textcircled{1}}^{\prime}\,(LL)\,\mathrm{A\,I}}
+\end{aligned}
+\right]
+\\[1ex]
+&{}+\lim_{M\to\infty}\lim_{\hbar\to0}
+\sum_{\bar r_j>23e}\frac{\hbar^{\delta}}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\quad\left[
+\begin{aligned}
+&\left(
+\int\limits_{\bar r_j-1/\ln\ln(1/\hbar)}^{\bar r_{j-1}}\!\mathrm{d}R\,
+\frac{\left\{
+\begin{aligned}
+&f\bigl(\tilde r(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&\quad{}\times\sqrt{\bar r}\,e^{-\bar r_j/2}\,
+\widehat{\theta}(\bar r_j-X)\,
+e^{J(\bar r_j,R)/(Re^{-\mu(R)}-\bar r_j)}
+\end{aligned}
+\right\}}
+{\bigl(R-[\bar r_j+\hbar^{5/8}]\bigr)
+ \bigl(R-[\bar r_{j+1}+\hbar^{5/8}]\bigr)}
+\right)_{\text{\textcircled{2}}\,(LL)\,\mathrm{A\,II}}
+\\[1ex]
+&{}+\left(
+\int\limits_{\bar r_j-1/\ln\ln(1/\hbar)}^{\bar r_{j-1}}\!\mathrm{d}R\,
+\frac{\left\{
+\begin{aligned}
+&f\bigl(\tilde r(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&\quad{}\times
+\left.\left[\partial_r\left(\sqrt{r}\,e^{-r/2}\,
+\widehat{\theta}(r-X)\,e^{J(\bar r_j,R)/(Re^{\mu(R)}-r)}\right)\right]\right|_{r=\bar r_j}
+\end{aligned}
+\right\}}
+{R-[\bar r_{j+1}+\hbar^{5/8}]}
+\right)_{\text{\textcircled{2}}^{\prime}\,(LL)\,\mathrm{A\,I}}
+\end{aligned}
+\right]
+\end{aligned}
+$
+\end{adjustbox}
+\end{equation}
+
+% ======================================================================
+% 23 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&+\lim_{M\to\infty}\lim_{\hbar\to0}
+  \sum_{\bar r_j>23e}\frac{\hbar^{\delta}}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\quad\left[
+\begin{aligned}
+&\begin{array}{@{}r@{}}
+\displaystyle
+\left(
+\int_{\bar r_{j-1}}^{\bar r_j} dR\,
+\frac{\left\{
+\begin{aligned}
+&\mathcal{F}(\widetilde R(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+  \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+\\
+&\times\sqrt{\bar r}\,e^{-\bar r_j/2}\,\widehat{\theta}(\bar r_j-x)
+  e^{J(\bar r_j,R)/(Re^{-\mu(R)}-\bar r_j)}
+\end{aligned}
+\right\}}{
+\bigl(R-[\bar r_j+\hbar^{5/\delta}]\bigr)
+\bigl(R-[\bar r_{j+1}+\hbar^{5/\delta}]\bigr)}
+\right)
+\\[-0.25ex]
+\text{\textcircled{3}}\,(\mathrm{L})\mathrm{A}\,\mathrm{II}
+\end{array}
+\\
+&+\begin{array}{@{}r@{}}
+\displaystyle
+\left(
+\int_{\bar r_{j-1}}^{\bar r_j} dR\,
+\frac{\left\{
+\begin{aligned}
+&\mathcal{F}(\widetilde R(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+  \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+\\
+&\times\left.\left[\partial_r\left(
+\sqrt r\,e^{-r/2}\,\widehat{\theta}(r-x)
+ e^{J(\bar r_j,R)/(Re^{-\mu(R)}-r)}\right)\right]\right|_{r=\bar r_j}
+\end{aligned}
+\right\}}{R-[\bar r_{j+1}+\hbar^{5/\delta}]}
+\right)
+\\[-0.25ex]
+\text{\textcircled{3}}^{\prime}\,(\mathrm{L})\mathrm{A}\,\mathrm{I}
+\end{array}
+\end{aligned}
+\right]
+\\[1ex]
+&+\lim_{M\to\infty}\lim_{\hbar\to0}
+  \sum_{\bar r_j>23e}\frac{\hbar^{\delta}}{\varepsilon_0\ln(1/\hbar)}
+\\
+% TODO: Check feedback.md
+&\quad\left[
+\begin{aligned}
+&\begin{array}{@{}r@{}}
+\displaystyle
+\left(
+\int_{r_j}^{(\bar r_j+\bar r_{j+1})/2} dR\,
+\frac{\left\{
+\begin{aligned}
+&\mathcal{F}(\widetilde R(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+  \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+\\
+&\times\sqrt{\bar r}\,e^{-\bar r_j/2}\,\widehat{\theta}(\bar r_j-x)
+  e^{J(\bar r_j,R)/(Re^{-\mu(R)}-\bar r_j)}
+\end{aligned}
+\right\}}{
+\bigl(R-[\bar r_j-\ManuscriptMathWave{\hbar^{5/\delta}-\varepsilon_A}]\bigr)
+\bigl(R-[\bar r_{j+1}+\hbar^{5/\delta}]\bigr)}
+\right)
+\\[-0.25ex]
+\text{\textcircled{4}}\,(\mathrm{ML})\mathrm{A}\,\mathrm{II}
+\end{array}
+\\
+&+\begin{array}{@{}r@{}}
+\displaystyle
+\left(
+\int_{\bar r_j}^{(\bar r_j+\bar r_{j-1})/2} dR\,
+\frac{\left\{
+\begin{aligned}
+&\mathcal{F}(\widetilde R(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+  \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+\\
+&\times\left.\left[\partial_r\left(
+\sqrt r\,e^{-r/2}\,\widehat{\theta}(r-x)
+ e^{J(\bar r_j,R)/(Re^{-\mu(R)}-r)}\right)\right]\right|_{r=\bar r_j}
+\end{aligned}
+\right\}}{R-[\bar r_{j+1}+\hbar^{5/\delta}]}
+\right)
+\\[-0.25ex]
+\text{\textcircled{4}}^{\prime}\,(\mathrm{ML})\mathrm{A}\,\mathrm{I}
+\end{array}
+\end{aligned}
+\right]
+\end{aligned}
+\label{eq:s7-p023-e01}
+\end{equation}
+
+% ======================================================================
+% 24 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{adjustbox}{max width=0.91\linewidth}
+$\displaystyle
+\begin{aligned}
+&{}+\lim_{M\to\infty}\lim_{\hbar\to0}
+  \sum_{\bar r_j>23e}\frac{\hbar^\delta}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\quad\left[
+\begin{aligned}
+&\left(
+\int_{(\bar r_j+\bar r_{j+1})/2}^{\bar r_{j+1}} dR\,
+\frac{
+\left\{\begin{aligned}
+&f\bigl(\widetilde r(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+  \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&{}\times\sqrt{\bar r}\,e^{-\bar r_j\,2/}\,
+  \widehat{\theta}(\bar r_j-X)\,
+  \frac{e^{J(\bar r_j,R)}}{Re^{-\mu(R)}-\bar r_j}
+\end{aligned}\right\}
+}{
+\bigl(R-[\bar r_j-\ManuscriptMathWave{\hbar^{5/8}-\varepsilon_A}]\bigr)
+\bigl(R-[\bar r_{j+1}+\hbar^{5/8}]\bigr)
+}
+\right)\;\text{\textcircled{5}(MR) A\,II}
+\\
+&{}+\left(
+\int_{(\bar r_j+\bar r_{j+1})/2}^{\bar r_{j+1}} dR\,
+\frac{
+\left\{\begin{aligned}
+&f\bigl(\widetilde r(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+  \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&{}\times\left.\left[\partial_r\left(
+  \sqrt r\,e^{-r/2}\,\widehat{\theta}(r-X)\,
+  \frac{e^{J(\bar r_j,R)}}{Re^{-\mu(R)}-r}
+  \right)\right]\right|_{r=\bar r_j}
+\end{aligned}\right\}
+}{R-[\bar r_{j+1}+\hbar^{5/8}]}
+\right)\;\text{\textcircled{5}}^{\prime}\text{(R) A\,I}
+\end{aligned}
+\right]
+\\
+&{}+\lim_{M\to\infty}\lim_{\hbar\to0}
+  \sum_{\bar r_j>23e}\frac{\hbar^\delta}{\varepsilon_0\ln(1/\hbar)}
+\\
+&\quad\left[
+\begin{aligned}
+&\left(
+\int_{\bar r_{j+1}}^{\bar r_{j+2}} dR\,
+\frac{
+\left\{\begin{aligned}
+&f\bigl(\widetilde r(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+  \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&{}\times\sqrt{\bar r}\,e^{-\bar r_j/2}\,
+  \widehat{\theta}(\bar r_j-X)\,
+  \frac{e^{J(\bar r_j,R)}}{Re^{-\mu(R)}-\bar r_j}
+\end{aligned}\right\}
+}{
+\bigl(R-[\bar r_j-\hbar^{5/8}]\bigr)
+\bigl(R-[\bar r_{j+1}-\ManuscriptMathWave{\hbar^{5/8}-\varepsilon_A}]\bigr)
+}
+\right)\;\text{\textcircled{6}(ML) A\,II}
+\\
+&{}+\left(
+\int_{\bar r_{j+2}}^{\bar r_{j+1}+1/\ln\ln(1/\hbar)} dR\,
+\frac{
+\left\{\begin{aligned}
+&f\bigl(\widetilde r(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+  \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&{}\times\left.\left[\partial_r\left(
+  \sqrt r\,e^{-r/2}\,\widehat{\theta}(r-X)\,
+  \frac{e^{J(\bar r_j,R)}}{Re^{-\mu(R)}-r}
+  \right)\right]\right|_{r=\bar r_j}
+\end{aligned}\right\}
+}{R-[\bar r_{j+1}-\hbar^{5/8}]}
+\right)\;\text{\textcircled{6}}^{\prime}\text{(ML) A\,I}
+\end{aligned}
+$
+\end{adjustbox}
+\label{eq:s7-p024-e01}
+\end{equation}
+
+% ======================================================================
+% 25 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&+\lim_{M\to\infty}\lim_{\hbar\to0}
+  \sum_{\bar r_j>23e}\frac{\hbar^{\delta}}{\epsilon_0\ln(1/\hbar)}
+\\
+&\quad\left[
+\begin{aligned}
+&\underset{\text{\textcircled{7}}\, (\mathrm{RR})\,\mathrm{A\,II}}{%
+\left(
+\int\limits_{\bar r_{j+2}}^{\bar r_{j+1}+1/\ln\ln(1/\hbar)}\mathrm{d}R\,
+\frac{\left\{\begin{aligned}
+&f\bigl(\hat R(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+ \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&\quad\times\sqrt{\bar r}\,e^{-\bar r_j\,2/}\,
+ \widehat{\theta}(\bar r_j-x)e^{J(\bar r_j,R)}\big/\bigl(Re^{-\mu(R)}-\bar r_j\bigr)
+\end{aligned}\right\}}
+{\bigl(R-[\bar r_j-\hbar^{5/8}]\bigr)\bigl(R-[\bar r_{j+1}-\hbar^{5/8}]\bigr)}
+\right)}
+\\
+&+\underset{\text{\textcircled{7}}\, (\mathrm{RR})\,\mathrm{A\,I}}{%
+\left(
+\int\limits_{\bar r_{j+2}}^{\bar r_{j+1}+1/\ln\ln(1/\hbar)}\mathrm{d}R\,
+\frac{\left\{\begin{aligned}
+&f\bigl(\hat R(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+ \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&\quad\times\left.\left[\partial_r\left(\sqrt r\,e^{-r/2}\,
+ \widehat{\theta}(r-x)e^{J(\bar r_j,R)}\big/\bigl(Re^{-\mu(R)}-r\bigr)\right)\right]\right|_{r=\bar r_j}
+\end{aligned}\right\}}
+{R-[\bar r_{j+1}-\hbar^{5/8}]}
+\right)}
+\end{aligned}
+\right]
+\\
+&+\lim_{M\to\infty}\lim_{\hbar\to0}
+  \sum_{\bar r_j>23e}\frac{\hbar^{\delta}}{\epsilon_0\ln(1/\hbar)}
+\\
+&\quad\left[
+\begin{aligned}
+&\underset{\text{\textcircled{8}}\, (\mathrm{RRR})\,\mathrm{A\,II}}{%
+\left(
+\int\limits_{\bar r_{j+1}+1/\ln\ln(1/\hbar)}^{D_j\,\bigl(\simeq(\frac{2e}{e+1})\bar r_j\bigr)}\mathrm{d}R\,
+\frac{\left\{\begin{aligned}
+&f\bigl(\hat R(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+ \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&\quad\times\sqrt{\bar r}\,e^{-\bar r_j/2}\,
+ \widehat{\theta}(\bar r_j-x)e^{J(\bar r_j,R)}\big/\bigl(Re^{-\mu(R)}-\bar r_j\bigr)
+\end{aligned}\right\}}
+{\bigl(R-[\bar r_j-\hbar^{5/8}]\bigr)\bigl(R-[\bar r_{j+1}-\hbar^{5/8}]\bigr)}
+\right)}
+\\
+&+\underset{\text{\textcircled{8}}\, (\mathrm{RR})\,\mathrm{A\,I}}{%
+\left(
+\int\limits_{\bar r_{j+1}+1/\ln\ln(1/\hbar)}^{D_j}\mathrm{d}R\,
+\frac{\left\{\begin{aligned}
+&f\bigl(\hat R(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+ \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&\quad\times\left.\left[\partial_r\left(\sqrt r\,e^{-r/2}\,
+ \widehat{\theta}(r-x)e^{J(\bar r_j,R)}\big/\bigl(Re^{-\mu(R)}-r\bigr)\right)\right]\right|_{r=\bar r_j}
+\end{aligned}\right\}}
+{R-[\bar r_{j+1}-\hbar^{5/8}]}
+\right)}
+\end{aligned}
+\right]
+\end{aligned}
+\label{eq:s7-p025-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+\noindent (Up to here is area A)\par
+
+% ======================================================================
+% 26 page
+% ======================================================================
+
+\begin{manuscriptparen}[0.94\linewidth]
+
+Furthermore, for the two integrand factors concerning the $B$ area,
+% TODO: Check feedback.md
+\begin{equation}
+  f(\widetilde{R},\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+  \sqrt{\bar r_j}\,e^{-\bar r_j/2}\,
+  \hat\theta(\bar r_j-X)
+  \frac{e^{J(\bar r_j,R(\widetilde{R}))}}{R(\widetilde{R})-\bar r_j}
+  \label{eq:s7-old-26-1}
+\end{equation}
+% TODO: Check feedback.md
+\begin{equation}
+  \begin{aligned}
+    &f(\widetilde{R},\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)\\
+    &\quad\left[\partial_r\left(
+      \sqrt{r}\,e^{-r/2}\,\hat\theta(r-X)
+      \frac{e^{J(\bar r_j,R)}}{R(\widetilde{R})-r}
+    \right)\right]\bigg|_{r_j=\bar r}
+  \end{aligned}
+  \label{eq:s7-old-26-2}
+\end{equation}
+we attempt to take them outside the $\widetilde{R}$ integral by transforming them as follows.
+
+% TODO: Check feedback.md
+\begin{enumerate}
+  \item[i)] For the $(LLL)_{\widetilde{B}}$, $(LL)_{\widetilde{B}}$, $(L)_{\widetilde{B}}$, and $(ML)_{\widetilde{B}}$ areas:
+
+  Perform a Taylor expansion about $\widetilde{R}=e\bar r_j$.
+
+  \item[ii)] For the $(MR)_{\widetilde{B}}$, $(R)_{\widetilde{B}}$, and $(RR)_{\widetilde{B}}$ areas:
+
+  Perform a Taylor expansion about $\widetilde{R}=e\bar r_{j+1}$.
+\end{enumerate}
+
+Similarly, the two integrand factors concerning the $A$ area:
+% TODO: Check feedback.md
+\begin{equation}
+  \left\{
+    \begin{aligned}
+      &f(\widetilde{R}(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+      \cdot\partial_R\left(Re^{1-\mu(R)}\right)\\
+      &\quad\times\sqrt{\bar r}\,e^{-\bar r_j/2}\,
+      \hat\theta(\bar r_j-X)
+      \frac{e^{J(\bar r_j,R)}}{Re^{-\mu(R)}-\bar r_j}
+    \end{aligned}
+  \right\}
+  \label{eq:s7-old-26-3}
+\end{equation}
+% TODO: Check feedback.md
+\begin{equation}
+  \left\{
+    \begin{aligned}
+      &f(\widetilde{R}(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+      \cdot\partial_R\left(Re^{1-\mu(R)}\right)\\
+      &\quad\times\left[\partial_r\left(
+        \sqrt{r}\,e^{-r/2}\,\hat\theta(r-X)
+        \frac{e^{J(\bar r_j,R)}}{Re^{-\mu(R)}-r}
+      \right)\right]\bigg|_{r=\bar r_j}
+    \end{aligned}
+  \right\}
+  \label{eq:s7-old-26-4}
+\end{equation}
+
+\end{manuscriptparen}
+
+% ======================================================================
+% 27 page
+% ======================================================================
+
+\begin{manuscriptparen}[0.94\linewidth]
+% TODO: Check feedback.md
+Transform them in that way and leave only the $R$ integral.
+
+\noindent iii) Concerning the $(LLL)_A$, $(LL)_A$, $(L)_A$, and $(ML)_A$ areas;
+
+Expand in a Taylor series about $R=\overline{r_j}$.
+
+\medskip
+\noindent iv) Concerning the $(MR)_A$, $(R)_A$, $(RR)_A$, and $(RRR)_A$ areas;
+
+Expand in a Taylor series about $R=\overline{r_{j+1}}$.
+\end{manuscriptparen}
+
+As a result,
+
+\noindent I) Concerning the $B$ areas:
+
+\noindent I-i) Concerning the $(LLL)_{\widetilde B}$, $(LL)_{\widetilde B}$, $(L)_{\widetilde B}$, and $(ML)_{\widetilde B}$ areas,
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\begin{array}{@{}r@{}}
+\displaystyle
+\left(\int_{(\text{each area})_{\widetilde B}} d\widetilde R\;\text{integral}={}\right)\\
+\displaystyle
+\left(
+\begin{aligned}
+&f\bigl(\widetilde R=\ManuscriptMathWave{e\overline{r_j}},\overline{r_j},s;\Pi_{\mathrm{odd}}^M,X\bigr)
+ \sqrt{\overline{r_j}}\,e^{-\overline{r_j}/2}\,\widehat{\theta}(\overline{r_j}-X)\\
+&\quad e^{J\bigl(\overline{r_j},R(\widetilde R=\ManuscriptMathWave{e\overline{r_j}})\bigr)}
+ \big/\bigl(R(\widetilde R=\ManuscriptMathWave{e\overline{r_j}})-\overline{r_j}\bigr)\\
+&\quad\times\int_{(\text{each area})_{\widetilde B}} d\widetilde R\,
+ \frac{e^2}{
+ \bigl(\widetilde R-[e\overline{r_j}+(\text{each area})_{\widetilde B}]\bigr)
+ \bigl(\widetilde R-[e\overline{r_{j+1}}+(\text{each area})_{\widetilde B}]\bigr)}
+\end{aligned}
+\right)\\
+\widetilde B\,\mathrm{II}\ \text{domi left type}
+\end{array}\\[0.6ex]
+&{}+\begin{array}[t]{@{}r@{}}
+\displaystyle
+\left(
+\begin{aligned}
+&\left.\partial_{\widetilde R}\left[
+  \begin{aligned}
+  &f(\widetilde R,\overline{r_j},s;\Pi_{\mathrm{odd}}^M,X)
+     \sqrt{\overline{r_j}}\,e^{-\overline{r_j}/2}\\
+  &\quad\widehat{\theta}(\overline{r_j}-X)\,
+     e^{J(\overline{r_j},R(\widetilde R))}\big/\bigl(R(\widetilde R)-\overline{r_j}\bigr)
+  \end{aligned}
+  \right]\right|_{\substack{
+  \widetilde R=\overline{(\widetilde R_2)}^{\mathrm{diff}}_{\text{each area}_{\widetilde B}}\\
+  \in\,(\widetilde R,\ManuscriptMathWave{e\overline{r_j}})\ \text{or}\ (\ManuscriptMathWave{e\overline{r_j}},\widetilde R)}}\\
+&\quad\times\int_{(\text{each area})_B} d\widetilde R\,
+ \frac{e^2\bigl(\widetilde R-\ManuscriptMathWave{e\overline{r_j}}\bigr)}{
+ \bigl(\widetilde R-[e\overline{r_j}+(\text{each area})_{\widetilde B}]\bigr)
+ \bigl(\widetilde R-[e\overline{r_{j+1}}+(\text{each area})_{\widetilde B}]\bigr)}
+\end{aligned}
+\right)\\
+\widehat B\,\mathrm{II}\ \text{shift left type}
+\end{array}
+\end{aligned}
+\label{eq:s7-p027-e01}
+\end{equation}
+
+% ======================================================================
+% 28 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{adjustbox}{max width=0.91\linewidth}
+$\displaystyle
+\begin{aligned}
+&{}+\left(
+\begin{aligned}
+&f\bigl(\widetilde R=\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{e\bar r_j}}},\,\bar r_j,\,s;\,\Pi^M_{\mathrm{odd},X}\bigr)\,
+\left.\left[\partial_r\left(\sqrt r\,e^{-r/2}\,\widetilde{\hat\theta}(r-X)
+\frac{e^{J(\bar r_j,R(\widetilde R=\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{e\bar r_j}}}))}}
+{R(\widetilde R=\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{e\bar r_j}}})-r}\right)\right]\right|_{r=\bar r_j}
+\\
+&\quad{}\times\int_{(R_0\mathrm{IIP})_{\widetilde B}}d\widetilde R\,
+\frac{e}{\bigl(\widetilde R-[e\bar r_{j+1}+(R_0\mathrm{IIP})_{\widetilde B}]\bigr)}
+\end{aligned}
+\right)_{\widetilde B\,\mathrm{I}\,\text{dom; left type}}
+\\[1ex]
+&{}+\left(
+\begin{aligned}
+&\left.\partial_{\widetilde R}\left[
+\begin{aligned}
+&f(\widetilde R,\bar r_j,s;\Pi^M_{\mathrm{odd},X})\\
+&\quad\left.\left\{\partial_r\left(\sqrt r\,e^{-r/2}\,\widetilde{\hat\theta}(r-X)
+\frac{e^{J(\bar r_j,R)}}{R(\widetilde R)-r}\right)\right\}\right|_{r=\bar r_j}
+\end{aligned}
+\right]\right|_{\substack{
+\widetilde R=(\widetilde R_1)^{\text{--- diff}}_{(R_0\mathrm{IIP})_{\widetilde B}}\,\in\\
+(\widetilde R,\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{e\bar r_j}}})\ \text{or}\ (\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{e\bar r_j}}},\widetilde R)
+}}
+\\
+&\quad{}\times\int_{(R_0\mathrm{IIP})_{\widetilde B}}d\widetilde R\,
+\frac{e\bigl(\widetilde R-\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{e\bar r_j}}}\bigr)}
+{\bigl(\widetilde R-[e\bar r_{j+1}+(R_0\mathrm{IIP})_{\widetilde B}]\bigr)}
+\end{aligned}
+\right)_{\widetilde B\,\mathrm{I}\,\text{shift left type}}
+\end{aligned}$
+\end{adjustbox}
+\label{eq:s7-p028-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+\noindent I-ii) $(MR)_{\widetilde B}, (R)_{\widetilde B}, (RR)_{\widetilde B}, (RRR)_{\widetilde B}$, with respect to $\mathrm{IIP}$,
+$\displaystyle\left(\int_{(R_0\mathrm{IIP})_{\widetilde B}}d\widetilde R\;\text{integration}=\right)$
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{adjustbox}{max width=0.91\linewidth}
+$\displaystyle
+\begin{aligned}
+&\left(
+\begin{aligned}
+&f\bigl(\widetilde R=\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{e\bar r_{j+1}}}},\,\bar r_j,\,s;\,\Pi^M_{\mathrm{odd},X}\bigr)\\
+&\quad\sqrt{\bar r_j}\,e^{-\bar r_j/2}\,\widetilde{\hat\theta}(\bar r_j-X)
+\frac{e^{J(\bar r_j,R(\widetilde R=\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{e\bar r_{j+1}}}}))}}
+{R(\widetilde R=\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{e\bar r_{j+1}}}})-\bar r_j}
+\\
+&\quad{}\times\int_{(R_0\mathrm{IIP})_{\widetilde B}}d\widetilde R\,
+\frac{e^2}{\bigl(\widetilde R-[e\bar r_j+(R_0\mathrm{IIP})_{\widetilde B}]\bigr)
+\bigl(\widetilde R-[e\bar r_{j+1}+(R_0\mathrm{IIP})_{\widetilde B}]\bigr)}
+\end{aligned}
+\right)_{\widetilde B\,\mathrm{II}\,\text{dom; right type}}
+\\[1ex]
+&{}+\left(
+\begin{aligned}
+&\left.\partial_{\widetilde R}\left[
+\begin{aligned}
+& f(\widetilde R,\bar r_j,s;\Pi^M_{\mathrm{odd},X})\\
+&\quad\sqrt{\bar r_j}\,e^{-\bar r_j/2}\,\hat\theta(\bar r_j-X)
+\frac{e^{J(\bar r_j,R(\widetilde R))}}{R(\widetilde R)-\bar r_j}
+\end{aligned}
+\right]\right|_{\substack{
+\widetilde R=(\widetilde R_2)^{\text{--- diff}}_{(R_0\mathrm{IIP})_{\widetilde B}}\,\in\\
+(\widetilde R,\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{e\bar r_{j+1}}}})\ \text{or}\ (\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{e\bar r_{j+1}}}},\widetilde R)
+}}
+\\
+&\quad{}\times\int_{(R_0\mathrm{IIP})_B}d\widetilde R\,
+\frac{e^2\bigl(\widetilde R-\textcolor{green!50!black}{\ManuscriptMathWave{\textcolor{black}{e\bar r_{j+1}}}}\bigr)}
+{\bigl(\widetilde R-[e\bar r_j+(R_0\mathrm{IIP})_{\widetilde B}]\bigr)
+\bigl(\widetilde R-[e\bar r_{j+1}+(R_0\mathrm{IIP})_{\widetilde B}]\bigr)}
+\end{aligned}
+\right)_{\widetilde B\,\mathrm{II}\,\text{shift right type}}
+\end{aligned}$
+\end{adjustbox}
+\label{eq:s7-p028-e02}
+\end{equation}
+
+% ======================================================================
+% 29 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&{}+\left(
+\begin{aligned}
+&f\bigl(\widetilde R=\ManuscriptMathWave{e\bar r_{j+1}},\bar r_j,s;\Pi_{\mathrm{odd}}^{M},x\bigr)\\
+&\quad\left.\left[\partial_r\left(
+  \sqrt r\,e^{-r/2}\,\widehat{\theta}(r-x)\,
+  \frac{e^{J\bigl(\bar r_j,R(\widetilde R=\ManuscriptMathWave{e\bar r_{j+1}})\bigr)}}
+       {R(\widetilde R=\ManuscriptMathWave{e\bar r_{j+1}})-r}
+  \right)\right]\right|_{r=\bar r_j}\\
+&\quad{}\times\int_{(\not R_0\,\mathrm{I}\mid R)_{\widetilde B}}\!d\widetilde R\,
+  \frac{e}{\left(\widetilde R-\left[e\bar r_{j+1}+(\not R_0\,\mathrm{I}\mid R)_{\widetilde B}\right]\right)}
+\end{aligned}
+\right)_{\widetilde B\,\mathrm{I}\,\text{domi right type}}\\[1ex]
+% TODO: Check feedback.md
+&{}+\left(
+\begin{aligned}
+&\mathop{\left.\partial_{\widetilde R}\left[
+\begin{aligned}
+&f(\widetilde R,\bar r_j,s;\Pi_{\mathrm{odd}}^{M},x)\\
+&\quad\left.\left\{\partial_r\left(
+  \sqrt r\,e^{-r/2}\,\widehat{\theta}(r-x)\,
+  \frac{e^{J(\bar r_j,R)}}{R(\widetilde R)-r}
+  \right)\right\}\right|_{r=\bar r_j}
+\end{aligned}
+\right]\right|}\limits_{\substack{
+  \widetilde R=(\widetilde R_1)^{\mathrm{shift}}_{(\not R_0\,\mathrm{I}\mid R)_{\widetilde B}}\\
+  \in\,(\widetilde R,\ManuscriptMathWave{e\bar r_{j+1}})\;\text{or}\;
+  (\ManuscriptMathWave{e\bar r_{j+1}},\widetilde R)
+}}\\
+&\quad{}\times\int_{(\not R_0\,\mathrm{I}\mid R)_{\widetilde B}}\!d\widetilde R\,
+  \frac{e\left(\widetilde R-\ManuscriptMathWave{e r_{j+1}}\right)}
+       {\left(\widetilde R-\left[e\bar r_{j+1}+(\not R_0\,\mathrm{I}\mid R)_{\widetilde B}\right]\right)}
+\end{aligned}
+\right)_{\widetilde B\,\mathrm{I}\,\text{shift right type}}
+\end{aligned}
+\label{eq:s7-p029-e01}
+\end{equation}
+
+% ======================================================================
+% 30 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent II) Concerning $A\mathrm{II}{)}P$:
+
+\noindent II-i) Concerning $(LLL)_A$, $(LL)_A$, $(L)_A$, $(ML)_A$ $\mathrm{II}{)}P$,
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\left(\int_{(\%\mathrm{II}{)}P)_A}\!dR\;\text{integration}=\right)
+\\[0.4em]
+&\left(
+\begin{aligned}
+&\left\{
+\begin{aligned}
+& f\bigl(\mathcal{R}(R=\ManuscriptMathWave{\bar r_j}),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+\cdot\left.\partial_R\bigl(Re^{1-\mu(R)}\bigr)\right|_{R=\ManuscriptMathWave{\bar r_j}}
+\\
+&\quad\times\sqrt{\bar r_j}\,e^{-\bar r_j\,2/}\,
+\widehat{\theta}(\bar r_j-X)
+\frac{e^{J(\bar r_j,R=\ManuscriptMathWave{\bar r_j})}}
+{\left. Re^{-\mu(R)}\right|_{R=\ManuscriptMathWave{\bar r_j}}-\bar r_j}
+\end{aligned}
+\right\}
+\\[0.3em]
+&\quad\times\int_{(\%\mathrm{II}{)}P)_A}\!dR\,
+\frac{1}{\bigl(R-[\bar r_j+(\%\mathrm{II}{)}P)_A]\bigr)
+\bigl(R-[\bar r_{j+1}+(\%\mathrm{II}{)}P)_A]\bigr)}
+\end{aligned}
+\right)_{A\mathrm{II}\,\text{dom; left type}}
+\\[0.6em]
+% TODO: Check feedback.md
+&{}+\left(
+\begin{aligned}
+&\partial_R\left.\left\{
+\begin{aligned}
+& f\bigl(\mathcal{R}(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+\\
+&\quad\times\sqrt{\bar r}\,e^{-\bar r_j\,2/}\,
+\widehat{\theta}(\bar r_j-X)
+\frac{e^{J(\bar r_j,R)}}{Re^{-\mu(R)}-\bar r_j}
+\end{aligned}
+\right\}\right|_{\substack{R=(\overline{R_2})_{\%\mathrm{II}{)}PA}^{\mathrm{diff}}\\
+\in(R,\ManuscriptMathWave{\bar r_j})\ \text{or}\ (\ManuscriptMathWave{\bar r_j},R)}}
+\\[0.3em]
+&\quad\times\int_{(\%\mathrm{II}{)}P)_A}\!dR\,
+\frac{R-\ManuscriptMathWave{\bar r_j}}{\bigl(R-[\bar r_j+(\%\mathrm{II}{)}P)_A]\bigr)
+\bigl(R-[\bar r_{j+1}+(\%\mathrm{II}{)}P)_A]\bigr)}
+\end{aligned}
+\right)_{A\mathrm{II}\,\text{shift left type}}
+\end{aligned}
+\label{eq:s7-p030-e01}
+\end{equation}
+
+% ======================================================================
+% 31 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&+\left(
+\begin{aligned}
+&\left\{
+\begin{aligned}
+&\frac{P}{b}\bigl(\mathfrak{R}(R=\bar r_j),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+ \cdot\left.\partial_R\bigl(Re^{1-\mu(R)}\bigr)\right|_{R=\bar r_j}\\
+&\quad\times\left.\left[\partial_r\left(
+ \sqrt{r}\,e^{-r/2}\widehat{\theta}(r-x)
+ e^{J(\bar r_j,R)/\left(\left.\{Re^{-\mu(R)}\}\right|_{R=\bar r_j}-r\right)}
+ \right)\right]\right|_{r=\bar r_j}
+\end{aligned}
+\right\}\\
+&\quad\times\int_{(\mathcal{R}_0\mathrm{I}\vert P)_A}\!dR\,
+ \frac{1}{R-[\bar r_{j+1}+(\mathcal{R}_0\mathrm{I}\vert P)_A]}
+\end{aligned}
+\right)_{\text{AI domi left type}}\\[1ex]
+% TODO: Check feedback.md
+&+\left(
+\begin{aligned}
+&\left.\partial_R\left\{
+\begin{aligned}
+&\frac{P}{b}\bigl(\mathfrak{R}(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+ \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&\quad\times\left.\left[\partial_r\left(
+ \sqrt{r}\,e^{-r/2}\widehat{\theta}(r-x)
+ e^{J(\bar r_j,R)/(Re^{-\mu(R)}-r)}
+ \right)\right]\right|_{r=\bar r_j}
+\end{aligned}
+\right\}\right|\!\!\!
+\underset{\displaystyle R=(\bar R_1)_{\mathcal{R}_0\mathrm{I}\vert PA}^{\mathrm{dift}}
+ \,\in\,(R,\ManuscriptMathWave{\bar r_j})\,\text{or}\,(\ManuscriptMathWave{\bar r_j},R)}{\vphantom{\big|}}\\
+&\quad\times\int_{(\mathcal{R}_0\mathrm{I}\vert P)_A}\!dR\,
+ \frac{R-\ManuscriptMathWave{\bar r_j}}
+ {\bigl(R-[\bar r_j+(\mathcal{R}_0\mathrm{I}\vert P)_A]\bigr)
+  \bigl(R-[\bar r_{j+1}+(\mathcal{R}_0\mathrm{I}\vert P)_A]\bigr)}
+\end{aligned}
+\right)_{\text{AI shift left type}}
+\end{aligned}
+\label{eq:s7-p031-e01}
+\end{equation}
+
+% ======================================================================
+% 32 page
+% ======================================================================
+
+\noindent II-i) With regard to the $(\mathrm{MR})_A$, $(\mathrm{R})_A$, $(\mathrm{RR})_A$, and $(\mathrm{RRR})_A$ areas, $\displaystyle\left(\int_{(\text{each area})_A} dR\ \text{integral}={}\right)$
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\left(
+\begin{aligned}
+&\left\{
+\begin{aligned}
+&f\bigl(\widetilde{R}(R=\ManuscriptMathWave{\bar r_{j+1}}),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+ \cdot\left.\partial_R\bigl(R e^{1-\mu(R)}\bigr)\right|_{R=\ManuscriptMathWave{\bar r_{j+1}}}\\
+&{}\times\sqrt{\bar r_j}\,e^{-\bar r_j\,2/\hat{\theta}(\bar r_j-X)}
+ e^{J(\bar r_j,R=\ManuscriptMathWave{\bar r_{j+1}})}
+ \big/\Bigl(\left.R e^{-\mu(R)}\right|_{R=\ManuscriptMathWave{\bar r_{j+1}}}-\bar r_j\Bigr)
+\end{aligned}
+\right\}\\
+&{}\times\int\limits_{(\text{each area})_A} dR\,
+ \frac{1}{\bigl(R-[\bar r_j+(\text{each area})_A]\bigr)
+ \bigl(R-[\bar r_{j+1}+(\text{each area})_A]\bigr)}
+\end{aligned}
+\right)_{\!A_{\mathrm{II}\,\mathrm{domi}\,\text{right type}}}\\[0.5em]
+&{}+\left(
+\begin{aligned}
+&\left.\partial_R\left\{
+\begin{aligned}
+&f\bigl(\widetilde{R}(R),\bar r_j,s;\Pi_{\mathrm{odd}}^M,X\bigr)
+ \cdot\partial_R\bigl(R e^{1-\mu(R)}\bigr)\\
+&{}\times\sqrt{\bar r}\,e^{-\bar r_j\,2/\hat{\theta}(\bar r_j-X)}
+ e^{J(\bar r_j,R)}\big/\bigl(R e^{-\mu(R)}-\bar r_j\bigr)
+\end{aligned}
+\right\}\right|_{\mathllap{\substack{R=(\overline{R_2})^{\mathrm{diff}}_{\text{each area}\,A}\\
+ \in(R,\ManuscriptMathWave{\bar r_{j+1}})\ \text{OR}\ (\ManuscriptMathWave{\bar r_{j+1}},R)}}}\\
+&{}\times\int\limits_{(\text{each area})_A} dR\,
+ \frac{R-\ManuscriptMathWave{\bar r_{j+1}}}{\bigl(R-[\bar r_j+(\text{each area})_A]\bigr)
+ \bigl(R-[\bar r_{j+1}+(\text{each area})_A]\bigr)}
+\end{aligned}
+\right)_{\!A_{\mathrm{II}\,\mathrm{shift}\,\text{right type}}}
+\end{aligned}
+\label{eq:s7-p032-e01}
+\end{equation}
+
+% ======================================================================
+% 33 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&{}+\left(
+\begin{aligned}
+&\left\{
+\begin{aligned}
+&f\bigl(\widehat{r}(R=\ManuscriptMathWave{\bar{r}_{j+1}}),
+  \bar{r}_j,s;\mathbb{T}_{\mathrm{odd}}^{M},x\bigr)\
+&\quad{}\cdot\left.\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+  \right|_{R=\ManuscriptMathWave{\bar{r}_{j+1}}}\
+&\quad{}\times\left[\partial_r\left(\sqrt{r}\,e^{-r/2}\,
+  \widehat{\theta}(r-x)\,e^{J(\bar{r}_j,R)}
+  \big/\Bigl(\left.Re^{-\mu(R)}\right|_{R=\ManuscriptMathWave{\bar{r}_{j+1}}}-r\Bigr)
+  \right)\right]\biggr|_{r=\bar{r}_j}
+\end{aligned}
+\right\}\\[0.4em]
+&\quad{}\times\int_{(\text{each }\mathrm{I\,IIP})_A} dR\,
+  \frac{1}{R-[\bar{r}_{j+1}+(\text{each }\mathrm{I\,IIP})_A]}
+\end{aligned}
+\right)_{A\,\mathrm{I}\,\text{domi right type}}\\[0.8em]
+&{}+\left(
+\begin{aligned}
+&\left.\partial_R\left\{
+\begin{aligned}
+&f\bigl(\widehat{r}(R),\bar{r}_j,s;\mathbb{T}_{\mathrm{odd}}^{M},x\bigr)
+  \cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&{}\times\left[\partial_r\left(\sqrt{r}\,e^{-r/2}\,
+  \widehat{\theta}(r-x)\,e^{J(\bar{r}_j,R)}
+  \big/\bigl(Re^{-\mu(R)}-r\bigr)\right)\right]\biggr|_{r=\bar{r}_j}
+\end{aligned}
+\right\}\right|_{\substack{
+ R=(\overline{R_1})_{(\text{each }\mathrm{I\,IIP})_A}^{\mathrm{shift}}\\
+ \in (R,\ManuscriptMathWave{\bar{r}_{j+1}})\\
+ \text{or }(\ManuscriptMathWave{\bar{r}_{j+1}},R)
+}}\\[0.4em]
+&\quad{}\times\int_{(\text{each }\mathrm{I\,IIP})_A} dR\,
+  \frac{R-\bar{r}_{j+1}}{R-[\bar{r}_{j+1}+(\text{each }\mathrm{I\,IIP})_A]}
+\end{aligned}
+\right)_{A\,\mathrm{I}\,\text{shift left type}}
+\end{aligned}
+\label{eq:s7-p033-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+From the above, the $\widetilde{R}$ integration and the $R$ integration can in effect be carried out, and as a result, convergence to a derivative of the delta function as $\hbar\to 0$ can also be expected. Let us verify this explicitly in \S~8.\hfill $//$\par
+
+\medskip
+\noindent\hfill (End of \S~7)\par
+
