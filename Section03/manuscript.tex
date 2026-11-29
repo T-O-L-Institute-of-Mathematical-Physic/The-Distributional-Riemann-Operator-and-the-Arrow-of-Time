@@ -11,6 +11,11 @@
 \usepackage{bm}
 \usepackage{physics}
 \usepackage{indentfirst}
+\usepackage[normalem]{ulem}
+
+\usepackage{adjustbox}
+\usepackage{array}
+\usepackage{empheq}
 
 % ==========================================
 % Font
@@ -75,6 +80,15 @@
 % Equation Numbering
 % ==========================================
 \numberwithin{equation}{section}
+
+\newsavebox{\ManuscriptWaveBox}
+\newcommand{\ManuscriptMathWave}[1]{%
+  \ensuremath{\mathord{\mbox{%
+    \sbox{\ManuscriptWaveBox}{$\displaystyle #1$}%
+    \setlength{\ULdepth}{\dp\ManuscriptWaveBox}%
+    \uwave{\usebox{\ManuscriptWaveBox}}%
+  }}}%
+}
 
 % ==========================================
 % Document Information
