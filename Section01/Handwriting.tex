@@ -1,0 +1,221 @@
+% ======================================================================
+% 1 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent [unreadable]\par
+
+\section*{\S 1\quad introduction}
+
+% TODO: Check feedback.md
+\noindent\textbullet\quad The uncharted route to the summit, namely finding the elusive Hermitian operator based on the Hilbert--Pólya strategy, seems to have remained aground on a reef since the end of the twentieth century.\par
+\noindent In this manuscript, we introduce an entirely new way to break the impasse along these lines.\par
+\noindent The space that serves as the setting is a two-dimensional hyperboloid of one sheet. (See the figure in \S 2; Riemann operator appendix.) It is in fact possible, by the procedure below, to extract the extremely delicate information that is presumably encoded deep in the classical periodic orbit (the neck region) of this space.
+
+% TODO: Check feedback.md
+Let us focus on the two-dimensional dynamical free Schrödinger equation on the entire hyperboloid of one sheet and its asymptotic solution for time evolution: (Here we write the initial position and time as $(x',y',t')\equiv\mathpunct{:}(\xi^{\prime a},t')$, $a=1,2$, and the final position and time as $(x'',y'',t'')\equiv(\xi^{\prime\prime a},t'')$, $a=1,2$. For the definitions of $\widetilde{D}_{\mathrm{cl}}$ and $\widetilde{S}_{\mathrm{cl}}$, see the \S 2 appendix.)
+
+% TODO: Check feedback.md
+\begin{equation*}
+\begin{aligned}
+&-\frac{\hbar^2}{2M}{g^{\prime\prime}}^{-1/2}\partial_{a^{\prime\prime}}
+\left({g^{\prime\prime}}^{1/2}g^{\prime\prime ab}\partial_{b^{\prime\prime}}
+\left\{{g^{\prime\prime}}^{-1/4}\cdot{g^{\prime}}^{-1/4}
+\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\right\}\right)\\
+&\qquad\sim i\hbar\,\partial t''\left\{{g^{\prime\prime}}^{-1/4}\cdot{g^{\prime}}^{-1/4}
+\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\right\}\biggr)
+\end{aligned}
+\end{equation*}
+
+By acting on this with $\int dy''\,\delta(y'')$ under the condition $x'=y'=t'=0$, a one-dimensional Schrödinger equation of the following form arises (the coordinate along the neck is $x''$; the details of the derivation are given in the \S 2 appendix).
+
+% ======================================================================
+% 2 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S\,1\quad\textcircled{2}
+
+% TODO: Check feedback.md
+\begin{align}
+\Rightarrow\quad &
+\left(
+-\frac{\hbar^{2}}{2M}\,\partial_{x''}^{2}
+\;\underset{\sim\!\sim\!\sim\!\sim\!\sim\!\sim\!\sim}{-\mathrm{i}\hbar\,\frac{x''\coth(x'')}{2t''}}
+\right)
+\left\{
+\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,
+\exp\left[\frac{\mathrm{i}}{\hbar}\frac{M}{2t''}x''^{2}\right]
+\right\}
+\notag\\
+&\qquad {}\sim \mathrm{i}\hbar\,\partial_{t''}
+\left\{
+\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,
+\exp\left[\frac{\mathrm{i}}{\hbar}\frac{M}{2t''}x''^{2}\right]
+\right\}
+\tag*{---\enspace\textcircled{1}}
+\end{align}
+
+What is noteworthy is the fact that this equation has an imaginary Potential (!)
+
+% TODO: Check feedback.md
+An imaginary Potential destroys the Hermiticity of the Hamiltonian, and it is clearer than seeing a fire that, as it stands, this is in complete and direct contradiction with Hilbert--P\'olya.
+
+However, let us now be calm and consider this situation.
+First, let us note the following very unexpected fact:
+% TODO: Check feedback.md
+\begin{quote}
+``A number-theoretic representation does not contain the Planck constant $\hbar$. On the other hand, a quantum-mechanical representation essentially contains $\hbar$.''
+\end{quote}
+
+% TODO: Check feedback.md
+Then, in connecting \textcircled{1}, which is a quantum-mechanical representation, to number-theoretic information in some form, whatever the method may be, we must in principle go through the process of taking the $\hbar\to 0$ limit (the classical limit). (This makes $\hbar$ disappear from the representation.)
+
+% ======================================================================
+% 3 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S~1\quad\textcircled{3}\par
+
+Now, if we were to express the $\hbar\to0$ limit intuitively, it could be expressed in the words ``averaging of values by superoscillation.''
+
+That is, the function value itself for the parameter $x''$, which is the argument of the Potential in equation~\textcircled{1}, oscillates extremely violently due to the superoscillatory factor $\exp\left[(i/\hbar)\frac{M}{2\beta}x''^{2}\right]$, but in taking the $\hbar\to0$ limit, when viewed from a classical scale, it must give a ``local average in the $x''$ direction.''
+
+% TODO: Check feedback.md
+What expresses this situation most accurately would be the following lemma on a Fresnel-type delta fundamental sequence. That is, in the sense of a ``local average,'' superoscillation gives a delta function.
+
+\medskip
+\noindent\textbf{Lemma}
+
+% TODO: Check feedback.md
+\begin{equation*}
+\lim_{\hbar\to0}\int_{-\infty}^{\infty}d\xi\,
+\left\{
+\underbrace{\Theta(\xi-R_n)\,e^{\frac{i}{\hbar}\frac{M}{2\beta}\xi^2}
+\left(-2i\frac{MR_n}{2\beta\hbar}\right)}_{(\to\delta(\xi-R_n))}
+\right\} f(\xi)=f(R_n)
+\end{equation*}
+% TODO: Check feedback.md
+\begin{equation*}
+\text{with }\exp\left[(i/\hbar)\frac{M}{2\beta}R_n^2\right]\equiv1\quad\cdots
+\tag*{\textcircled{4}\qquad //}
+\end{equation*}
+
+% TODO: Check feedback.md
+\noindent($*$ If we assume that in classical space we are observing only the lattice points $\xi=\sqrt{\left(\frac{2\beta\hbar}{M}\right)2\pi}\cdot n\quad(n\in\mathbb{Z})\quad(\equiv\!:R_n)$, then whenever $R$ is $R_n$, \textcircled{4} naturally holds.)
+
+\noindent Proof) It is given in \S~3. //
+
+% ======================================================================
+% 4 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill $\S 1$\quad\textcircled{4}\par
+
+From this point of view, when looking at \textcircled{1}, it would be natural to transform \textcircled{1} as follows.
+
+\noindent i) First, modify the strange imaginary Potential as follows:
+% TODO: Check feedback.md
+\begin{equation*}
+-i\hbar\left(\frac{x''\coth(x'')}{2t}\right)
+\longrightarrow
+-i\hbar\left(\frac{x''\coth(x'')\underline{{}-R_n\coth(R_n)}}{2t}\right).
+\end{equation*}
+
+\noindent ii) At the same time, multiply the solution by a factor as follows:
+% TODO: Check feedback.md
+\begin{gather*}
+\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}
+\exp\left[\frac{i}{\hbar}\frac{M}{2t''}x^{\prime\prime 2}\right]
+\longrightarrow\\
+\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}
+\exp\left[\frac{i}{\hbar}\frac{M}{2t''}x^{\prime\prime 2}\right]
+\underline{\exp\left[\int_C^{t''} dA\,\left(\frac{1}{2A}\right)R\coth(R_n)\right]}
+\end{gather*}
+
+If transformations i) and ii) are carried out simultaneously on equation \textcircled{1}, it should be clear that \textcircled{1} undergoes an exact equivalence transformation.
+
+Namely,
+% TODO: Check feedback.md
+\begin{align*}
+&\quad\text{\textcircled{1}}\Longleftrightarrow
+\left(-\frac{\hbar^2}{2M}\partial_{x''}^{2}
+-i\hbar\,\frac{x''\coth(x'')\underline{{}-R_n\coth(R_n)}}{2t}\right)\\
+&\qquad\qquad\times\left(
+\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}
+\exp\left[\frac{i}{\hbar}\frac{M}{2t''}x^{\prime\prime 2}\right]
+\underline{\exp\left[\int_C^{t''} dA\,\left(\frac{1}{2A}\right)R_n\coth(R_n)\right]}
+\right)\\
+&\sim i\hbar\partial_{t''}\left(
+\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}
+\exp\left[\frac{i}{\hbar}\frac{M}{2t''}x^{\prime\prime 2}\right]
+\underline{\exp\left[\int_C^{t''} dA\,\left(\frac{1}{2A}\right)R_n\coth(R_n)\right]}
+\right)\qquad\cdots\tag*{\textcircled{2}}
+\end{align*}
+
+% ======================================================================
+% 5 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent $\S 1$\par
+
+% TODO: Check feedback.md
+And if we use the above \textcircled{2} in the $\xi$-integral together with the factor
+$\left\{\Theta(\xi-R_n)e^{\frac{i}{\hbar}\frac{M}{2\beta}\xi^2}\left(-2i\frac{MR_n}{2\beta\hbar}\right)\right\}$,
+under the setting $\left(R_n\mathrel{:\!\equiv}\sqrt{\left(\frac{2\beta\hbar}{M}\right)2\pi}\cdot n\right)$, then essentially only $\xi\approx R_n$ must be picked out, and the other information must cancel as a result.
+
+% TODO: Check feedback.md
+That is, substituting $\xi\sim R_n$ (as $\hbar\sim 0$) into the imaginary Potential of \textcircled{2} gives an imaginary Potential $\sim 0$ (as $\hbar\sim 0$).
+
+($*$ With only the coefficient $i\hbar$, it does not become $\sim 0$ sufficiently fast relative to the other terms when $\hbar\sim 0$.)
+
+% TODO: Check feedback.md
+That is, as $\hbar\to 0$, $\text{\textcircled{2}}\to(\text{effectively Hermitian})$ is realized (!)
+
+% TODO: Check feedback.md
+Although it is impossible to construct a Riemann operator for each fixed $\hbar$, in the limit $\hbar\to 0$ we were able to construct it in the sense of distributions.
+
+And indeed, by using \textcircled{2}, which has the Hermitian operator constructed in this way in the sense of distributions, we can derive very naturally the information that the real parts of the nontrivial zeros of the Riemann zeta function are $1/2$.
+
+Let us carry this out directly in this paper. ($\S 2\sim\S 9$)
+
+% ======================================================================
+% 6 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill $\S 1\,\text{\textcircled{6}}$\par
+
+\begin{equation*}
+\left(
+\vcenter{\hbox{\begin{minipage}{0.86\linewidth}
+% TODO: Check feedback.md
+\noindent $\ast$ Quite understandably, at the very instant of the forced distributional Hermitianization by i) of P\textcircled{4}, it is precisely the factor
+% TODO: Check feedback.md
+$\displaystyle\underline{\exp\!\left[\int_{C}^{t^{\prime\prime}} dA\,\left(\frac{1}{2A}\right)\operatorname{Rest}\mathcal{R}(R_A)\right]}$
+in ii), which is necessarily adopted as a reaction to this, that is the very causal factor extending the convergence coordinate of the integral representation from $\sigma=1$ to $\sigma=1/2$ (!). That is, a structure arises that makes very good sense: the very act of distributional Hermitianization leads directly to the absence of singularities in the region $\sigma>1/2$.
+\end{minipage}}}
+\right)
+\end{equation*}
+
+Furthermore, most surprisingly, in $\S 10$, this method, just as it stands, yields the mathematical equivalence between the fact that
+% TODO: Check feedback.md
+\begin{equation*}
+\left(
+\vcenter{\hbox{\begin{minipage}{0.76\linewidth}
+\noindent For the time variable $t\,(>0)$ of the free Schr\"odinger equation on the above-mentioned free one-sheeted hyperboloid, as $t\to 0$, the direction of the arrow of time is determined to be from smaller to larger.
+\end{minipage}}}
+\right)
+\end{equation*}
+and
+\begin{equation*}
+\left(\text{real-part value of the nontrivial zeros of the Riemann zeta function}=1/2\right).
+\end{equation*}
+It will be seen that this method naturally leads even to this all-too-profound conclusion.
+
+% TODO: Check feedback.md
+Furthermore, application of the present method to Diriclet $L$-functions is also immediately possible, but it is omitted this time.\quad //
+
