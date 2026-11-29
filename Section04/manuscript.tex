@@ -90,6 +90,14 @@
   }}}%
 }
 
+\newenvironment{manuscriptparen}[1][0.94\linewidth]{%
+  \par\medskip\noindent
+  $\left(\begin{minipage}{#1}\ignorespaces
+}{%
+  \end{minipage}\right)$
+  \par\medskip\ignorespacesafterend
+}
+
 % ==========================================
 % Document Information
 % ==========================================
