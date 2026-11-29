@@ -82,15 +82,30 @@ What expresses this situation most accurately would be the following lemma on a 
 
 % TODO: Check feedback.md
 \begin{equation}
-\lim_{\hbar\to0}\int_{-\infty}^{\infty}d\xi\,
+\left(
+\lim_{\hbar\to0}
+\sum_{R_n>C\,(>0)}
+\Delta_n
+\int_{-\infty}^{\infty}d\xi
+\right)
 \left\{
-\underbrace{\Theta(\xi-R_n)\,e^{\frac{i}{\hbar}\frac{M}{2\beta}\xi^2}
-\left(-2i\frac{MR_n}{2\beta\hbar}\right)}_{(\to\delta(\xi-R_n))}
-\right\} f(\xi)=f(R_n)
+\underbrace{
+\Theta(\xi-R_n)\,
+e^{\frac{i}{\hbar}\frac{M}{2\beta}\xi^2}
+\left(-2i\frac{MR_n}{2\beta\hbar}\right)
+}_{(\sim\delta(\xi-R_n))}
+\right\}
+f(\xi)
+=
+\lim_{\hbar\to0}
+\sum_{R_n>C}
+\Delta_n f(R_n)
 \end{equation}
-% TODO: Check feedback.md
+
 \begin{equation}
-\text{with }\exp\left[(i/\hbar)\frac{M}{2\beta}R_n^2\right]\equiv1
+\text{with }\,
+\exp\left[(i/\hbar)\frac{M}{2\beta}R_n^2\right]
+\equiv 1
 \label{eq:1-4}
 \end{equation}
 
