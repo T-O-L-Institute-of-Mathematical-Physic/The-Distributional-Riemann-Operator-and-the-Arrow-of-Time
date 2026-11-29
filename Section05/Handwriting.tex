@@ -11,8 +11,8 @@ Now, in order actually to separate $-\infty_2$ and $\infty_1$ from $AB(-t)+\text
 \begin{equation}
 \begin{aligned}
 \sum_{R_n>22e}\int_{-\infty}^{\infty}d\xi\,(\ldots)
-&=\sum_{R_n>22e}\sum_{r_j>23e}\int_{-\infty}^{\infty}d\xi\,
-\bigl\{\theta(\xi-r_j)\cdot\theta\bigl(-(\xi-r_{j+1})\bigr)\bigr\}(\ldots).
+&=\sum_{R_n>22e}\sum_{r_j>23e}\int_{-\infty}^{\infty}d\tilde{\xi}\,
+\bigl\{\theta(\tilde{\xi}-r_j)\cdot\theta\bigl(-(\tilde{\xi}-r_{j+1})\bigr)\bigr\}(\ldots).
 \end{aligned}
 \label{eq:s5-p001-e01}
 \end{equation}
@@ -25,7 +25,7 @@ This interchangeability is justified by
 \begin{gathered}
 \sum_{R_n>22e}\sum_{r_j>23e}
 \left|\int_{-\infty}^{\infty}d\xi\,
-\bigl\{\theta(\xi-r_j)\cdot\theta\bigl(-(\xi-r_{j+1})\bigr)\bigr\}(\ldots)\right|
+\bigl\{\theta(\tilde{\xi}-r_j)\cdot\theta\bigl(-(\tilde{\xi}-r_{j+1})\bigr)\bigr\}(\ldots)\right|
 <\infty
 \\[0.4ex]
 \text{for }\sigma\geq 1+\frac{1}{2(e-1)}.
@@ -50,7 +50,7 @@ For now, the ``image'' of the formula transformations around here can be summari
 
 % TODO: Check feedback.md
 \medskip
-\noindent For $\sigma\geq 1$, $\forall\{r_j(k)\}$
+\noindent For $\sigma\geq 1$, $\forall\{r_j(\hbar)\}$
 
 \begingroup
 \newcommand{\sFivePageTwoStrike}[3]{%
@@ -62,83 +62,82 @@ For now, the ``image'' of the formula transformations around here can be summari
 }
 % TODO: Check feedback.md
 \begin{align}
-0 &= \lim_{M\to\infty}\lim_{k\to0}\Biggl[
+0 &= \lim_{M\to\infty}\lim_{\hbar\to0}\Biggl[
   \biggl\{\sum_{\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{R_n>22e}}}}
   \sum_{\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{r_j>23e}}}}
-  \bigl(AB(-d)+\text{Renormalized}\bigr)_k\biggr\}
+  \bigl(AB(-C)+\text{Renormalized}\bigr)_\hbar\biggr\}
   \notag\\
-  &\qquad {}+(\infty_2)_k+(\text{error term})_k-(\infty_1)_k\Biggr]
+  &\qquad {}+(\infty_2)_\hbar+(\text{error term})_\hbar-(\infty_1)_\hbar\Biggr]
   \label{eq:s5-p002-e01}\\
-  &= \lim_{M\to\infty}\lim_{k\to0}\Biggl[
+  &= \lim_{M\to\infty}\lim_{\hbar\to0}\Biggl[
   \biggl\{\sum_{\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{r_j>23e}}}}
   \sum_{\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{R_n>22e}}}}
-  \bigl(AB(-d)+\text{Renormalized}\bigr)_k\biggr\}
+  \bigl(AB(-d)+\text{Renormalized}\bigr)_\hbar\biggr\}
   \notag\\
-  &\qquad {}+(\infty_2)_k+(\text{error term})_k-(\infty_1)_k\Biggr]
+  &\qquad {}+(\infty_2)_\hbar+(\text{error term})_\hbar-(\infty_1)_\hbar\Biggr]
   \label{eq:s5-p002-e02}\\
-  &= \lim_{M\to\infty}\lim_{k\to0}\Biggl[
+  &= \lim_{M\to\infty}\lim_{\hbar\to0}\Biggl[
   \biggl\{\sum_{\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{r_j>23e}}}}
   \sum_{\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{R_n>22e}}}}
-  \Bigl(\widetilde B(r_j,R_n,s,k;\Pi_{\mathrm{odd}}^M)
-        +\widetilde A(r_j,R_n,s,k;\Pi_{\mathrm{odd}}^M)\Bigr)\biggr\}
+  \Bigl(\widetilde B(r_j,R_n,s,\hbar;\Pi_{\mathrm{odd}}^M)
+        +\widetilde A(r_j,R_n,s,\hbar;\Pi_{\mathrm{odd}}^M)\Bigr)\biggr\}
   \notag\\[.5ex]
   &\qquad {}+
     \mathord{\rlap{\textcolor{red}{$\displaystyle
-      \overbracket[.5pt][3pt]{\phantom{(-\infty_2)_k+(\infty_1)_k+(\infty_2)_k}}$}}}%
-    \sFivePageTwoStrike{(-\infty_2)_k}{50}{2.5em}
+      \overbracket[.5pt][3pt]{\phantom{(-\infty_2)_\hbar+(\infty_1)_\hbar+(\infty_2)_hbar}}$}}}%
+    \sFivePageTwoStrike{(-\infty_2)_\hbar}{50}{2.5em}
     +\mathord{\rlap{\textcolor{red}{$\displaystyle
-      \underbracket[.5pt][3pt]{\phantom{(\infty_1)_k+(\infty_2)_k-(\infty_1)_k}}$}}}%
-    \sFivePageTwoStrike{(\infty_1)_k}{50}{2.5em}
-    +\sFivePageTwoStrike{(\infty_2)_k}{50}{2.5em}
-    -\sFivePageTwoStrike{(\infty_1)_k}{50}{2.5em}
-    +(\text{combined error term})_k\Biggr]
+      \underbracket[.5pt][3pt]{\phantom{(\infty_1)_\hbar+(\infty_2)_\hbar-(\infty_1)_\hbar}}$}}}%
+    \sFivePageTwoStrike{(\infty_1)_\hbar}{50}{2.5em}
+    +\sFivePageTwoStrike{(\infty_2)_\hbar}{50}{2.5em}
+    -\sFivePageTwoStrike{(\infty_1)_\hbar}{50}{2.5em}
+    +(\text{combined error term})_\hbar\Biggr]
   \label{eq:s5-p002-e03}\\[.5ex]
-  &= \lim_{M\to\infty}\lim_{k\to0}\Biggl[
+  &= \lim_{M\to\infty}\lim_{\hbar\to0}\Biggl[
   \biggl\{\sum_{\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{r_j>23e}}}}
   \sum_{\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{R_n>22e}}}}
-  \Bigl(\widetilde B(r_j,R_n,s,k;\Pi_{\mathrm{odd}}^M)
-        +\widetilde A(r_j,R_n,s,k;\Pi_{\mathrm{odd}}^M)\Bigr)\biggr\}
+  \Bigl(\widetilde B(r_j,R_n,s,\hbar;\Pi_{\mathrm{odd}}^M)
+        +\widetilde A(r_j,R_n,s,\hbar;\Pi_{\mathrm{odd}}^M)\Bigr)\biggr\}
   \notag\\
-  &\qquad {}+(\text{combined error term})_k\Biggr]
+  &\qquad {}+(\text{combined error term})_\hbar\Biggr]
   \label{eq:s5-p002-e04}\\
 % TODO: Check feedback.md
-\shortintertext{[unreadable]}
-  &= \lim_{M\to\infty}\lim_{k\to0}\Biggl[
+  &= \lim_{M\to\infty}\lim_{\hbar\to0}\Biggl[
   \biggl\{\sum_{\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{r_j>23e}}}}
   \sum_{\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{R_n>22e}}}}
-  \Bigl(\widetilde B(r_j,R_n,s,k;\Pi_{\mathrm{odd}}^M)
-        +\widetilde A(r_j,R_n,s,k;\Pi_{\mathrm{odd}}^M)\Bigr)\biggr\}
+  \Bigl(\widetilde B(r_j,R_n,s,\hbar;\Pi_{\mathrm{odd}}^M)
+        +\widetilde A(r_j,R_n,s,\hbar;\Pi_{\mathrm{odd}}^M)\Bigr)\biggr\}
   \notag\\
-  &\qquad {}+(\text{combined error term})_k\Biggr]
+  &\qquad {}+(\text{combined error term})_\hbar\Biggr]
   \notag\\
   &\qquad {}+\underset{\textcolor{red}{(=0)}}{%
-    \sFivePageTwoStrike{\lim_{M\to\infty}\lim_{k\to0}(\text{error term})_k}{17}{12em}}
+    \sFivePageTwoStrike{\lim_{M\to\infty}\lim_{\hbar\to0}(\text{error term})_\hbar}{17}{12em}}
   \label{eq:s5-p002-e05}\\
 % TODO: Check feedback.md
-  &= \lim_{M\to\infty}\lim_{k\to0}\left[
+  &= \lim_{M\to\infty}\lim_{\hbar\to0}\left[
   \biggl\{\sum_{\textcolor{blue}{\ManuscriptMathWave{\textcolor{black}{r_j>23e}}}}
   \sum_{\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{R_n>22e}}}}
-  \Bigl(\widetilde B(r_j,R_n,s,k;\Pi_{\mathrm{odd}}^M)
-        +\widetilde A(r_j,R_n,s,k;\Pi_{\mathrm{odd}}^M)\Bigr)\biggr\}\right.
+  \Bigl(\widetilde B(r_j,R_n,s,\hbar;\Pi_{\mathrm{odd}}^M)
+        +\widetilde A(r_j,R_n,s,\hbar;\Pi_{\mathrm{odd}}^M)\Bigr)\biggr\}\right.
   \label{eq:s5-old-2-1}
 \end{align}
 \endgroup
 
 % TODO: Check feedback.md
 The probably ultimate information that we seek exists in
-$\{\lim_{k\to0} A(k,s)\}+\{\lim_{k\to0} B(k,s)\}\;(=0)$,
-obtained by distributing the $\lim_k$ in the final representation above:
-$\lim_{k\to0}\bigl(A(k,s)+B(k,s)\bigr)$.
+$\{\lim_{\hbar\to0} A(\hbar,s)\}+\{\lim_{\hbar\to0} B(\hbar,s)\}\;(=0)$,
+obtained by distributing the $\lim_\hbar$ in the final representation above:
+$\lim_{\hbar\to0}\bigl(A(\hbar,s)+B(\hbar,s)\bigr)$.
 
-However, in general, each of $\{\lim_{k\to0} A(k,s)\}$ and
-$\{\lim_{k\to0} B(k,s)\}$ is nonconvergent. (!)
+However, in general, each of $\{\lim_{\hbar\to0} A(\hbar,s)\}$ and
+$\{\lim_{\hbar\to0} B(\hbar,s)\}$ is nonconvergent. (!)
 
 % ======================================================================
 % 3 page
 % ======================================================================
 
 % TODO: Check feedback.md
-Extremely fortunately, only when we adopt the local uniform grid $\{T_j\;(\coloneqq jk^{2/s})\}$, $(j\in\mathbb{N})$, at this point and restrict the function under consideration to $\sum_p\operatorname{Arctanh}(p^{-s})$ does it follow that each of $\bigl\{\lim_{k\to 0}A(k,s)\bigr\}$ and $\bigl\{\lim_{k\to 0}B(k,s)\bigr\}$ converges rigorously. (Let us show this in the lemma that follows.)
+Extremely fortunately, only when we adopt the local uniform grid $\{T_j\;(\coloneqq j\hbar^{2/s})\}$, $(j\in\mathbb{N})$, at this point and restrict the function under consideration to $\sum_p\operatorname{Arctanh}(p^{-s})$ does it follow that each of $\bigl\{\lim_{\hbar\to 0}A(\hbar,s)\bigr\}$ and $\bigl\{\lim_{\hbar\to 0}B(\hbar,s)\bigr\}$ converges rigorously. (Let us show this in the lemma that follows.)
 
 % TODO: Check feedback.md
 \noindent $;\quad {*} _1$\quad Here it will be important to point out that $\sum_p\operatorname{Arctanh}(p^{-s})$ is an extremely special function: as shown below, it is closely related to the uniform spacing of the local grid, and if the local grid is changed from uniform spacing to something else, it changes globally into an entirely different function
@@ -157,22 +156,72 @@ From this it will be understood that it is strictly guaranteed that the present 
 \begin{equation}
 \begin{aligned}
 &\sum_p\operatorname{Arctanh}(p^{-s})
- = \ln\zeta(s)-\frac{1}{2}\ln\zeta(2s)\[0.3em]
+ = \ln\zeta(s)-\frac{1}{2}\ln\zeta(2s)
+ \\[0.5em]
 &{\color{blue}\left.
-  {\color{black}\begin{aligned}
-  &=\ln\left({\color{blue}\underbrace{{\color{black}\sum_{j=1}^{\infty}j^{-s}}}_{\text{global uniform grid}}}\right)
-    -\frac{1}{2}\ln\left({\color{blue}\underbrace{{\color{black}\sum_{j=1}^{\infty}j^{-s}}}_{\text{global uniform grid}}}\right)\[0.6em]
-  &=\ln\left(\sum_{j=1}^{\infty}
-      \left({\color{blue}\underbrace{{\color{black}{\color{red}\ManuscriptMathWave{{\color{black}k}}}^{2/s}\cdot j}}_{\substack{\text{local uniform}\\\text{grid}}}}\right)^{-s}\right)
-    -\frac{1}{2}\ln\left(\sum_{j=1}^{\infty}
-      \left({\color{blue}\underbrace{{\color{black}{\color{red}\ManuscriptMathWave{{\color{black}k}}}^{2/s}\cdot j}}_{\substack{\text{local uniform}\\\text{grid}}}}\right)^{-2s}\right)
-  \end{aligned}}
-  \right\}}
-  \;\vcenter{\hbox{\begin{minipage}{0.27\linewidth}
-  \small\raggedright\color{blue}
-  If the global grid is replaced by Beurling's generalized natural numbers $j_G$, it changes globally to $\sum_p\operatorname{Arctanh}(p_G^{-s})$ accordingly. At the same time, the local grid is also changed from the uniform grid $(k^{2/s}\cdot j)$ to the nonuniform grid $(k^{2/s}\cdot j_G)$. In particular, for a nonuniform grid, one of the two becomes nonconvergent in the method to be introduced below.
-  \end{minipage}}}\\
-&\ManuscriptMathWave{\bigl(\text{for }\forall k>0\bigr)}
+{\color{black}
+\begin{aligned}
+&=\ln\left(
+  {\color{blue}\underbrace{
+    {\color{black}\sum_{j=1}^{\infty}j^{-s}}
+  }_{\text{global uniform grid}}}
+  \right)
+  \\[0.5em]
+&\quad-\frac{1}{2}\ln\left(
+  {\color{blue}\underbrace{
+    {\color{black}\sum_{j=1}^{\infty}j^{-s}}
+  }_{\text{global uniform grid}}}
+  \right)
+  \\[0.8em]
+&=\ln\left(
+  \sum_{j=1}^{\infty}
+  \left(
+    {\color{blue}\underbrace{
+      {\color{black}
+        {\color{red}
+          \ManuscriptMathWave{{\color{black}\hbar}}
+        }^{2/18}\cdot j
+      }
+    }_{\substack{\text{local uniform}\\\text{grid}}}}
+  \right)^{-s}
+  \right)
+  \\[0.5em]
+&\quad-\frac{1}{2}\ln\left(
+  \sum_{j=1}^{\infty}
+  \left(
+    {\color{blue}\underbrace{
+      {\color{black}
+        {\color{red}
+          \ManuscriptMathWave{{\color{black}\hbar}}
+        }^{2/18}\cdot j
+      }
+    }_{\substack{\text{local uniform}\\\text{grid}}}}
+  \right)^{-2s}
+  \right)
+\end{aligned}
+}
+\right\}}
+\quad
+\vcenter{\hbox{%
+  \begin{minipage}{0.30\linewidth}
+  \small
+  \raggedright
+  \color{blue}
+  If the global grid is replaced by Beurling's
+  generalized natural numbers $j_G$,
+  it changes globally to
+  $\sum_p\operatorname{Arctanh}(p_G^{-s})$
+  accordingly.
+  At the same time, the local grid is also changed
+  from the uniform grid $(\hbar^{2/18}\cdot j)$
+  to the nonuniform grid $(\hbar^{2/18}\cdot j_G)$.
+  In particular, for a nonuniform grid,
+  one of the two becomes nonconvergent
+  in the method to be introduced below.
+  \end{minipage}%
+}}
+\\[0.5em]
+&\ManuscriptMathWave{\bigl(\text{for all }\hbar>0\bigr)}
 \end{aligned}
 \label{eq:s5-old-3-1}
 \end{equation}
@@ -187,11 +236,11 @@ From this it will be understood that it is strictly guaranteed that the present 
 \begin{equation}
 \begin{aligned}
 \eqref{eq:s5-old-3-1}
-= \left(\frac{1-e^{-sk^{2/\beta}}}{k^{2/\beta}}\right)
-\sum_{j=1}^{\infty} k^{2/\beta}e^{-s(k^{2/\beta}\times j)}
-\Pi_{\mathrm{odd}}\bigl(e^{k^{\beta}\cdot(j+1)}\bigr)
-+ \Theta\bigl(k^{2/\beta}\bigr)\\
-\bigl(\ManuscriptMathWave{\text{for }\forall\, k>0}\bigr)
+= \left(\frac{1-e^{-s\hbar^{2/18}}}{\hbar^{2/18}}\right)
+\sum_{j=1}^{\infty} \hbar^{2/18}e^{-s(\hbar^{2/18}\times j)}
+\Pi_{\mathrm{odd}}\bigl(e^{\hbar^{\delta}\cdot(j+1)}\bigr)
++ \Theta\bigl(\hbar^{2/18}\bigr)\\
+\bigl(\ManuscriptMathWave{\text{for }\forall\, \hbar>0}\bigr)
 \end{aligned}
 \label{eq:s5-old-4-0}
 \end{equation}
@@ -267,10 +316,10 @@ To repeat, as \S~6 proceeds, it will become clear of itself that the above prere
 
 % TODO: Check feedback.md
 \begin{equation}
-\mathord{\bullet}\;\overline{\varepsilon}_A(\pi,\eta,k)
+\mathord{\bullet}\;\overline{\varepsilon}_A(\pi,\eta,\hbar)
 :=\frac{3}{18}-
-\frac{\ln\!\left(k^{\left|\frac{-(B_\lambda)_0(s)}{W_\lambda(s,k)}\right|-\frac{3}{18}}-1\right)}
-     {\ln(1/k)}
+\frac{\ln\!\left(\hbar^{\left|\frac{-(B_\lambda)_0(s)}{W_\lambda(s,\hbar)}\right|-\frac{3}{18}}-1\right)}
+     {\ln(1/\hbar)}
 \label{eq:s5-p007-e01}
 \end{equation}
 
@@ -282,9 +331,9 @@ To repeat, as \S~6 proceeds, it will become clear of itself that the above prere
 \mathord{\bullet}\;(B_\lambda)_0(s)
 &:= -\left(e/s\right)\left[
 \underset{\left(=\sum_p\operatorname{arctanh}(p^{-s})\right)}
-          {\ManuscriptMathWave{\ell(s)-\frac12\ell(2s)}}
+          {\ManuscriptMathWave{\zeta(s)-\frac12\zeta(2s)}}
 -E_1\bigl((s-1)e\cdot(X+1)\bigr)\right]\\
-&\quad+\bigl[\mathcal{N}(s),\ \text{regular for }s\ne0\bigr]
+&\quad+\bigl[S(s),\ \text{regular for }s\ne0\bigr]
 \end{aligned}
 \label{eq:s5-p007-e02}
 \end{equation}
@@ -298,7 +347,7 @@ To repeat, as \S~6 proceeds, it will become clear of itself that the above prere
 &\quad+\int_{23e}^{X+1}dr\,(-e^2)\Biggl\{e^{-(s-1)er}\\
 &\qquad\times\Biggl[
 {\color{blue}\underbrace{\normalcolor
-\overline{\Pi}^M_{\mathrm{odd}}(e^{er})e^{-er}-\frac{1}{er}-\frac{1}{5(er)^2}
+\overline{\Pi}^M_{\mathrm{odd}}(e^{er})e^{-er}-\frac{1}{er}-\frac{1}{s(er)^2}
 }_{(\equiv:\,\phi\ \text{remaining part [unreadable]})}}
 \Biggr]\cdot\theta(r-X)\Biggr\}
 \end{aligned}
@@ -307,25 +356,25 @@ To repeat, as \S~6 proceeds, it will become clear of itself that the above prere
 
 % TODO: Check feedback.md
 \begin{equation}
-\mathord{\bullet}\;\overline{W_\lambda}(s;k):=G_\lambda(s,k)+H_\lambda(s,k)
+\mathord{\bullet}\;\overline{W_\lambda}(s;\hbar):=G_\lambda(s,\hbar)+H_\lambda(s,\hbar)
 \label{eq:s5-p007-e04}
 \end{equation}
 
 % TODO: Check feedback.md
 \begin{equation}
 \begin{aligned}
-\mathord{\bullet}\;G_\lambda(s,k)
-&:=\sum_{\bar r_j>23e}k^{2/18}\cdot
+\mathord{\bullet}\;G_\lambda(s,\hbar)
+&:=\sum_{\bar r_j>23e}\hbar^{2/18}\cdot
 \frac{\begin{aligned}
 &g_\lambda(R=\bar r_{j+1},\bar r_j,s;\Pi^M_{\mathrm{odd}},X)\\[-2pt]
 &\quad-g_\lambda(R=\bar r_j,\bar r_j,s;\overline{\Pi}^M_{\mathrm{odd}},X)
-\end{aligned}}{\varepsilon_0 k^{2/18}}
+\end{aligned}}{\varepsilon_0 \hbar^{2/18}}
 \end{aligned}
 \label{eq:s5-p007-e05}
 \end{equation}
 
 \begin{equation}
-\mathord{\bullet}\;H_\lambda(s,k)
+\mathord{\bullet}\;H_\lambda(s,\hbar)
 :=\sum_{\bar r_j>23e}k^{2/18}\,
 \frac{h_\lambda(R=\bar r_{j+1},\bar r_j,s;\Pi^M_{\mathrm{odd}},X)}{\varepsilon_0}
 \label{eq:s5-p007-e06}
@@ -428,8 +477,8 @@ To repeat, as \S~6 proceeds, it will become clear of itself that the above prere
 
 % TODO: Check feedback.md
 \begin{equation}
-\bullet\quad \omega_A(\sigma,\eta;t)
-=\arg\left(\frac{-(B_X)_0(s)}{W_\lambda}\right)-\pi.
+\bullet\quad \omega_A(\sigma,\eta;\hbar)
+=\arg\left(\frac{-(B_\lambda)_0(s)}{W_\lambda}\right)-\pi.
 \label{eq:s5-p008-e06}
 \end{equation}
 
@@ -450,7 +499,7 @@ As defined above, the function $\overline{W_\lambda}$ is defined by a very long 
 = \varepsilon_0\left(
   \ln\zeta(s)-\frac{1}{2}\ln\zeta(2s)
   -\frac{1}{s}\ln(s-1)
-  +(\text{holomorphic for }\sigma>1/2)
+  +(\text{holomorphic for }\sigma>1/3)
 \right).
 \label{eq:s5-p009-e01}
 \end{equation}
@@ -603,42 +652,68 @@ Using the above, let us analyze explicitly the $(AB(-C)+\text{Renormalized})$ te
 % TODO: Check feedback.md
 \begin{equation}
 \begin{aligned}
-&\bigl(\text{\S~4, Eq.~\eqref{eq:s4-old-2-1}}=\bigr)\
+&\bigl(\text{\S~4, Eq.~\eqref{eq:s4-old-2-1}}=\bigr)
+\\[0.5em]
 &\lim_{M\to\infty}\lim_{\hbar\to 0}
-\left(
+\\
+&\quad\left(
 \begin{aligned}
 &\frac{1}{\varepsilon_0\ln(1/\hbar)}
   \sum_{R_n>22e}\bar{f}(R_n,s;\Pi_{\mathrm{odd}}^M)
-  \times(C\text{ term})\
+  \times(C\text{ term})
+\\[0.5em]
 &+\frac{1}{\varepsilon_0\ln(1/\hbar)}
-  \sum_{R_n>22e}\bar{f}(R_n,s;\Pi_{\mathrm{odd}}^M)\
-&\qquad \int_{-\infty}^{\infty}d\xi\,\sqrt{\xi}\,e^{-\xi/2}
-  \theta(\xi-X)
+  \sum_{R_n>22e}\bar{f}(R_n,s;\Pi_{\mathrm{odd}}^M)
+\\
+&\qquad {}\times
+  \int_{-\infty}^{\infty}d\xi\,
+  \sqrt{\xi}\,e^{-\xi/2}\theta(\xi-X)
+\\
+&\qquad {}\times
   e^{i\left(\frac{M}{2\beta\hbar}\right)
-      \frac{(\xi-R_n e^{-\mu_n})^2}{(1-e^{-\mu_n})e^{-\mu_n}}}\
-&\qquad {}\times H_{M\mu}^{\infty}(|\xi-R_n|)\,
+      \frac{(\xi-R_n e^{-\mu_n})^2}
+      {(1-e^{-\mu_n})e^{-\mu_n}}}
+\\
+&\qquad {}\times
+  H_{M\mu}^{\infty}(|\xi-R_n|)\,
   \operatorname{sgn}(\xi-R_n)\,C_n
-  \sqrt{\left(\frac{1}{\pi i}\right)
-        \left(\frac{M}{2\beta\hbar}\right)
-        \left(\frac{1}{1-e^{-\mu_n}}\right)}\
+\\
+&\qquad {}\times
+  \sqrt{
+    \left(\frac{1}{\pi i}\right)
+    \left(\frac{M}{2\beta\hbar}\right)
+    \left(\frac{1}{1-e^{-\mu_n}}\right)
+  }
+\\
 % TODO: Check feedback.md
-&\qquad {}\times \exp\left[
+&\qquad {}\times
+  \exp\left[
   \frac{-1}{2(1-e^{-\mu_n})}
   \left\{
   \begin{aligned}
-  &0\bigl([1-e^{-\mu_n}]-e^{-\mu_n}\mu_n\bigr)\
-  &{}+(\xi-R_n)\bigl(\mu_n-[1-e^{-\mu_n}]\bigr)
+  &0\bigl([1-e^{-\mu_n}]-e^{-\mu_n}\mu_n\bigr)
+  \\
+  &{}+(\xi-R_n)
+    \bigl(\mu_n-[1-e^{-\mu_n}]\bigr)
   \end{aligned}
   \right\}
-  \right.\
-&\qquad {}\times \exp\left[
-  i\left(\frac{2\beta\hbar}{M}\right)
+  \right]
+\\
+&\qquad {}\times
+  \exp\left[
+  \begin{aligned}
+  &i\left(\frac{2\beta\hbar}{M}\right)
   \left(\frac{1}{16(1-e^{-\mu_n})}\right)
-  \left([1-e^{-\mu_n}]^2-\mu_n^2 e^{-\mu_n}\right)
-  \right]\
+  \\
+  &{}\times
+  \left([1-e^{-\mu_n}]^2-\mu_n^2e^{-\mu_n}\right)
+  \end{aligned}
+  \right]
+\\[0.5em]
 &+\frac{1}{\varepsilon_0\ln(1/\hbar)}
   \sum_{R_n>22e}\bar{f}(R_n,s;\Pi_{\mathrm{odd}}^M)
-  (E\text{ term})\
+  (E\text{ term})
+\\[0.5em]
 &-\frac{1}{\varepsilon_0\ln(1/\hbar)}
   \sum_{R_n>22e}\bar{f}(R_n,s;\Pi_{\mathrm{odd}}^M)
 \end{aligned}
