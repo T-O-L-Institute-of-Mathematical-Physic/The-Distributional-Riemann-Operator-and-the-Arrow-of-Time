@@ -81,6 +81,15 @@
 % ==========================================
 \numberwithin{equation}{section}
 
+\newsavebox{\ManuscriptWaveBox}
+\newcommand{\ManuscriptMathWave}[1]{%
+  \ensuremath{\mathord{\mbox{%
+    \sbox{\ManuscriptWaveBox}{$\displaystyle #1$}%
+    \setlength{\ULdepth}{\dp\ManuscriptWaveBox}%
+    \uwave{\usebox{\ManuscriptWaveBox}}%
+  }}}%
+}
+
 % ==========================================
 % Document Information
 % ==========================================
