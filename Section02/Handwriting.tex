@@ -1,0 +1,2682 @@
+% ======================================================================
+% 1 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\textbf{\S\,2, Transcendental Riemann operator:}
+
+\noindent\(\bullet\) As mentioned in the introduction, the limit in which the vertical coordinate is $0$ for the two-dimensional quantum-mechanical information near a classical periodic orbit on a uniform hyperbolic surface can be expressed in the form of a dynamical Schrödinger equation of one-dimensional type, and its Hamiltonian can be written as follows. (See the \S\,2 appendix.)
+% TODO: Check feedback.md
+\begin{equation*}
+\mathcal{H}(t,\xi'')\coloneqq
+-\frac{\hbar^2}{2M}\partial_{\xi''}^{2}
+-i\hbar\frac{\xi''-R_n}{2t''}.
+\end{equation*}
+
+% TODO: Check feedback.md
+In this paper, it is this very Hamiltonian that we call the ``Riemann operator in the sense of transcendental numbers'' and adopt as the core of the discussion.
+
+Now, the following three equalities hold exactly for this Hamiltonian:
+\begin{flushright}
+(The reader will easily be able to verify them.)
+\end{flushright}
+
+% TODO: Check feedback.md
+\noindent 1) Propagator solution in the forward time direction: ($\ast$ It has only fully one-dimensional information, that is, information in the neck direction.)
+
+% TODO: Check feedback.md
+% A short blue wavy mark appears beneath the plus sign on the right-hand side.
+\begin{align*}
+&\left(-\frac{\hbar^2}{2M}\partial_{\xi''}^{2}-i\hbar\frac{\xi''-R_n}{2t''}\right)\\
+&\quad\times\left(
+\begin{aligned}
+&\sqrt{\frac{M}{2\pi i\hbar(t''-t')}}\,e^{\frac{i}{\hbar}\frac{M(\xi''-\xi')^2}{2(t''-t')}}\\
+&\quad\times\exp\left[\frac{-1}{2(t''-t')}
+\left\{\begin{aligned}
+&(\xi''-R_n)\bigl([t''-t']-t'\ln[t''/t']\bigr)\\
+&+(\xi'-R_n)\bigl(t''\ln[t''/t']-[t''-t']\bigr)
+\end{aligned}\right\}\right]\\
+&\quad\times\exp\left[\frac{i\hbar}{8M(t''-t')}\left\{(t''-t')^2-t''t'\ln^2(t''/t')\right\}\right]
+\end{aligned}
+\right)\\[1ex]
+&={}+i\hbar\,\partial t''\left(
+\begin{aligned}
+&\sqrt{\frac{M}{2\pi i\hbar(t''-t')}}\,e^{\frac{i}{\hbar}\frac{M(\xi''-\xi')^2}{2(t''-t')}}\\
+&\quad\times\exp\left[\frac{-1}{2(t''-t')}
+\left\{\begin{aligned}
+&(\xi''-R_n)\bigl([t''-t']-t'\ln[t''/t']\bigr)\\
+&+(\xi'-R_n)\bigl(t''\ln[t''/t']-[t''-t']\bigr)
+\end{aligned}\right\}\right]\\
+&\quad\times\exp\left[\frac{i\hbar}{8M(t''-t')}\left\{(t''-t')^2-t''t'\ln^2(t''/t')\right\}\right]
+\end{aligned}
+\right).
+\end{align*}
+
+% ======================================================================
+% 2 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{flushright}
+\(\S 2\)
+\end{flushright}
+
+% TODO: Check feedback.md
+2) Propagator solution in the reverse time direction: ($\ast$ It has only information in the one dimension of the complete constriction.)
+
+% TODO: Check feedback.md
+\begin{align*}
+&\left(-\frac{\hbar^2}{2M}\partial_{\xi'}^2-i\hbar\frac{\xi'-R_n}{2t'}\right)\\
+&\quad\times\left(
+\begin{aligned}
+&\sqrt{\frac{M}{2\pi i\hbar(t''-t')}}\,e^{\frac{i}{\hbar}\frac{M(\xi''-\xi')^2}{2(t''-t')}}\\
+&\times\exp\!\left[
+\frac{-1}{2(t''-t')}
+\left\{
+\begin{aligned}
+&(\xi''-R_n)\bigl([t''-t']-t'\ln[t''/t']\bigr)\\
+&+(\xi'-R_n)\bigl(t''\ln[t''/t']-[t''-t']\bigr)
+\end{aligned}
+\right\}
+\right]\\
+&\times\exp\!\left[
+\frac{i\hbar}{8M(t''-t')}
+\left\{(t''-t')^2-t''t'\ln^2(t''/t')\right\}
+\right]
+\end{aligned}
+\right)\\[1ex]
+&=\underline{-}i\hbar\partial t'\left(
+\begin{aligned}
+&\sqrt{\frac{M}{2\pi i\hbar(t''-t')}}\,e^{\frac{i}{\hbar}\frac{M(\xi''-\xi')^2}{2(t''-t')}}\\
+&\times\exp\!\left[
+\frac{-1}{2(t''-t')}
+\left\{
+\begin{aligned}
+&(\xi''-R_n)\bigl([t''-t']-t'\ln[t''/t']\bigr)\\
+&+(\xi'-R_n)\bigl(t''\ln[t''/t']-[t''-t']\bigr)
+\end{aligned}
+\right\}
+\right]\\
+&\times\exp\!\left[
+\frac{i\hbar}{8M(t''-t')}
+\left\{(t''-t')^2-t''t'\ln^2(t''/t')\right\}
+\right]
+\end{aligned}
+\right)
+\end{align*}
+
+\noindent\underline{$\ast$ The solution itself is exactly the same as in 1).}
+
+% ======================================================================
+% 3 page
+% ======================================================================
+
+\newcommand{\mswave}[1]{\begingroup\setbox0=\hbox{#1}\leavevmode\vtop{\copy0\nointerlineskip\hbox to \wd0{\xleaders\hbox{$\scriptstyle\sim$\kern-0.12em}\hfill}}\endgroup}
+% TODO: Check feedback.md
+\noindent 3) Asymptotic solution in the forward time direction constructed from Feynman's path integral:
+
+\noindent ($*$ This has \mswave{information in the longitudinal direction} \mswave{around the constriction} of the original \mswave{two-dimensional angular hyperbolic space}.)
+
+% TODO: Check feedback.md
+\begin{align*}
+&\left(-\frac{\hbar^2}{2M}\partial_{\xi'}^2-i\hbar\frac{\xi'-R_n}{2t'}\right)
+\left(\sqrt{\xi''}\,e^{-\xi''/2}\,\widetilde{\theta}(\xi''-X)\,e^{\frac{i}{\hbar}\frac{M}{2t''}\xi''^{2}}\,\mathord{\text{\mswave{$(t'')$}}}^{R_n/2-1}\right)
+\\
+&\qquad= i\hbar\,\partial t''\left(-\frac{\hbar^2}{2M}\partial_{\xi'}^2-i\hbar\frac{\xi'-R_n}{2t'}\right)+\bigl(\text{zeroing error term}\bigr).
+\end{align*}
+
+% TODO: Check feedback.md
+\begin{equation*}
+\left(\vcenter{\hbox{\begin{minipage}{0.88\linewidth}
+\noindent where\par
+\noindent $\bullet$\enspace
+\(\begin{aligned}[t]
+\text{zeroing error term}\coloneqq{}&-\frac{\hbar^2}{2M}\Biggl[\left(-\frac{1}{4\xi''^{2}}-\frac{1}{2\xi'}+\frac14\right)\widetilde{\theta}(\xi''-X)\\
+&\quad+\left(\frac{1}{2\xi''}-\frac12+\frac{i}{\hbar}\frac{M}{t''}\xi''\right)2\partial_{\xi''}\widetilde{\theta}(\xi''-X)\\
+&\quad+\partial_{\xi''}^2\widetilde{\theta}(\xi''-X)\Biggr]\left(\sqrt{\xi''}\,e^{-\xi''/2}\,e^{\frac{i}{\hbar}\frac{M}{2t''}\xi''^{2}}(t'')^{R_n/2-1}\right)
+\end{aligned}\)
+
+\medskip
+\noindent $\bullet$\enspace $\widetilde{\theta}(\xi''-X)$ is a continuous, smooth Step function of class $C^\infty$, and is defined by the following formula:
+% TODO: Check feedback.md
+\[
+\widetilde{\theta}(\xi''-X)\coloneqq
+\left\{\begin{aligned}
+&\bullet\quad \text{if }\xi''\leq X;\quad 0\\[4pt]
+&\bullet\quad \text{if }X<\xi''<X+\frac{1}{1000}:\\[4pt]
+&\qquad\dfrac{\displaystyle\int_X^{X''}d\omega\,\exp\!\left[(\omega-X)^{-1}\cdot\bigl(\omega-\{X+1/1000\}\bigr)^{-1}\right]}{\displaystyle\int_X^{X+1/1000}d\omega\,\exp\!\left[(\omega-X)^{-1}\bigl(\omega-\{X+1/1000\}\bigr)^{-1}\right]}\\[8pt]
+&\bullet\quad \text{if }X+\frac{1}{1000}\leq\xi'';\quad 1
+\end{aligned}\right.
+\]
+\end{minipage}}}\right)
+\end{equation*}
+
+% ======================================================================
+% 4 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S~2\par
+
+By using 2) and 3) above, the following important lemma holds:
+
+\noindent\textbf{Lemma (Non-Hermitian time-evolution formula)}
+
+% TODO: Check feedback.md
+\begin{align*}
+&\sqrt{\zeta}\,e^{-\zeta/2}\,\widetilde{\theta}(\zeta-X)
+ e^{\frac{i}{\hbar}\frac{M}{2\beta}\zeta^{2}}
+ (\beta/\alpha)^{R_n/2-1}
+\\
+&\quad=\int_{-\infty}^{\infty}d\widetilde{\zeta}\;
+ \mathit{Kip}\bigl(\zeta,\beta\mid\widetilde{\zeta},\alpha\bigr)
+ \left(\sqrt{\widetilde{\zeta}}\,e^{-\widetilde{\zeta}/2}\,
+ \widetilde{\theta}(\widetilde{\zeta}-X)
+ e^{\frac{i}{\hbar}\frac{M}{2\alpha}\zeta^{2}}\right)
+\\
+&\qquad+\bigl(\text{an error term that vanishes sufficiently rapidly as }\hbar\to0\bigr).
+\end{align*}
+
+% TODO: Check feedback.md
+\begin{equation*}
+\left(
+\begin{aligned}
+&\text{where}
+\\[2pt]
+&\bullet\quad \mathit{Kip}\bigl(\zeta,\beta\mid\widetilde{\zeta},\alpha\bigr)
+ :=\sqrt{\frac{M}{2\pi i\hbar(\beta-\alpha)}}\,
+ e^{\frac{i}{\hbar}\frac{M(\zeta-\widetilde{\zeta})^2}{2(\beta-\alpha)}}
+\\
+&\qquad\times\exp\!\left[
+ \frac{-1}{2(\beta-\alpha)}
+ \left\{
+ \begin{aligned}
+ &(\zeta-R_n)\bigl([\beta-\alpha]-\alpha\ln[\beta/\alpha]\bigr)\\
+ &+(\widetilde{\zeta}-R_n)\bigl(\beta\ln[\beta/\alpha]-[\beta-\alpha]\bigr)
+ \end{aligned}
+ \right\}\right]
+\\
+&\qquad\times\exp\!\left[
+ \frac{i\hbar}{8M(\beta-\alpha)}
+ \left\{(\beta-\alpha)^2-\beta\alpha\ln^2(\beta/\alpha)\right\}
+ \right]
+\\[4pt]
+&\bullet\quad (\text{vanishing error term})
+ :=\left(\frac{-i}{2}\right)\left(\frac{\beta\hbar}{M}\right)
+ (1-e^{-\mu_n})\int_0^1 d\nu\int_{-\infty}^{\infty}d\widetilde{\zeta}
+\\
+&\qquad\mathit{Kip}\!\left(1,\zeta\;\middle|\;
+ \left[1-\left(1-\frac{\alpha}{\beta}\right)\nu\right]^{R_n/2-1},\widetilde{\zeta}\right)
+\\
+&\qquad\times\left\{
+ \begin{aligned}
+ &\left(
+ \begin{aligned}
+ &\left[\frac{-1}{4\widetilde{\zeta}^{2}}+\frac{-1}{2\widetilde{\zeta}}+\frac14\right]
+ \widetilde{\theta}(\widetilde{\zeta}-X)
+ +\left[\frac{1}{\widetilde{\zeta}}-1\right]
+ \partial_{\widetilde{\zeta}}\widetilde{\theta}(\widetilde{\zeta}-X)
+ \\
+ &+\partial_{\widetilde{\zeta}}^{2}\widetilde{\theta}(\widetilde{\zeta}-X)
+ \end{aligned}
+ \right)
+ \\
+ &+\frac{2iM}{\beta\hbar[1-(1-e^{-\mu_n})\nu]}
+ \partial_{\widetilde{\zeta}}\widetilde{\theta}(\widetilde{\zeta}-X)
+ \end{aligned}\right\}
+\\
+&\qquad\times\left\{
+ \sqrt{\widetilde{\zeta}}\,e^{-\widetilde{\zeta}/2}
+ e^{\frac{i}{\hbar}\frac{M}{2}\frac{\widetilde{\zeta}^{2}}{\beta-[\beta-\alpha]\nu}}
+ \bigl(\beta-[\beta-\alpha]\nu\bigr)^{R_n/2-1}
+ \right\}
+\end{aligned}
+\right)
+\end{equation*}
+\noindent\hfill\(//\)
+
+% ======================================================================
+% 5 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\[
+\left(
+\vcenter{\hbox{\begin{minipage}{0.88\linewidth}
+\noindent $\ast$ The denominator $(\alpha)^{R_N/2-1}$ of the last factor $(\beta/\alpha)^{R_N/2-1}$ on the left-hand side is a positive real-valued factor that originally belongs on the right-hand side (the initial-time side).
+
+% TODO: Check feedback.md
+However, when relating this to scattering theory in the present method, the unnecessary error terms that arise along the way must be made to vanish exactly as $\hbar\to 0$. At that point, just as one does in quantum field theory, a step is introduced in which one must perform an infinitesimal Wick rotation of time in the imaginary direction; $t\to t(1-i\varepsilon)$; thereby forming an exponential factor with a real negative exponent from the oscillatory factor and forcibly improving convergence.
+
+\medskip
+On the other hand, in the present method the last factor on the left-hand side (the final-time side) of the above equation is required to remain strictly real and positive. Therefore,
+
+\medskip
+in order to satisfy these two conflicting requirements simultaneously, we use the following simple but powerful trick.
+% TODO: Check feedback.md
+\begin{equation*}
+\frac{\{\beta(1-i\varepsilon)\}^{R_N/2-1}}{\{\alpha(1-i\varepsilon)\}^{R_N/2-1}}
+=
+\frac{\{\beta\rlap{\raisebox{-5pt}{\begin{picture}(0,0)\put(0,0){\ifdefined\color\color{red}\fi\line(2,1){28}}\end{picture}}}(1-i\varepsilon)\}^{R_N/2-1}}{\{\alpha\rlap{\raisebox{-5pt}{\begin{picture}(0,0)\put(0,0){\ifdefined\color\color{red}\fi\line(2,1){28}}\end{picture}}}(1-i\varepsilon)\}^{R_N/2-1}}
+=(\text{real and positive})
+\end{equation*}
+\end{minipage}}}
+\right)
+\]
+
+% TODO: Check feedback.md
+\noindent Proof) Omitted \quad $/\!/$
+
+% ======================================================================
+% 6 page
+% ======================================================================
+
+\noindent\textbf{Appendix for \S~2}
+
+\medskip
+% TODO: Check feedback.md
+\noindent i) The gravitational Schr\"odinger equation on a $d$-dimensional non-Euclidean space, its particular solution, and the $\hbar\sim 0$ asymptotic expansion of that solution:
+
+\[
+\left(
+\vcenter{\hbox{\begin{minipage}{0.88\linewidth}
+% TODO: Check feedback.md
+\noindent $\ast$ ``The respective equalities of \S~2, $P\text{\textcircled{1}}\sim P\text{\textcircled{4}}$'' are simply true, and thereby the argument from \S~4 onward is true. That is the entirety of the content of this manuscript. The Appendix to \S~2 explains how these fortunate ``equalities of \S~2, $P\text{\textcircled{1}}\sim P\text{\textcircled{4}}$'' came to be derived. Thus, even if first-time readers skip this Appendix, which is in fact quite complicated, there is in principle no impediment to understanding the validity of the claim of this manuscript.
+
+\medskip
+% TODO: Check feedback.md
+\noindent $\ast\ast$ However, to readers on their second or third reading, after they have read everything from \S~4 onward and thereby confirmed that the entire argument of this manuscript works correctly and that its claim is therefore true, I strongly recommend a close reading of this Appendix. This is because, as for the fundamental idea behind having fortunately been able to realize the elusive Riemann operator, in this Appendix, particularly in ii), there is a process of reconstructing the Schr\"odinger form after it has broken down. In that very process one can clearly see and understand the idea at the core of this manuscript: under $\sim\delta(\xi-R_n)$, an imaginary Potential that realizes an asymptotically Hermitian Riemann operator is incorporated.
+\end{minipage}}}
+\right)
+\]
+
+\noindent\(\bullet\) The basic form was first discovered by E. Schr\"odinger in 1926. Let us take note of the following beautiful relation woven by the Hamiltonian and the Path integral, valid in $d$-dimensional Euclidean space, which is obtained by substituting into this basic form the Path integral devised by R. Feynman in 1948, about twenty years later.
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\mathcal{H}(x'')\left\{\int\mathcal{D}(x)\exp\left[\frac{i}{\hbar}S(t'',x''\mid t',x')\right]\right\}
+-i\hbar\,\partial_{t''}\left\{\int\mathcal{D}(x)\exp\left[\frac{i}{\hbar}S(t'',x''\mid t',x')\right]\right\}\\
+&=0\qquad(t''\ne t')\qquad\cdots
+\end{aligned}
+\tag{24.1}
+\end{equation}
+
+\noindent\(\mathord{\substack{\cdot\\[-3pt]\cdot\!\times\!\cdot\\[-3pt]\cdot}}\) When $t''\to t'\pm 0$,
+\begin{equation*}
+\int\mathcal{D}(x)\exp\left[\frac{i}{\hbar}S(t'',x''\mid t',x')\right]\to\delta^d(x''-x')
+\end{equation*}
+($\delta^d(x)$ is the $d$-dimensional Dirac's delta function.)
+
+% TODO: Check feedback.md
+\noindent\(\bullet\) A method for extending the above equation to one for a $d$-dimensional non-Euclidean space can readily be constructed, at least formally, by going back to DeWitt's work of 1957:
+
+% ======================================================================
+% 7 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S\,2\quad\textcircled{7}\par
+
+\medskip
+\noindent(\textasteriskcentered\ For convenience of notation, for the time being, let the mass be $M=1$.)
+
+% TODO: Check feedback.md
+{\small
+\[
+\begin{array}{@{}l@{\;}c@{\;}l@{}}
+\text{$d$-dimensional Euclidean space} && \text{$d$-dimensional non-Euclidean space} \\
+\hline
+\text{Free Hamiltonian (= Laplacian)} && \\
+\bullet\ \bigl(\mathcal{H}(x''):=\bigr)
+  -\dfrac{\hbar^2}{2}\bigl(\partial x_1^{\prime\prime\,2}+\cdots+\partial x_d^{\prime\prime\,2}\bigr)
+& \longrightarrow &
+\bigl(\widetilde{\mathcal{H}}(x''):=\bigr)
+  -\dfrac{\hbar^2}{2}{g''}^{-1/2}\cdot\partial_{a''}
+  \bigl({g''}^{1/2}g^{\prime\prime ab}\,\partial_{b''}\bigr)
+\\[1.2em]
+\text{Action functional} && \\
+\bullet\ \mathcal{S}:=\displaystyle\int_{t'}^{t''}dt\,\dfrac{1}{2}|\dot{x}(t)|^2
+& \longrightarrow &
+\widetilde{\mathcal{S}}:=\displaystyle\int_{t'}^{t''}dt\,\dfrac{1}{2}g_{ab}(x(t))\,\dot{x}^a(t)\,\dot{x}^b(t)
+\\
+\qquad\left(\begin{gathered}
+\text{with }x(t')=x'\\
+x(t'')=x''\\
+t'\ne t''
+\end{gathered}\right) &&
+\end{array}
+\]
+}
+
+% TODO: Check feedback.md
+\begin{equation}
+\left(
+\begin{aligned}
+={}&\frac{1}{t''-t'}\biggl[\frac{1}{2}g'_{ab}
+  (x^{\prime\prime a}-x^{\prime a})(x^{\prime\prime b}-x^{\prime b})\\
+&+\frac{1}{12}\bigl(g'_{ab,c}+g'_{bc,a}+g'_{ca,b}\bigr)
+  (x^{\prime\prime a}-x^{\prime a})(x^{\prime\prime b}-x^{\prime b})\\
+&\times(x^{\prime\prime c}-x^{\prime c})
+  +\frac{1}{72}\Bigl(g'_{ab,cd}+g'_{ac,db}+g'_{ad,bc}\\
+&\qquad{}+g'_{cd,ab}+g'_{db,ac}+g'_{bc,ad}-g^{\prime nm}\\
+&\qquad{}\times\bigl\{[ab,m]'\cdot[cd,n]'+[ac,m]'\cdot[bd,n]'\\
+&\qquad\qquad{}+[ad,m]'\cdot[bc,m]'\bigr\}\Bigr)
+  (x^{\prime\prime a}-x^{\prime a})(x^{\prime\prime b}-x^{\prime b})\\
+&\times(x^{\prime\prime c}-x^{\prime c})(x^{\prime\prime d}-x^{\prime d})\\
+&+O\bigl(|x''-x'|^5\bigr)
+\end{aligned}
+\right)\quad\cdots
+\tag{7.1}
+\end{equation}
+
+\noindent\rule{\linewidth}{0.4pt}
+
+\noindent where
+\begin{itemize}
+\item The $\prime\prime$ symbol shall denote the final state, while the $\prime$ symbol shall denote the initial state.
+\item $a=1,2,\ldots,d;\ b=1,2,\ldots,d$
+\item $g^{ab}(x)$ denotes the contravariant components of the metric tensor.
+\item $g^{\prime\prime ab}:=g^{ab}(x''),\quad g^{\prime ab}:=g^{ab}(x')$
+\item $g:=\det(g_{ab})$
+\item the contraction is usual one $\bigl(\text{i.e. } g_{ab}x^b:=\sum_{b=1}^{d}g_{ab}x^b\bigr)$
+\item $g_{ab,c}:=\dfrac{\partial}{\partial x^c}g_{ab}(x)$
+% TODO: Check feedback.md
+\item $[ab,m]:=\dfrac{1}{2}\bigl(g_{ab,m}+g_{am,b}-g_{bm,a}\bigr)$
+\end{itemize}
+
+% ======================================================================
+% 8 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S\,2\par
+
+\noindent\textbullet\quad Using this ``replacement,''
+
+\noindent\fbox{\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+\small
+% TODO: Check feedback.md
+\begin{equation*}
+\left.\begin{aligned}
+&\mathcal H(x'')\left\{\int\mathcal D(x)\exp\left[\frac{i}{\hbar}S(t'',x''\mid t',x')\right]\right\}\\
+&\quad-i\hbar\partial_t\left\{\int\mathcal D(x)\exp\left[\frac{i}{\hbar}S(t'',x''\mid t',x')\right]\right\}\\
+&=0\qquad(t''\ne t')
+\end{aligned}\right\}\quad\text{in Euclidean space}
+\end{equation*}
+\begin{equation}
+\longrightarrow\quad
+\left.\begin{aligned}
+&-\frac{\hbar^2}{2}{g''}^{-1/2}\partial_a''\!\left({g''}^{1/2}{g''}^{ab}\partial_b''\!\left\{\int\mathcal D(x)e^{\frac{i}{\hbar}\widetilde S(t'',x''\mid t',x')}\right\}\right)\\
+&\quad-i\hbar\partial_t\left\{\int\mathcal D(x)e^{\frac{i}{\hbar}\widetilde S(t'',x''\mid t',x')}\right\}=0\qquad\cdots\\
+&\hfill(t''\ne t')
+\end{aligned}\right\}\quad
+\substack{\text{in non-Euclidean}\\\text{space}}
+\tag{8.0}
+\end{equation}
+\end{minipage}}
+
+% TODO: Check feedback.md
+\noindent\textbullet\quad In this way, we were able to obtain, ``formally,'' the dynamical free Schr\"odinger equation in a $d$-dimensional non-Euclidean space. In practice, however, the Path integral on a curved space, which is determined by integrating $\exp[\frac{i}{\hbar}\widetilde S]$, constructed from the action functional $\widetilde S$ defined in (7.1) and described as ``as if rising before one's eyes,'' over each and every path, is extremely complicated. If we try to evaluate it explicitly, an utterly infeasible calculation awaits us. The only approach we can carry out is to use the dominant term of the asymptotic expansion of the path integral at $\hbar\sim 0$. That is, the dominant term $(\equiv\!:\!K)$ of the expansion in powers of $\hbar$ of the Path integral $\int\mathcal D(x)\exp[\frac{i}{\hbar}\widetilde S(t'',x''\mid t',x')]$ is known to be expressed as in (8.4) below by the Van-Vleck determinant $\widetilde D_{cl}$, which is defined using the corresponding particle's ``classical trajectory $\widetilde x_{\mathrm{classical}}(t)\,(\equiv\!:\!\widetilde x_{cl}(t))$ in a $d$-dimensional non-Euclidean space.'' This $K$ is used as a substitute for the complete entity $\int\mathcal D(x)\exp[\frac{i}{\hbar}\widetilde S(t'',x''\mid t',x')]$.
+
+% TODO: Check feedback.md
+\begin{equation}
+\text{\textbullet\ Van-Vleck determinant}\quad
+\widetilde D_{cl}\mathrel{:\equiv}\det\!\begin{pmatrix}
+\partial x_1'\,\partial x_1''\,\widetilde S_{cl} & \partial x_1'\,\partial x_2''\,\widetilde S_{cl} & \partial x_1'\,\partial x_3''\,\widetilde S_{cl} & \cdots\\
+\partial x_2'\,\partial x_1''\,\widetilde S_{cl} & \partial x_2'\,\partial x_2''\,\widetilde S_{cl} & \partial x_2'\,\partial x_3''\,\widetilde S_{cl} & \cdots\\
+\partial x_3'\,\partial x_1''\,\widetilde S_{cl} & \partial x_3'\,\partial x_2''\,\widetilde S_{cl} & \partial x_3'\,\partial x_3''\,\widetilde S_{cl} & \cdots\\
+\cdots & & &
+\end{pmatrix}\quad\cdots
+\tag{8.1}
+\end{equation}
+
+\noindent\(\left(\vcenter{\hbox{\begin{minipage}{0.92\linewidth}
+% TODO: Check feedback.md
+Where\quad\textbullet\quad $\widetilde S_{cl}\mathrel{:\equiv}S(t'',x''\mid t',x';\widetilde x_{cl}(t))$
+
+\noindent\textbullet\quad $\widetilde x_{cl}(t)$ is a solution of the following classical equation of motion in a $d$-dimensional non-Euclidean space:
+% TODO: Check feedback.md
+\begin{equation}
+g_{ab}\ddot{x}^{a}+[bc,a]\dot{x}^{b}\dot{x}^{c}=0\qquad(\text{for }a=1,2,\ldots,d)\quad\cdots
+\tag{8.2}
+\end{equation}
+\noindent\hfill $\ast$\quad Dot denotes time differentiation.
+
+\noindent\textbullet\quad In this case, $\widetilde S_{cl}$ is a solution of the following Hamilton--Jacobi equation on the curved space.
+% TODO: Check feedback.md
+\begin{equation}
+-\frac{1}{2}{g''}^{ab}\left(\partial_a''\widetilde S_{cl}\right)\left(\partial_b''\widetilde S_{cl}\right)=\partial t''\,\widetilde S_{cl}\qquad\cdots
+\tag{8.3}
+\end{equation}
+\end{minipage}}}\right)\)
+\par\medskip
+
+\noindent\(\longrightarrow\)\quad\fbox{\begin{minipage}{0.88\linewidth}
+\noindent\textbf{Van-Vleck approximation formula for the path integral:}
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\underbrace{\int\mathcal D(x)e^{\frac{i}{\hbar}\widetilde S(t'',x''\mid t',x')}
+=\frac{1}{2\pi i\hbar}\left\{\sqrt{\widetilde D}\exp\left[\frac{i}{\hbar}\widetilde S_{cl}(t'',x''\mid t',x')\right]\right\}}_{(\equiv\!:\!K)}\\[-0.3ex]
+&\qquad+\bigl(\text{higher-order infinitesimals in }\hbar\bigr)\qquad\cdots
+\end{aligned}
+\tag{8.4}
+\end{equation}
+\noindent\hfill $\ast$\quad $\widetilde D\mathrel{:\equiv}\det(\widetilde D_{cl})$
+\end{minipage}}
+
+% ======================================================================
+% 9 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill $\S 2\;\text{\textcircled{9}}$\par
+
+\noindent\(\bullet\) So let us calculate rigorously what the error actually becomes when $K$, its dominant part, is substituted for $\int \mathcal{D}(x)\,e^{\frac{i}{\hbar}\widetilde{S}(t^{\prime\prime},x^{\prime\prime}\mid t^{\prime},x^{\prime})}$ on both sides of Eq.~(8.0):
+
+\begin{quote}
+(\(\ast\) \emph{We are trying to carry out a mathematically unproblematic ``analytic continuation.'' Therefore, a rigorous estimate of the error is always important.})
+\end{quote}
+
+For the time being, for convenience, set the mass $M=1$:
+% TODO: Check feedback.md
+\begin{align*}
+&\left[\{i\hbar\,\partial t^{\prime\prime}\}-\left\{\frac{-\hbar^2}{2}g^{\prime\prime-1/2}\,\partial_a^{\prime\prime}\left(g^{\prime\prime 1/2}g^{\prime\prime ab}\,\partial_b^{\prime\prime}\right)\right\}\right]\underline{K}\\
+&=\left[i\hbar\,\partial t^{\prime\prime}\,\underline{K}\right]+\left[\frac{\hbar^2}{2}g^{\prime\prime-1/2}\,\partial_a^{\prime\prime}\left(g^{\prime\prime 1/2}g^{\prime\prime ab}\,\partial_b^{\prime\prime}\left\{\underbrace{\left(\frac{g^{\prime-1/4}}{2\pi i\hbar}\right)}_{(\equiv:I)}\underbrace{\left(g^{\prime\prime-1/4}D^{1/2}\right)}_{(\equiv:J)}\underbrace{\left(e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\right)}_{(\equiv:L)}\right\}\right)\right]
+\end{align*}
+
+\begin{quote}
+(\(\ast\) Here $\widetilde{S}_{\mathrm{cl}}$ is also a solution of the following Hamilton--Jacobi equation in curved space:
+\begin{equation*}
+\partial t^{\prime\prime}\,\widetilde{S}_{\mathrm{cl}}=-(1/2)g^{\prime\prime ab}\left(\partial_a^{\prime\prime}\widetilde{S}_{\mathrm{cl}}\right)\cdot\left(\partial_b^{\prime\prime}\widetilde{S}_{\mathrm{cl}}\right)
+\end{equation*}
+\(\ast\) Let us note that $\partial^{\prime\prime}$ operates on $(\text{variable})^{\prime\prime}$ and $\partial^{\prime}$ on $(\text{variable})^{\prime}$, respectively.)
+\end{quote}
+
+% TODO: Check feedback.md
+\begin{align}
+&=\underbrace{\boxed{\left[i\hbar\,\partial t^{\prime\prime}\,\underline{K}\right]}}_{(\equiv:A)}+\underbrace{\boxed{\left[\frac{\hbar^2}{2}g^{\prime\prime-1/2}\,\partial_a^{\prime\prime}\left(g^{\prime\prime 1/2}g^{\prime\prime ab}\left\{I\cdot(\partial_b^{\prime\prime}J)\cdot L\right\}\right)\right]}}_{(\equiv:B)}\notag\\
+&\qquad+\underbrace{\boxed{\left[\frac{\hbar^2}{2}g^{\prime\prime-1/2}\,\partial_a^{\prime\prime}\left(g^{\prime\prime 1/2}g^{\prime\prime ab}\left\{I\cdot J\cdot(\partial_b^{\prime\prime}L)\right\}\right)\right]}}_{(\equiv:C)}\notag\\
+&=A+\left[\frac{\hbar^2}{2}g^{\prime\prime-1/2}\,\partial_a^{\prime\prime}\left(\underbrace{g^{\prime\prime 1/2}g^{\prime\prime ab}\Bigl\{\left(\frac{1}{2\pi i\hbar}g^{\prime-1/4}\right)\cdot\partial_b^{\prime\prime}\left(g^{\prime\prime-1/4}D^{1/2}\right)}_{(\equiv:\ast)}\cdot\underbrace{e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}}_{(\equiv:\gamma)}\Bigr\}\right)\right]\notag\\
+&\qquad+C\notag\\
+&=A+\underbrace{\left[\frac{\hbar^2}{2}g^{\prime\prime-1/2}(\partial_a^{\prime\prime}\ast)\cdot\gamma\right]}_{(\equiv:B\text{-i})}+\underbrace{\left[\frac{\hbar^2}{2}g^{\prime\prime-1/2}\cdot\ast\cdot(\partial_a^{\prime\prime}\gamma)\right]}_{(\equiv:B\text{-ii})}+C\quad\cdots\tag{9.1}
+\end{align}
+
+% ======================================================================
+% 10 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S~2\par
+
+Furthermore, decompose $C$ as follows.
+
+% TODO: Check feedback.md
+\begin{align*}
+C &= \frac{\hbar^2}{2}g''{}^{-1/2}\cdot(2\pi i\hbar)^{-1}\cdot g'{}^{-1/4}\cdot\partial_a''\Biggl\{
+\\[-2pt]
+&\qquad\underbrace{\bigl(\widetilde D_{\mathrm{cl}}^{1/2}g''{}^{-1/4}\bigr)^{-1}}_{(\equiv:\,\square)}
+\cdot\underbrace{\bigl(\widetilde D_{\mathrm{cl}}g''{}^{ab}\cdot\partial_b''\widetilde S_{\mathrm{cl}}\bigr)}_{(\equiv:\,\triangle)}
+\cdot\underbrace{\biggl(\frac{i}{\hbar}e^{(i/\hbar)\widetilde S_{\mathrm{cl}}}\biggr)}_{(\equiv:\,\star)}\Biggr\}
+\\
+&= \frac{\hbar^2}{2}g''{}^{-1/2}(2\pi i\hbar)^{-1}\cdot g'{}^{-1/4}
+\bigl\{(\partial_a''\square)\cdot\triangle\cdot\star
++\square\cdot(\partial_a''\triangle)\cdot\star
++\square\cdot\triangle\cdot(\partial_a''\star)\bigr\}
+\\
+&= \underbrace{\biggl[\frac{\hbar^2}{2}g''{}^{-1/2}(2\pi i\hbar)^{-1}g'{}^{-1/4}\cdot(\partial_a''\square)\cdot\triangle\cdot\star\biggr]}_{(\equiv:\,C\text{-}\mathrm{i})}
+\\
+&\qquad+\underbrace{\biggl[\frac{\hbar^2}{2}g''{}^{-1/2}\cdot(2\pi i\hbar)^{-1}\cdot g'{}^{-1/4}\cdot\square\cdot(\partial_a''\triangle)\cdot\star\biggr]}_{(\equiv:\,C\text{-}\mathrm{ii})}
+\\
+&\qquad\qquad+\underbrace{\biggl[\frac{\hbar^2}{2}g''{}^{-1/2}(2\pi i\hbar)^{-1}g'{}^{-1/4}\square\cdot\triangle\cdot(\partial_a''\star)\biggr]}_{(\equiv:\,C\text{-}\mathrm{iii})}
+\end{align*}
+
+Then
+% TODO: Check feedback.md
+\begin{equation}
+(9.1)=\boxed{A}+\boxed{B\text{-}\mathrm{i}}+\boxed{B\text{-}\mathrm{ii}}
++\boxed{C\text{-}\mathrm{i}}+\boxed{C\text{-}\mathrm{ii}}+\boxed{C\text{-}\mathrm{iii}}\quad\cdots
+\tag{10.1}
+\end{equation}
+where
+% TODO: Check feedback.md
+\begin{align*}
+\boxed{B\text{-}\mathrm{ii}}
+&= \frac{\hbar^2}{2}g''{}^{ab}(2\pi i\hbar)^{-1}\cdot g'{}^{-1/4}
+\partial_b''\bigl(g''{}^{-1/4}D^{1/2}\bigr)\cdot
+\bigl(\partial_a'' e^{(i/\hbar)\widetilde S_{\mathrm{cl}}}\bigr)
+\\
+\boxed{C\text{-}\mathrm{i}}
+&= -\frac{\hbar^2}{2}g''{}^{ab}(2\pi i\hbar)^{-1}g'{}^{-1/4}
+\partial_a''\bigl(g''{}^{-1/4}D^{1/2}\bigr)\cdot
+\bigl(\partial_b''\widetilde S_{\mathrm{cl}}\bigr)\frac{i}{\hbar}e^{(i/\hbar)\widetilde S_{\mathrm{cl}}}
+\end{align*}
+
+Therefore, by symmetry in $a,b$,
+\[
+\boxed{B\text{-}\mathrm{ii}}+\boxed{C\text{-}\mathrm{i}}=0
+\]
+
+Furthermore, it can be seen in the following way that
+$\boxed{A}+\boxed{C\text{-}\mathrm{ii}}+\boxed{C\text{-}\mathrm{iii}}=0$.
+
+% ======================================================================
+% 11 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S~2\par
+
+The action function $\widetilde{S}_{\mathrm{cl}}$ was also a solution of the following Hamilton--Jacobi equation.
+% TODO: Check feedback.md
+\begin{equation}
+\partial_{t''}\widetilde{S}_{\mathrm{cl}}
+= -\frac{1}{2}g^{\prime\prime ab}\cdot
+  (\partial_a''\widetilde{S}_{\mathrm{cl}})\cdot
+  (\partial_b''\widetilde{S}_{\mathrm{cl}}).
+\tag*{$\cdots(11.1)$}
+\end{equation}
+
+Using this equation, one can derive the following equation for $\widetilde{D}_{\mathrm{cl}}$:
+\begin{equation}
+\partial_{t''}\widetilde{D}_{\mathrm{cl}}
+= -\partial_a''\bigl(g^{\prime\prime ab}\cdot\widetilde{D}_{\mathrm{cl}}\cdot
+  \partial_b''\widetilde{S}_{\mathrm{cl}}\bigr)
+\tag*{$\cdots(11.2)$}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation*}
+\left(
+\begin{minipage}{0.94\linewidth}
+\textcircled{\(\scriptstyle\because\)}\quad Left-hand side of Eq.~(11.2)
+\begin{align*}
+={}&\partial_{t''}\bigl\{
+(\partial_{x'}\partial_{x''}\widetilde{S}_{\mathrm{cl}})\cdot
+(\partial_{y'}\partial_{y''}\widetilde{S}_{\mathrm{cl}})
+-(\partial_{x'}\partial_{y''}\widetilde{S}_{\mathrm{cl}})\cdot
+(\partial_{y'}\partial_{x''}\widetilde{S}_{\mathrm{cl}})\bigr\}\\
+={}&\bigl(\partial_{x'}\partial_{x''}
+  \underset{\sim\!\sim\!\sim}{\partial_{t''}\widetilde{S}_{\mathrm{cl}}}\bigr)\cdot
+(\partial_{y'}\partial_{y''}\widetilde{S}_{\mathrm{cl}})\\
+&+(\partial_{x'}\partial_{x''}\widetilde{S}_{\mathrm{cl}})\cdot
+\bigl(\partial_{y'}\partial_{y''}
+  \underset{\sim\!\sim\!\sim}{\partial_{t''}\widetilde{S}_{\mathrm{cl}}}\bigr)\\
+&-\bigl(\partial_{x'}\partial_{y''}
+  \underset{\sim\!\sim\!\sim}{\partial_{t''}\widetilde{S}_{\mathrm{cl}}}\bigr)
+(\partial_{y'}\partial_{x''}\widetilde{S}_{\mathrm{cl}})\\
+&-(\partial_{x'}\partial_{y''}\widetilde{S}_{\mathrm{cl}})
+\bigl(\partial_{y'}\partial_{x''}
+  \underset{\sim\!\sim\!\sim}{\partial_{t''}\widetilde{S}_{\mathrm{cl}}}\bigr)
+\end{align*}
+and the result obtained by substituting Eq.~(29.1) into the parts marked $\sim\!\sim\!\sim$ on the right-hand side of this equation and expanding, and the result obtained by substituting
+\[
+\widetilde{D}_{\mathrm{cl}}\mathrel{:\equiv}
+(\partial_{x'}\partial_{x''}\widetilde{S}_{\mathrm{cl}})\cdot
+(\partial_{y'}\partial_{y''}\widetilde{S}_{\mathrm{cl}})
+-(\partial_{x'}\partial_{y''}\widetilde{S}_{\mathrm{cl}})
+(\partial_{y'}\partial_{x''}\widetilde{S}_{\mathrm{cl}})
+\]
+for $\widetilde{D}_{\mathrm{cl}}$ on the right-hand side of Eq.~(29.2) and expanding agree exactly.
+\end{minipage}
+\right)
+\end{equation*}
+
+Using these equations (11.1) and (11.2),
+% TODO: Check feedback.md
+\begin{align*}
+\boxed{A}
+&= i\hbar\partial_{t''}\underline{K}\\
+&= i\hbar\partial_{t''}\Bigl[
+   {g''}^{-1/4}\widetilde{D}_{\mathrm{cl}}^{1/2}{g'}^{-1/4}
+   e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\cdot(2\pi i\hbar)^{-1}\Bigr]\\
+&= i\hbar\Bigl[
+   {g''}^{-1/4}(1/2)\widetilde{D}_{\mathrm{cl}}^{-1/2}
+   \bigl(\underset{\sim\!\sim\!\sim}{\partial_{t''}\widetilde{D}_{\mathrm{cl}}}\bigr)\cdot
+   {g'}^{-1/4}\cdot e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\cdot(2\pi i\hbar)^{-1}\Bigr]\\
+&\quad + i\hbar\Bigl[
+   {g''}^{-1/4}\widetilde{D}_{\mathrm{cl}}^{1/2}\cdot{g'}^{-1/4}
+   e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\cdot(i/\hbar)
+   \bigl(\underset{\sim\!\sim\!\sim}{\partial_{t''}\widetilde{S}_{\mathrm{cl}}}\bigr)\cdot
+   (2\pi i\hbar)^{-1}\Bigr]\\
+&= (i\hbar)(2\pi i\hbar)^{-1}\cdot{g''}^{-1/4}\cdot{g'}^{-1/4}\cdot
+   e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\cdot(1/2)\widetilde{D}_{\mathrm{cl}}^{-1/2}\cdot{}\\
+&\qquad\bigl\{-\partial_a''\bigl(g^{\prime\prime ab}\widetilde{D}_{\mathrm{cl}}\cdot
+   \partial_b''\widetilde{S}_{\mathrm{cl}}\bigr)\bigr\}\\
+&\quad + (i\hbar)(2\pi i\hbar)^{-1}{g''}^{-1/4}{g'}^{-1/4}
+   \widetilde{D}_{\mathrm{cl}}^{1/2}e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}(i/\hbar)\\
+&\qquad\times\bigl\{-(1/2)g^{\prime\prime ab}\cdot
+   (\partial_a''\widetilde{S}_{\mathrm{cl}})\cdot
+   (\partial_b''\widetilde{S}_{\mathrm{cl}})\bigr\}\\
+&= -\boxed{\text{C-ii}}-\boxed{\text{C-iii}}.
+\end{align*}
+\begin{equation*}
+\text{\textcircled{\(\scriptstyle\therefore\)}}\quad
+\boxed{A}+\boxed{\text{C-ii}}+\boxed{\text{C-iii}}=0
+\end{equation*}
+
+% ======================================================================
+% 12 page
+% ======================================================================
+
+\noindent\hfill\S\ 2\par
+
+From the above,
+
+% TODO: Check feedback.md
+\begingroup
+\newcommand{\msstrike}[2]{\mathord{\ooalign{\hfil$\boxed{#1}$\hfil\cr\hfil$#2$\hfil\cr}}}
+\newcommand{\msshortgroup}{\overbracket[0.4pt][0.65ex]{\msstrike{B\text{-}ii}{\big/}+\msstrike{C\text{-}i}{\big/}}}
+\begin{align*}
+(10.1)
+&=\mathrlap{\overbracket[0.4pt][1.8ex]{\phantom{\boxed{A}+\boxed{B\text{-}i}+\msshortgroup+\boxed{C\text{-}ii}+\boxed{C\text{-}iii}}}}
+\msstrike{A}{\big/\!\big/}+\boxed{B\text{-}i}+\msshortgroup
++\overset{\rule{0.4pt}{2.2ex}}{\msstrike{C\text{-}ii}{\big/\!\big/}}
++\msstrike{C\text{-}iii}{\big/\!\big/}
+=\boxed{B\text{-}i}\\
+&=\frac{\hbar^2}{2}\,g''^{-1/2}(2\pi i\hbar)^{-1}\cdot g'^{-1/4}
+ e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\cdot\partial_a''
+ \left[g''^{1/2}\cdot g''^{ab}\cdot\partial_b''
+ \left(g''^{-1/4}\cdot\widetilde{D}_{\mathrm{cl}}^{1/2}\right)\right]\\
+&=\frac{\hbar^2}{2}
+\underbrace{\left\{(2\pi i\hbar)^{-1}\,g''^{-1/4}\cdot g'^{-1/4}\,
+ \widetilde{D}_{\mathrm{cl}}^{1/2}\,e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\right\}}_{(\equiv:\,\underline{K})}\\[-0.3ex]
+&\qquad\left\{g''^{-1/4}\cdot\widetilde{D}_{\mathrm{cl}}^{-1/2}\,
+ \partial_a''\left[g''^{1/2}g''^{ab}\,\partial_b''
+ \left(g''^{-1/4}\widetilde{D}_{\mathrm{cl}}^{1/2}\right)\right]\right\}\\
+&=\underline{K}\cdot\left\{\frac{\hbar^2}{2}\,g''^{-1/4}\widetilde{D}_{\mathrm{cl}}^{-1/2}\cdot
+ \partial_a''\left[g''^{1/2}\cdot g''^{ab}\cdot\partial_b''\,\widetilde{D}_{\mathrm{cl}}^{1/2}\right]\right\}.
+\end{align*}
+\endgroup
+
+From the above calculations, the following conclusion is obtained:
+
+% TODO: Check feedback.md
+\noindent\fbox{\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+\textbf{Lemma [unreadable] (The dynamical Schr\"odinger equation on a curved space and its asymptotic solution for $\hbar\sim0$ and error):}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&-\frac{\hbar^2}{2}\,g''^{-1/2}\,\partial_a''\left(g''^{1/2}g''^{ab}\,\partial_b''
+ \left\{g''^{-1/4}g'^{-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\right\}\right)\\
+&\quad=i\hbar\,\partial_t''\left\{g''^{-1/4}g'^{-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\right\}\\
+&\qquad-\frac{\hbar^2}{2}\{\mathrm{ER}\}\left\{g''^{-1/4}\cdot g'^{-1/4}\sqrt{D}\,e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\right\}
+\end{aligned}
+\tag*{$\cdots(12.1)$}
+\end{equation}
+
+% TODO: Check feedback.md
+\[
+\text{Where}\quad\underset{\text{(error term)}}{\mathrm{ER}}\mathrel{:\equiv}
+\left\{\frac{g''^{-1/4}\,\partial_a''\left(g''^{1/2}g''^{ab}\,\partial_b''
+ \left[g''^{-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\right]\right)}{\sqrt{\widetilde{D}_{\mathrm{cl}}}}\right\}
+\]
+
+% TODO: Check feedback.md
+\[
+\left(\begin{minipage}{0.88\linewidth}
+\(\ast\)\enspace\underline{The dominant terms on both sides are $\sim\Theta(\hbar^0)$; }\par
+\underline{on the other hand, since the error term is $\sim\Theta(\hbar^2)$}\par
+\underline{((\textcircled{\scriptsize\(\because\)} no derivative of $\exp[(i/\hbar)\widetilde{S}_{\mathrm{cl}}]$ is included.)),}\par
+\underline{when $\hbar\sim0$, one can expect that the error term}\par
+\underline{will likely be sufficiently negligible.}
+\end{minipage}\right)
+\]
+\end{minipage}}
+
+% ======================================================================
+% 13 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\textbf{ii) Application to classical periodic orbits}\hfill\S\,2\\
+\textbf{on a two-dimensional hyperbolic space:}\par
+
+\begin{itemize}
+\item
+% TODO: Check feedback.md
+Equation (12.1) is an exact equality with the error term included. Therefore, taking this equality as a basis, let us insert the metric of a two-dimensional hyperbolic space like the one in the figure below. For the case in which a ``classical periodic orbit'' like the blue curve in the figure below is adopted as $x_{\mathrm{cl}}(t)$ in that equation, let us make the abstract equation explicit, bringing it to a form from which meaningful information can be extracted.
+\end{itemize}
+
+% FIGURE_1 bounding box (normalized 0--1000): x_min=248, y_min=392, x_max=650, y_max=565
+% TODO: Check feedback.md
+[[FIGURE_1]]
+
+\noindent Fig 13-1\par
+\noindent Classical periodic orbit.\par
+\noindent Hyperbolic space obtained by rotating the hyperbola
+$\begin{cases} X=r\sqrt{1+Y^2},\\ Z=0 \end{cases}$ about the $Y$-axis.\par
+
+\begin{itemize}
+\item
+% TODO: Check feedback.md
+That said, in seeking $\widetilde{D}_{\mathrm{cl}}$, it would be far too reckless to tackle it head-on. Here, let us use a very powerful differential formula in analytical mechanics. ($\ast$ Here $\underbrace{\widetilde{S}_{\mathrm{cl}}=\widetilde{S}_{\mathrm{cl}}(x',t';x'',t'')}$. )
+\end{itemize}
+
+% TODO: Check feedback.md
+\begin{equation}
+\left.
+\begin{aligned}
+&\begin{alignedat}{2}
+\partial'_x\widetilde{S}_{\mathrm{cl}}&=-p'_x, &\qquad \partial'_y\widetilde{S}_{\mathrm{cl}}&=-p'_y,\\
+\partial''_x\widetilde{S}_{\mathrm{cl}}&=p'_x, &\qquad \partial''_y\widetilde{S}_{\mathrm{cl}}&=p''_y,
+\end{alignedat}\\[0.4em]
+&\partial''_t\widetilde{S}_{\mathrm{cl}}=-\mathcal{H}
+\quad \bigl(=(p\cdot x)_t-\mathcal{L}(t)\bigr)
+\quad \text{(This should hold!!)}\\[0.4em]
+&\left(
+\begin{aligned}
+&\text{where}\\
+&\quad \ast\;p'_x\ \text{is the $x$-component of the momentum at time $t'$,}\\
+&\qquad p'_y\ \text{is the $y$-component of the momentum at time $t'$,}\\
+&\qquad p''_x\ \text{is the $x$-component of the momentum at time $t''$,}\\
+&\qquad p''_y\ \text{is the $y$-component of the momentum at time $t''$,}\\
+&\qquad \mathcal{H}\ \text{is the classical Hamiltonian, i.e., the energy.}
+\end{aligned}
+\right)
+\end{aligned}
+\right\}\;\cdots
+\tag{13.2}
+\end{equation}
+
+% ======================================================================
+% 14 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S\,2\par
+
+To find $p'_x$, $p'_y$, $\ldots$ on the right-hand side of (13.2), let us analyze the ``classical mechanics'' in the vicinity of the classical periodic trajectory in the preceding figure.
+
+% FIGURE_1: x_min=203, y_min=180, x_max=925, y_max=447 (normalized coordinates).
+[[FIGURE_1]]
+
+\noindent Fig~14-1
+
+% TODO: Check feedback.md
+\noindent Direction tangent to the inclined surface; reaction force $N(\varepsilon)$; classical nonperiodic trajectory slightly displaced from the classical periodic trajectory ($\coloneqq\bm{x}_{\mathrm{cl}}(t)$); resultant force $F(\varepsilon)$; particle point; centrifugal force $f(\varepsilon)$. The speed is marked $|v|=\sqrt{2E}$.
+
+\noindent Hyperbolic space obtained by rotating the hyperbola
+$\begin{cases}X=r\sqrt{1+Y^2},\\ Z=0\end{cases}$
+about the $Y$-axis.
+
+% TODO: Check feedback.md
+\begin{equation*}
+\left(
+\begin{alignedat}{2}
+&\text{From the figure above} &&\\
+&\bullet\quad \text{Centrifugal force } f(\varepsilon)
+ =\frac{(\text{speed})^2}{X(\varepsilon)}
+ =\frac{2E}{r\sqrt{1+\varepsilon^2}}
+ =\left(\frac{2E}{r}\right)\!\cdot\!\bigl(1+O(\varepsilon^2)\bigr)
+ &&\quad\cdots(14.2)\\[3pt]
+&\bullet\quad \text{Resultant force } F(\varepsilon)
+ =f(\varepsilon)\cos\phi(\varepsilon)
+ =f(\varepsilon)\bigl(1+\tan^2\phi(\varepsilon)\bigr)^{-1/2} &&\\
+&\qquad =f(\varepsilon)\cdot\left\{1+\left.\left(\frac{dY}{dX}\right)^2\right|_{Y=\varepsilon}\right\}^{-1/2} &&\\
+&\qquad =f(\varepsilon)\left\{1+\left(\frac{1}{r^2}\frac{1}{\varepsilon}r\right)^2\right\}^{-1/2} &&\\
+&\qquad =\left(\frac{2E}{r}\right)\bigl(1+O(\varepsilon^2)\bigr)
+ \left(1+\left(\frac{1}{r^2}\frac{1}{\varepsilon}r\right)^2\right)^{-1/2} &&\\
+&\qquad =2E\varepsilon+O(\varepsilon^3)\quad\cdots\quad
+ \text{\underline{anti-harmonic type}} &&\quad\cdots(14.3)
+\end{alignedat}
+\right)
+\end{equation*}
+
+% TODO: Check feedback.md
+Then the classical trajectory $\bm{x}_{\mathrm{cl}}(t)$ in the figure above is obtained explicitly from the classical equations of motion on the aforementioned non-Euclidean space:
+\begin{equation}
+\begin{cases}
+\bullet\quad g_{1b}\ddot{x}^{b}+[bc,1]\dot{x}^{b}\cdot\dot{x}^{c}=0,\\
+\bullet\quad g_{2b}\ddot{x}^{b}+[bc,1]\dot{x}^{b}\dot{x}^{c}=0,
+\end{cases}
+\tag*{$\cdots$(14.4)}
+\end{equation}
+as the one among their general solutions $\bm{x}_{\mathrm{cl}}=(x_{\mathrm{cl}}(t),y_{\mathrm{cl}}(t))$ that satisfies the initial conditions $x_{\mathrm{cl}}(t=t')=x'$, $y_{\mathrm{cl}}(t=t')=y'$, $\dot{x}_{\mathrm{cl}}(t=t')=p'_x$, and $\dot{y}_{\mathrm{cl}}(t=t')=p'_y$;
+
+% ======================================================================
+% 15 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S~2
+
+% TODO: Check feedback.md
+First, the classical equation of motion and the initial conditions for the ``classical nonperiodic orbit displaced slightly from the classical periodic orbit'' in Fig~14-1 are as follows. (The mass is kept at $1$.)
+\begin{equation*}
+\left\{
+\begin{aligned}
+&\bullet\quad g_{ab}\ddot{x}^{b}+[bc,a]\dot{x}^{b}\dot{x}^{c}=0\quad (\text{for }a=1,2) &&\cdots\ (15.1)\\
+&\bullet\quad y(t=t')=y' &&\cdots\ (15.2)\\
+&\bullet\quad x(t=t')=x' &&\cdots\ (15.3)\\
+&\bullet\quad \left.(\partial_t y(t))\right|_{t=t'}=p_y'\ (>0) &&\cdots\ (15.4)\\
+&\bullet\quad \left.(\partial_t x(t))\right|_{t=t'}=p_x'\ (>0) &&\cdots\ (15.5)
+\end{aligned}
+\right.
+\end{equation*}
+
+\noindent$\ast$ Thus, note that at this stage the six quantities $x',y',t',p_x',p_y',t''$ are chosen as the independent variables.
+
+We shall consider this under the following physically reasonable setup;
+% TODO: Check feedback.md
+\begin{equation}
+(x',y',t';\,p_x',p_y',t'')\sim
+\bigl(\mathcal{O}(\varepsilon^2),\mathcal{O}(\varepsilon^2),\mathcal{O}(\varepsilon^2);\,\mathcal{O}(1),\mathcal{O}(\varepsilon),\mathcal{O}(1)\bigr)
+\quad\cdots
+\tag{15.6}
+\end{equation}
+\noindent$\ast$ $\varepsilon\ (\in\mathbb{R})>0$ is an arbitrarily small infinitesimal quantity.
+
+Then, up to first order in $p_y'$ ($\Leftrightarrow$ first order in $y''$), the classical equation of motion (15.1) can be separated into the $x$- and $y$-directions and will take the following form.
+\begin{equation*}
+\begin{cases}
+\text{\(\bullet\) \(y\)-direction}\quad\cdots & F(y'')=\partial_{t''}^{2}y(t''),\\
+\text{\(\bullet\) \(x\)-direction}\quad\cdots & 0=\partial_{t''}^{2}x(t'').
+\end{cases}
+\end{equation*}
+
+% TODO: Check feedback.md
+At this point, from equation (14.3), the resultant force $F(y'')$ acting on particle $P$ in Fig~14-1 takes the following asymptotic form.
+\begin{align*}
+F(y'') &\sim 2Ey''\quad \bigl(\text{as }y'\sim\mathcal{O}(\varepsilon^2),\ p_y'\sim\mathcal{O}(\varepsilon)\bigr)\\
+&\sim (\sqrt{2E})^2y''\sim (p_x')^2y''\quad \bigl(\because\ \text{from (15.6), }\sqrt{2E}\sim p_x'\bigr)
+\end{align*}
+
+% TODO: Check feedback.md
+Thus, the general solution $y''=y(t'')$ in the $y$-direction can be written as follows.
+\begin{gather*}
+y(t'')=A\sinh\bigl[p_x'\cdot(t''-t')+B\bigr].\\
+\therefore\quad \underbrace{\partial_{t''}y(t'')}_{(=p_y'')}=A p_x'\cosh\bigl[p_x'(t''-t')+B\bigr]
+\end{gather*}
+
+% ======================================================================
+% 16 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S 2\par
+
+Substituting the initial conditions,
+\[
+\left\{
+\begin{aligned}
+&\mathord{\cdot}\; y'=A\sinh B &&\cdots\quad (16.1)\\
+&\mathord{\cdot}\; p_y'=p_x'A\cosh B &&\cdots\quad (16.2)
+\end{aligned}
+\right.
+\]
+From (16.1), $B=\operatorname{arcsinh}(y'/A)$. Substituting this into (16.2),
+\[
+p_y'=p_x'A\cdot\cosh\left\{\operatorname{arcsinh}(y'/A)\right\}.
+\]
+Squaring,
+\begin{align*}
+(p_y')^2
+&=(p_x')^2 A^2\cosh^2\left\{\operatorname{arcsinh}(y'/A)\right\}\\
+&=(p_x')^2 A^2\cdot\left[1+\sinh^2\left\{\operatorname{arcsinh}(y'/A)\right\}\right]\\
+&=(p_x')^2 A^2\cdot\left[1+(y'/A)^2\right].
+\end{align*}
+\[
+\text{i.e.}\quad (p_y')^2=(p_x')^2 A^2\left[1+(y'/A)^2\right]
+\]
+% TODO: Check feedback.md
+\[
+\text{i.e.}\quad A=\sqrt{(p_y'/p_x')^2-y'^2}
+\]
+Using this,
+\[
+B=\operatorname{arcsinh}\left(\frac{y'}{\sqrt{(p_y'/p_x')^2-y'^2}}\right).
+\]
+
+% TODO: Check feedback.md
+\[
+\boxed{\begin{aligned}
+&\text{For }\bigl(x',y',t';\underset{\sim\!\sim}{p_x'},\underset{\sim\!\sim}{p_y'},t''\bigr)
+\sim\bigl(\Theta(\varepsilon^2),\Theta(\varepsilon^2),\Theta(\varepsilon^2);\Theta(1),\Theta(\varepsilon),\Theta(1)\bigr),\\
+&\text{the following asymptotic equalities hold:}\\[3pt]
+&\left\{
+\begin{aligned}
+&\left[y''(x',y',t',p_x',p_y',t'')-\sqrt{(p_y'/p_x')^2-y'^2}\,\sinh\left\{\underbrace{p_x'(t''-t')+\operatorname{arcsinh}\left(\frac{y'}{\sqrt{(p_y'/p_x')^2-y'^2}}\right)}_{(\equiv:\ast)}\right\}\right]\sim 0\qquad\cdots\ (16.3)\\[3pt]
+&\left[p_y''(x',y',t',p_x',p_y',t'')-p_x'\sqrt{(p_y'/p_x')^2-y'^2}\,\cosh\left\{p_x'(t''-t')+\operatorname{arcsinh}\left(\frac{y'}{\sqrt{(p_y'/p_x')^2-y'^2}}\right)\right\}\right]\sim 0\qquad\cdots\ (16.4)\\[3pt]
+&\left[x''(x',y',t',p_x',p_y',t'')-x'\right]\sim\sqrt{2E}\cdot(t''-t')\qquad\cdots\ (16.5)\\[3pt]
+&\left[p_x''(x',y',t',p_x',p_y',t'')-p_x'\right]\sim 0\qquad\cdots\ (16.6)
+\end{aligned}
+\right.
+\end{aligned}}
+\]
+
+% ======================================================================
+% 17 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S~2
+
+\begin{itemize}
+\item By using (16.3)--(16.6), the Van-Vleck matrix
+% TODO: Check feedback.md
+\[
+(\widetilde{D}_{ca})_{\underline{\text{with }x'=y'=t'=y''=0}}
+\mathrel{:\!\equiv}
+\begin{bmatrix}
+(\partial_{x'}\partial_{x''}\widetilde{S}_{ca}) &
+(\partial_{x'}\partial_{y''}\widetilde{S}_{ca}) \\
+(\partial_{y'}\partial_{x''}\widetilde{S}_{ca}) &
+(\partial_{y'}\partial_{y''}\widetilde{S}_{ca})
+\end{bmatrix}_{\underline{\text{with }x'=y'=t'=y''=0}}
+\]
+can be found as follows:
+
+\item % TODO: Check feedback.md
+\emph{First, find the most troublesome element,
+$(\partial_{y'}\partial_{y''}\widetilde{S}_{ca})_{\underline{\text{with }x'=y'=t'=y''=0}}$.
+Let us point out that this very matrix element gives rise to quantum effects to a dramatic degree and is one of the principal keys of this manuscript.}
+However, finding this matrix element is not straightforward, so here we shall use the following trick.
+\end{itemize}
+
+% TODO: Check feedback.md
+\noindent\fbox{\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+\textbf{trick:} Return the set of six independent variables
+$(x',y',t';P_x',P_y',t'')$ in the preceding (16.3), (16.4), (16.5), and (16.6) to the original set of six independent variables.
+% TODO: Check feedback.md
+\[
+\underline{(x',y',t',P_x',P_y',t'')
+\longrightarrow (x',y',t',x'',y'',t'')
+\quad\bigl(\mathrel{\equiv\!:}(x',t';x'',t'')\bigr)}
+\]
+That is, treat two of the original six independent variables, $P_x',P_y'$, as functions of $(x',t';x'',t'')$.
+\[
+\text{i.e.}\qquad
+\begin{cases}
+P_x'=P_x'(x',t';x'',t''),\\
+P_y'=P_y'(x',t';x'',t'').
+\end{cases}
+\]
+Therefore, $P_x'',P_y''$ also become functions of $x',t',x'',t''$, as follows.
+% TODO: Check feedback.md
+\begin{align*}
+P_x'' &= P_x''(x',t',P_x',P_y',t'')\\
+      &= P_x''\bigl(x',t',P_x'(x',t';x'',t''),P_y'(x',t';x'',t''),t''\bigr)
+         \mathrel{\equiv\!:} P_x''(x',t';x'',t''),\\
+P_y'' &= P_y''(x',t',P_x',P_y',t'')\\
+      &= P_y''\bigl(x',t',P_x'(x',t';x'',t''),P_y'(x',t';x'',t''),t''\bigr)
+         \mathrel{\equiv\!:} P_y''(x',t';x'',t'').
+\end{align*}
+As a result, (16.3) and (16.4) become as follows.
+\[
+\left(
+\begin{aligned}
+&\text{for} &&(x',y',t';P_x',P_y',t'')\sim
+  (O(\epsilon^2),O(\epsilon^2),O(\epsilon^2);O(1),O(\epsilon),O(1))\\
+&\text{i.e.} &&(x',y',t';x'',y'',t'')\sim
+  (O(\epsilon^2),O(\epsilon^2),O(\epsilon^2),O(1),O(\epsilon),O(1))
+\end{aligned}
+\right)
+\]
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+(16.3)\longrightarrow\quad y''\sim{}&
+\sqrt{\left[P_y'(x',t';x'',t'')/P_x'(x',t';x'',t'')\right]^2}\\[-2pt]
+&\times\sinh\Biggl\{P_x'(x',t';x'',t'')\cdot(t''-t')\\
+&\qquad+\operatorname{arcsinh}\left(
+ y'\big/\sqrt{{P_y'}^2(x',t';x'',t'')/{P_x'}^2(x',t';x'',t'')-y'^2}
+\right)\Biggr\}.
+\end{aligned}
+\tag{17.1}
+\end{equation}
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+(16.4)\longrightarrow\quad P_y''(x',t';x'',t'')\sim{}&
+P_x'(x',t'\mid x'',t'')\\
+&\times\sqrt{{P_y'}^2(x',t';x'',t'')/{P_x'}^2(x',t';x'',t'')-y'^2}\\
+&\times\cosh\Biggl\{P_x'(x',t';x'',t'')\cdot(t''-t')\\
+&\qquad+\operatorname{arcsinh}\left(
+ y'\big/\sqrt{{P_y'}^2(x',t';x'',t'')/{P_x'}^2(x',t';x'',t'')-y'^2}
+\right)\Biggr\}.
+\end{aligned}
+\tag{17.2}
+\end{equation}
+\end{minipage}}
+
+% TODO: Check feedback.md
+Applying (13.1) at once, we have
+$\partial_{y'}\partial_{y''}\widetilde{S}_{ca}=\partial_{y'}P_y''(x',t';x'',t'')$.
+Thus, to find the left-hand side of this equation, which is an element of the Van-Vleck matrix, it suffices to find its right-hand side. To that end, partially differentiate both sides of (17.2) with respect to $y'$.
+
+% ======================================================================
+% 18 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S\,2\par
+
+\noindent\(\mathord{\cdot\mkern-5mu\mathop{\times}\limits^{\cdot}_{\cdot}\mkern-5mu\cdot}\) (17.1), (17.2)\quad Judging from the way they were derived, these two asymptotic equalities are valid through first order in $y''$. Thus their errors $\mathrm{Er}_1(x',y',t';x'',y'',t'')$ and $\mathrm{Er}_2(x',y',t';x'',y'',t'')$ will probably be expressed, respectively, as
+\[
+\sum_{\underline{k=2}}^{\infty} a_{1k}(x',y',t';x'',t'')\cdot(y'')^k,
+\qquad
+\sum_{\underline{k=2}}^{\infty} a_{2k}(x',y',t';x'',t'')\cdot(y'')^k,
+\]
+by Taylor expansions \underline{of second order in $y''$}. (Under the regularity assumption.) Furthermore, assume that these can be differentiated term by term with respect to each parameter. Then the following twelve equalities hold:
+\begin{align*}
+\lim_{\varepsilon\to0}\bigl(\partial_{y'}\mathrm{Er}_{1,2}\bigr)&=0, &
+\lim_{\varepsilon\to0}\bigl(\partial_{x'}\mathrm{Er}_{1,2}\bigr)&=0, &
+\lim_{\varepsilon\to0}\bigl(\partial_{t'}\mathrm{Er}_{1,2}\bigr)&=0.\\
+\underline{\displaystyle\lim_{\varepsilon\to0}\bigl(\partial_{y''}\mathrm{Er}_{1,2}\bigr)=0},\qquad&&
+\lim_{\varepsilon\to0}\bigl(\partial_{x''}\mathrm{Er}_{1,2}\bigr)&=0, &
+\lim_{\varepsilon\to0}\bigl(\partial_{t''}\mathrm{Er}_{1,2}\bigr)&=0
+\end{align*}
+
+Therefore, for the asymptotic equality obtained by partially differentiating both sides of (17.1) and (17.2) with respect to any one of $x',y',t',x'',y'',t''$ and joining the two sides by ``$\sim$,'' it can probably be said that there is no problem at all as long as we keep the following two points:
+\[
+\left\{\begin{aligned}
+&\text{\textcircled{1}\ Do not divide both sides by an infinitesimal quantity, and}\\
+&\text{\textcircled{2}\ Ultimately, use it with the restriction $\varepsilon\to0$.}
+\end{aligned}\right.
+\]
+
+% TODO: Check feedback.md
+\begin{align*}
+p_y''&\sim p_x'\sqrt{(p_y'/p_x')^2-y'^2}\,\cosh[*],
+\qquad *\mathrel{:\!\equiv}p_x'\cdot(t''-t')+
+\operatorname{arcsinh}\!\left(\frac{y'}{\sqrt{p_y'{}^2/p_x'{}^2-y'^2}}\right)\\
+\Rightarrow\quad (\partial_{y'}p_y'')&\sim
+\partial_{y'}\!\left(p_x'\sqrt{(p_y'/p_x')^2-y'^2}\cdot\cosh[*]\right)\\
+\Rightarrow\quad (\partial_{y'}p_y'')&\sim
+(\partial_{y'}p_x')\cdot\underline{\sqrt{(p_y'/p_x')^2-y'^2}}\cdot\underline{\cosh[*]}\\
+&\quad-\underline{p_x'\frac{1}{2\sqrt{(p_y'/p_x')^2-y'^2}}\cdot
+\left\{2(p_y'/p_x')\cdot
+\frac{(\partial_{y'}p_y')\cdot p_x'-p_y'(\partial_{y'}p_x')}{p_x'{}^2}-2y'\right\}}\cdot\underline{\cosh[*]}\\
+&\quad-p_x'\underline{\sqrt{(p_y'/p_x')^2-y'^2}}\cdot
+\underline{\partial_{y'}\bigl(\cosh[*]\bigr)}\qquad\sim0
+\end{align*}
+
+% TODO: Check feedback.md
+\[
+\left(\begin{aligned}
+&\text{Here,}\quad \bullet\quad
+\underline{\sqrt{(p_y'/p_x')^2-y'^2}}
+\to\boxed{p_y'/p_x'}\quad\text{as }y'\to0\\[0.7em]
+&\quad\bullet\quad\underline{\cosh(*)}\mathrel{:\!\equiv}
+\cosh\!\left\{p_x'\cdot(t''-t')+
+\operatorname{arcsinh}\!\left(\frac{y'}{\sqrt{(p_y'/p_x')^2-y'^2}}\right)\right\}
+\to\boxed{\cosh(p_x'\cdot t'')}\\[0.7em]
+&\quad\bullet\quad\underline{\frac{p_x'}{2\sqrt{(p_y'/p_x')^2-y'^2}}
+\left\{2(p_y'/p_x')\cdot
+\frac{(\partial_{y'}p_y')\cdot p_x'-p_y'(\partial_{y'}p_x')}{p_x'{}^2}-2y'\right\}}\\
+&\qquad\to\frac{p_x'}{(p_y'/p_x')}
+\left\{(p_y'/p_x')\cdot
+\frac{(\partial_{y'}p_y')\cdot p_x'-p_y'(\partial_{y'}p_x')}{p_x'{}^2}\right\}
+\quad\text{as }y'\to0\\
+&\qquad\to(\partial_{y'}p_y')-\frac{p_y'}{p_x'}\cdot(\partial_{y'}p_x')
+\to\boxed{\partial_{y'}p_y'}\quad\text{as }p_y'\to0
+\quad\left(\begin{gathered}
+\because\ \text{from p. }\text{\textcircled{37}}'\to\text{[unreadable]},\\
+\partial_{y'}p_x'\to0
+\end{gathered}\right)\\[0.7em]
+&\quad\bullet\quad\underline{\partial_{y'}\bigl(\cosh[*]\bigr)}
+=\bigl(\sinh[*]\bigr)\cdot\bigl(\partial_{y'}[*]\bigr)\\
+&\qquad=\sinh[*]\cdot\left\{(\partial_{y'}p_x')\cdot t''+
+\frac{1}{\sqrt{1+\dfrac{y'^2}{(p_y'/p_x')^2-y'^2}}}
+\frac{\sqrt{(p_y'/p_x')^2-y'^2}-y'\cdot\left(
+\dfrac{2(p_y'/p_x')\cdot\dfrac{(\partial_{y'}p_y')p_x'-p_y'(\partial_{y'}p_x')}{p_x'{}^2}-2y'}{2\sqrt{(p_y'/p_x')^2-y'^2}}
+\right)}{(p_y'/p_x')^2-y'^2}\right\}
+\end{aligned}\right)
+\]
+
+% ======================================================================
+% 19 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\(\S 2\)\par
+
+% The outer handwritten grouping marks extend from the following calculation through the boxed limit.
+% TODO: Check feedback.md
+\begin{align*}
+&\to \sinh[P_x't'']\cdot\Biggl\{(\partial_{y'}P_x')\cdot t''+{}\\
+&\qquad {}+1\cdot
+\frac{
+ (P_y'/P_x')-y'\cdot\left(
+ \dfrac{2(P_y'/P_x')\left\{\dfrac{(\partial_{y'}P_y')P_x'-P_y'(\partial_{y'}P_x')}{P_x'^2}\right\}-2y'}{2(P_y'/P_x')}
+ \right)
+}{(P_y'/P_x')^2}\Biggr\},\qquad \text{as }y'\to0
+\\[1ex]
+&\to \sinh[P_x't'']\cdot\Biggl\{(\partial_{y'}P_x')t''+\frac{1}{P_y'/P_x'}\\
+&\qquad {}-y'\cdot
+\frac{
+ (P_y'/P_x')\left\{\dfrac{(\partial_{y'}P_y')\cdot P_x'-P_y'\cdot(\partial_{y'}P_x')}{P_x'^2}\right\}-y'
+}{(P_y'/P_x')^3}\Biggr\}.
+\end{align*}
+
+% The inner handwritten grouping marks enclose the two figure-based notes below.
+% TODO: Check feedback.md
+\noindent\(\ast\)
+% FIGURE_1: x_min=238, y_min=378, x_max=618, y_max=519
+[[FIGURE_1]]
+
+\noindent Trajectory 1; trajectory 2.
+
+% TODO: Check feedback.md
+From the figure above, if, of the six independent variables $(x',y',t';x'',y'',t'')$, only $y'$ is changed by $y'\to y'+\delta y'$, there is an infinitesimal change from trajectory 1 to trajectory 2. At that time,
+\begin{equation*}
+ (\text{order of the change in }P_y')
+ \sim O\left(\frac{|(a-b)-a|}{t''}\right)
+ \sim O\left(\frac{\delta y'}{t''}\right).
+\end{equation*}
+Therefore, it can be seen that the order of magnitude is
+\begin{equation*}
+ \underline{\partial_{y'}P_y'
+ \sim O\left(\frac{\delta y'/t''}{\delta y'}\right)
+ \sim O(1/t'')\sim O(1)}.
+\end{equation*}
+
+% TODO: Check feedback.md
+\noindent\hfill\(\cdots\)\,\textcircled{\(\ast\)}\par
+\noindent\(\ast\)
+% FIGURE_2: x_min=224, y_min=617, x_max=587, y_max=765
+[[FIGURE_2]]
+
+% TODO: Check feedback.md
+From the figure above, it can be seen from the symmetry of the figure that the function of $y'$ given by $P_x'\bigl(y';\underbrace{x'=0,\ y''=0}_{\text{fixed}},x''\bigr)$ is an even function of $y'$. Thus its derivative with respect to $y'$ is an odd function. Consequently, it takes the value $\underline{\left.(\partial_{y'}P_x')\right|_{y'=0}}=0$.
+
+\begin{equation*}
+ \to \sinh[P_x't'']\cdot\left\{0+\frac{P_x'}{P_y'}+0\right\},\qquad \text{as }y'\to0
+ \qquad\to\boxed{\sinh[P_x't'']\cdot\frac{P_x'}{P_y'}},\qquad \text{as }y'\to0
+\end{equation*}
+
+% TODO: Check feedback.md
+\begin{equation*}
+\begin{aligned}
+\Rightarrow\;&(\partial_{y'}P_y'')-(\partial_{y'}P_x')\cdot\left(\frac{P_y'}{P_x'}\right)\cdot\cosh(P_x't'')
+ -(\partial_{y'}P_y')\cdot\cosh[P_x't'']\\
+ &{}-\not{P_x'}\cdot\left(\frac{\not{P_y'}}{\not{P_x'}}\right)\cdot\sinh[P_x't'']\cdot\left(\frac{P_x'}{\not{P_y'}}\right)\sim0
+\end{aligned}
+\end{equation*}
+
+% ======================================================================
+% 20 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill $p_2$\par
+
+\noindent(Furthermore, since $p_x't''\to x''$, as $y'\to0$, $p_y'\to0$)
+\begin{align*}
+\Rightarrow\;&(\partial_{y'}p_y'')
+ -(\partial_{y'}p_x')\cdot\left(\frac{p_y'}{p_x'}\right)\cosh(x'')
+ -(\partial_{y'}p_y')\cosh(x'')-p_x'\sinh(x'')\sim0
+\end{align*}
+\begin{equation}
+\underbrace{\Rightarrow\quad (\partial_{y'}p_y'')
+ -(\partial_{y'}p_y')\cosh(x'')-p_x'\sinh(x'')\sim0,
+ \quad\text{as }y'\to0,\ p_y'\to0}
+\tag*{\(\cdots(20.1)\)}
+\end{equation}
+
+Therefore, we see that to find $(\partial_{y'}p_y'')$, it suffices to find $(\partial_{y'}p_y')$.
+% TODO: Check feedback.md
+For that purpose, let us partially differentiate both sides of $\left.(16.3)\right|_{\text{with }y_{\mathrm{cl}}(t'')=t''}$ with respect to $y'$.
+
+% TODO: Check feedback.md
+\begin{align*}
+&y''-\sqrt{(p_y'/p_x')^2-y'^2}\,\sinh\left\{
+ \underbrace{p_x'(t''-t')+\operatorname{arcsinh}\left(
+ \frac{y}{\sqrt{(p_y'/p_x')^2-y'^2}}\right)}_{(\equiv:\ast)}
+ \right\}\sim0
+\\[4pt]
+\Rightarrow\;&0-\partial_{y'}\left(\sqrt{(p_y'/p_x')^2-y'^2}\cdot\sinh[\ast]\right)\sim0
+\\[4pt]
+\Rightarrow\;&\partial_{y'}\left(\sqrt{(p_y'/p_x')^2-y'^2}\right)\cdot\sinh[\ast]
+ +\sqrt{(p_y'/p_x')^2-y'^2}\,\cosh[\ast]\cdot\partial_{y'}[\ast]\sim0
+\end{align*}
+% TODO: Check feedback.md
+\begin{align*}
+\Rightarrow\;&
+\frac{2(p_y'/p_x')\left(\dfrac{(\partial_{y'}p_y')\cdot p_x'-p_y'\cdot(\partial_{y'}p_x')}{(p_x')^2}-2y'\right)}
+ {2\sqrt{(p_y'/p_x')^2-y'^2}}\cdot\sinh[\ast]
+\\[4pt]
+&+\sqrt{(p_y'/p_x')^2-y'^2}\,\cosh[\ast]
+\\[4pt]
+&\times\Biggl[(\partial_{y'}p_x')\cdot(t''-t')
+ +\frac{1}{1+\left(\dfrac{y'}{\sqrt{(p_y'/p_x')^2-y'^2}}\right)^2}
+\\[4pt]
+&\qquad\times\left(
+ \frac{1\cdot\sqrt{(p_y'/p_x')^2-y'^2}-y'\cdot\left\{
+ \dfrac{2(p_y'/p_x')\cdot\dfrac{(\partial_{y'}p_y')\cdot p_x'-y(\partial_{y'}p_x')}{ {p_x'}^{2}}-2y'}
+ {2\sqrt{(p_y'/p_x')^2-y'^2}}\right\}}
+ {(p_y'/p_x')^2-y'^2}\right)\Biggr]
+\\[4pt]
+&\sim0
+\end{align*}
+% TODO: Check feedback.md
+
+% ======================================================================
+% 21 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S\,2\par
+
+% TODO: Check feedback.md
+\begin{align*}
+&\Rightarrow
+\left(\frac{(\partial_{y'}p_y')}{p_x'}-\frac{p_y'}{p_x'}(\partial_{y'}p_x')\right)
+\sinh[p_x't'']\,\cdot
+\\
+&\quad{}+\left(\frac{p_y'}{p_x'}\right)\cdot
+\left(0+\frac{1}{1+0}\times
+\frac{(p_y'/p_x')-y'\left\{\dfrac{2(p_y'/p_x')\cdot\dfrac{(\partial_{y'}p_y')p_x'}{p_x^{2}}-2y'}{2p_y'/p_x'}\right\}}{(p_y'/p_x')^{2}}
+\right)\cosh[p_x't'']
+\\
+&\quad{}\sim 0
+\\[0.5em]
+% TODO: Check feedback.md
+&\Rightarrow
+\frac{(\partial_{y'}p_y')}{p_x'}\sinh[p_x't'']
++\frac{(p_y'/p_x')-y'\cdot\left\{\dfrac{(\partial_{y'}p_y')}{p_x'}-\dfrac{y'}{(p_y'/p_x')}\right\}}{(p_y'/p_x')^{1}}
+\cosh[p_x't'']
+\\
+&\quad{}\sim 0
+\\[0.5em]
+% TODO: Check feedback.md
+&\Rightarrow
+(\partial_{y'}p_y')\cdot
+\left(
+\underbrace{\frac{\sinh[p_x't'']}{p_x'}}_{(\sim O(1))}
+-\underbrace{\frac{y'}{p_y'}\cosh[p_x't'']}_{(\sim O(\varepsilon))}
+\right)
+\\
+&\quad{}+
+\left(1+\underbrace{\frac{(y')^{2}}{(p_y'/p_x')^{2}}}_{(\sim O(\varepsilon^{2}))}\right)
+\cosh[p_x't'']\sim 0
+\\[0.5em]
+&\Rightarrow
+(\partial_{y'}p_y')\left(\frac{\sinh[p_x't'']}{p_x'}\right)
++\cosh[p_x't'']\sim 0
+\qquad\left(\text{here }p_x't''=x''\right)
+\end{align*}
+\begin{equation}
+\Rightarrow (\partial_{y'}p_y')\sim -p_x'\coth(x'')\qquad\cdots
+\tag{21.1}
+\end{equation}
+
+% TODO: Check feedback.md
+Substituting (23.1) into (22.1).
+
+% TODO: Check feedback.md
+\begin{equation*}
+\partial_{y'}p_y''+p_x'\coth(x'')\cdot\cosh(x'')-p_x'\sinh(x'')\sim 0\qquad\qquad .
+\end{equation*}
+% TODO: Check feedback.md
+\begin{equation*}
+\left(
+\operatorname{costh}(x'')\cdot\cosh(x'')-\sinh(x'')
+=\frac{\cosh^{2}(x'')}{\sinh(x'')}-\frac{\sinh^{2}(x'')}{\sinh(x'')}
+=\frac{1}{\sinh(x'')}
+\right)
+\end{equation*}
+% TODO: Check feedback.md
+\begin{equation*}
+\Rightarrow\partial_{y'}p_y''\sim\frac{-p_x'}{\sinh(x'')}
+\sim-\frac{x''}{t''}\frac{1}{\sinh(x'')}
+\end{equation*}
+\begin{equation*}
+\boxed{\text{i.e.}\quad
+\partial_{y'}p_y''(x'',t'';x',t')_{\underline{\text{with }x'=y'=t'=y''=0}}
+=-\frac{x''}{t''}\frac{1}{\sinh(x'')}\quad\cdots\,(21.2)}
+\end{equation*}
+
+% ======================================================================
+% 22 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill $\text{\S}_2$\par
+
+% TODO: Check feedback.md
+\noindent\textbullet\ Next, find $\left(\partial_{x'}\partial_{x''}\widetilde{S}_{\mathrm{cl}}\right)_{\underline{\text{with }x'=y'=t'=y''=0}}$:
+\begin{align*}
+\left(\partial_{x'}\partial_{x''}\widetilde{S}_{\mathrm{cl}}\right)
+&=\left(\partial_{x''}\partial_{x'}\widetilde{S}_{\mathrm{cl}}\right)
+=-\partial_{x''}P_x'(x',t';x'',t'')\\
+&=-\lim_{\delta x''\to 0}\left\{
+\frac{\left(\dfrac{x''+\delta x''}{t''}\right)-\left(\dfrac{x''}{t''}\right)}{\delta x''}
+\right\}=-\frac{1}{t''}.
+\end{align*}
+\noindent i.e.
+% TODO: Check feedback.md
+\begin{equation*}
+\boxed{\left(\partial_{x'}\partial_{x''}\widetilde{S}_{\mathrm{cl}}\right)_{\underline{\text{with }x'=y''=t'=y''=0}}=-\frac{1}{t''}\qquad\cdots\,(22.1)}
+\end{equation*}
+
+\noindent\textbullet\ Furthermore, find $\left(\partial_{x'}\partial_{y''}\widetilde{S}_{\mathrm{cl}}\right)_{\underline{\text{with }x'=y'=t'=y''=0}}$:
+
+% TODO: Check feedback.md
+\begin{equation*}
+\left(\vcenter{\hbox{\begin{minipage}{0.9\linewidth}
+$\overset{\cdot}{\underset{\cdot}{\times}}$\quad
+$\partial_{x'}\partial_{y''}\widetilde{S}_{\mathrm{cl}}=\partial_{y''}\partial_{x'}\widetilde{S}_{\mathrm{cl}}=\partial_{y''}(-P_x')$, and for $P_x'\bigl(y'';\underbrace{x'=0,\,y'=0,\,x''}_{\text{fixed}}\bigr)$, by drawing [the figure] in the same way as the 2nd figure on P\textcircled{19} (interchanging $y'$ and $y''$), it follows from the symmetry of the figure that $P_x'(y'')$ is an even function of $y''$. Thus its $y''$ derivative is an odd function.
+Therefore $\left.\left(\partial_{y''}P_x'\right)\right|_{y''=0}=0$, but just to make sure, here we try to reproduce this result by calculation.
+\end{minipage}}}\right)
+\end{equation*}
+
+% TODO: Check feedback.md
+\begin{align}
+\left(\partial_{x'}\partial_{y''}\widetilde{S}_{\mathrm{cl}}\right)
+&=\partial_{x'}P_y''(x',t';x'',t'')\qquad\text{(substituting (17.2))}\notag\\
+&\sim\partial_{x'}\Biggl[
+P_x'(x',t';x'',t'')\sqrt{P_y^{\prime 2}(x',t';x'',t'')/P_x^{\prime 2}(x',t';x'',t'')-y^{\prime 2}}\notag\\
+&\qquad\times\cosh\Biggl\{P_x'(x',t';x'',t'')\cdot(t''-t')\notag\\
+&\qquad\qquad+\operatorname{Arcsinh}\biggl(y'/\sqrt{P_y^{\prime 2}(x',t';x'',t'')/P_x^{\prime 2}(x',t';x'',t'')-y^{\prime 2}}\biggr)\Biggr\}\Biggr]\notag\\
+&\sim\partial_{x'}\Bigl[P_y'(x',t';x'',t'')\cosh\bigl\{P_x'(x',t';x'',t'')\cdot t''\bigr\}\Bigr]\notag\\
+&\sim(\partial_{x'}P_y')\cdot\cosh(x'')+P_y'\cdot\partial_{x'}\cosh\bigl[P_x'(x',t';x'',t'')\cdot t''\bigr]\notag\\
+&\sim\underbrace{(\partial_{x'}P_y')}\cdot\cosh(x'')+P_y'\cdot\sinh(x'')\cdot\underbrace{(\partial_{x'}P_x')}\cdot t''\qquad\cdots\tag{22.2}
+\end{align}
+
+Therefore, find $\underbrace{(\partial_{x'}P_y')}$ and $\underbrace{(\partial_{x'}P_x')}$.\par
+First, find $(\partial_{x'}P_y')$. For that, let us use (17.1).
+% TODO: Check feedback.md
+\begin{equation*}
+\begin{aligned}
+y''&\sim (P_y'/P_x')\times\\[-0.3ex]
+&\quad\sinh\Biggl[\underbrace{P_x'\cdot(t''-t')+\operatorname{arcsinh}\left(\frac{y'}{\sqrt{P_y^{\prime 2}/P_x^{\prime 2}-y^{\prime 2}}}\right)}_{(\equiv\!:\star)}\Biggr]
+\end{aligned}
+\end{equation*}
+Operating on both sides with $\partial_{x'}$.
+% TODO: Check feedback.md
+
+% ======================================================================
+% 23 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S~2
+
+% TODO: Check feedback.md
+\begin{align*}
+0 &\sim \partial_{x'}\left\{\frac{p_y'\cdot\sinh(\star)}{p_x'}\right\} \\
+\Rightarrow\quad 0 &\sim
+\frac{\partial_{x'}\bigl(p_y'\cdot\sinh(\star)\bigr)\cdot p_x'
+-\bigl(p_y'\sinh(\star)\bigr)\cdot(\partial_{x'}p_x')}{(p_x')^2} \\
+\Rightarrow\quad 0 &\sim
+\underline{(\partial_{x'}p_y')}\cdot\sinh(\star)\cdot p_x' \\
+&\qquad {}+p_y'\cdot\cosh(\star)\cdot\boxed{(\partial_{x'}\star)}\cdot p_x' \\
+&\qquad {}-p_y'\sinh(\star)\cdot\underline{(\partial_{x'}p_x')}.
+\end{align*}
+
+% TODO: Check feedback.md
+\[
+\left(\begin{aligned}
+&\text{Here,} \\
+&\boxed{\partial_{x'}(\star)}
+=\partial_{x'}\left[p_x'\cdot(t''-t')
++\operatorname{arcsinh}\left(\frac{y'}{\sqrt{(p_y'/p_x')^2-y'^2}}\right)\right] \\
+&\quad =(t''-t')\cdot\underline{(\partial_{x'}p_x')} \\
+&\qquad {}+\frac{1}{1+\left(\dfrac{y'^2}{(p_y'/p_x')^2-y'^2}\right)}
+\times\left(-\frac{y'}{2}\right)
+\frac{2(p_y'/p_x')\cdot\left\{\dfrac{\underline{(\partial_{x'}p_y')}\cdot p_x'-p_y'\cdot\underline{\partial_{x'}p_x'}}{(p_x')^2}\right\}}
+{\left[(p_y'/p_x')^2-y'^2\right]^{3/2}} \\
+&\quad \sim\boxed{\begin{aligned}
+&(t''-t')\cdot\underline{(\partial_{x'}p_x')} \\
+&{}-\frac{y'}{\not{2}}\cdot\frac{\not{2}(p_y'/p_x')}{(p_y'/p_x')^3}\cdot
+\left\{\underline{(\partial_{x'}p_y')}\cdot\frac{1}{p_x'}
+-\frac{p_y'}{p_x'^2}\,\underline{(\partial_{x'}p_x')}\right\}
+\end{aligned}}
+\end{aligned}\right)
+\]
+
+% TODO: Check feedback.md
+\begin{align*}
+\sim {}&\underline{(\partial_{x'}p_y')}\cdot
+\Biggl[\underbrace{\sinh(x'')\cdot p_x'}_{\sim\Theta(1)}
+-\underbrace{\left(\frac{y'}{p_y'}\right)p_x'^2\cosh(x'')}_{\sim\Theta(\varepsilon)}\Biggr] \\
+&{}+\underline{(\partial_{x'}p_x')}\cdot
+\Biggl[-\underbrace{p_y'\sinh(x'')}_{\sim\Theta(\varepsilon)}
++\underbrace{\left(\frac{y'}{p_y'}\right)}_{\sim\Theta(\varepsilon)}\Biggr]
+\end{align*}
+
+\begin{equation}
+\underline{\displaystyle
+\Rightarrow\quad
+\underline{(\partial_{x'}p_y')}\sim\underline{(\partial_{x'}p_x')}
+\left(\frac{p_y'\sinh(x'')-(y'/p_y')}
+{\sinh(x'')\cdot p_x'-(y'/p_y')\cdot p_x'^2\cosh(x'')}\right)}
+\quad\cdots
+\tag{23.1}
+\end{equation}
+
+Substituting (23.1) into (22.2),
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+(22.2)\sim {}&\underline{(\partial_{x'}p_x')}\Biggl[
+\cosh(x'')\cdot\left(\frac{p_y'\sinh(x'')-y'/p_y'}
+{\sinh(x'')\cdot p_x'-(y'/p_y')p_x'^2\cdot\cosh(x'')}\right) \\
+&\qquad\qquad {}+p_y'\cdot\sinh(x'')\cdot t''\Biggr]
+\quad\cdots
+\end{aligned}
+\tag{23.2}
+\end{equation}
+
+% ======================================================================
+% 24 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill $\S 2$\par
+
+Next, find $\bigl(\partial_{x'}p_x'\bigr)_{\text{with }x'=y'=t'=y''=0}$.
+
+% FIGURE_1: x_min=143, y_min=212, x_max=423, y_max=358
+[[FIGURE_1]]
+
+\noindent Fig 24-1
+
+From the figure on the left,
+\begin{align*}
+\bigl(\partial_{x'}p_x'\bigr)_{\text{with }x'=y'=t'=y''=0}
+&=\lim_{\delta x'\to 0}\left\{
+\frac{\left(\dfrac{x''-\delta x'}{t''}\right)-\left(\dfrac{x''}{t''}\right)}{\delta x'}
+\right\}\\
+&=-\frac{1}{t''}.
+\end{align*}
+
+\noindent i.e.\quad
+$\displaystyle\underline{\bigl(\partial_{x'}p_x'\bigr)_{\text{with }x'=y'=t'=y''=0}=-\frac{1}{t''}}$
+
+Substitute this into (23.2).\qquad $(23.2)\sim$
+% TODO: Check feedback.md
+\begin{gather*}
+-\frac{1}{t''}\left[
+\begin{aligned}
+&\cosh(x'')\cdot\left(
+\frac{p_y'\sinh(x'')-y'/p_y'}{\sinh(x'')\cdot p_x'-(y'/p_y)p_x^{\prime 2}\cdot\cosh(x'')}
+\right)\\
+&{}+p_y'\cdot\sinh(x'')\cdot t''
+\end{aligned}
+\right]
+\end{gather*}
+% TODO: Check feedback.md
+\begin{align*}
+&\left(
+\begin{aligned}
+&\sim -\frac{1}{t''}\left[
+\begin{aligned}
+&\mathcal{O}(1)\cdot\left(\frac{\mathcal{O}(\varepsilon)+\mathcal{O}(\varepsilon)}{\mathcal{O}(1)+\mathcal{O}(\varepsilon)}\right)\\
+&{}+\mathcal{O}(\varepsilon)
+\end{aligned}
+\right]\\
+&\sim \mathcal{O}(\varepsilon)
+\end{aligned}
+\right)\\
+&\to 0\qquad(\text{as }\varepsilon\to 0)
+\end{align*}
+
+That is,
+% TODO: Check feedback.md
+\begin{equation*}
+\boxed{\left(\partial_{x'}\partial_{y''}\widetilde{N}_{ce}\right)_{\underline{\text{with }x'=y'=t'=y''=0}}=0\qquad\cdots\,(24.1)}
+\end{equation*}
+
+% ======================================================================
+% 25 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill $\S 2$\par
+
+\begingroup
+\def\PageBlue#1{\ifdefined\color{\color[rgb]{0.15,0.4,0.85}\underline{{\color{black}#1}}}\else\underline{#1}\fi}
+\def\PageOrange#1{\ifdefined\color{\color[rgb]{0.9,0.55,0.1}\underline{{\color{black}#1}}}\else\underline{#1}\fi}
+\def\PageOrder#1#2{\ifdefined\color{\color[rgb]{0.8,0.18,0.15}\underbrace{{\color{black}#1}}_{\sim O(#2)}}\else\underbrace{#1}_{\sim O(#2)}\fi}
+
+% TODO: Check feedback.md
+\noindent $\bullet$ Finally, find $(\partial_{y'}\partial_{x''}\widetilde{N_{\mathrm{cl}}})$ with $x'=y'=t'=y''=0$;
+
+% TODO: Check feedback.md
+\begin{quote}
+($\ast$ In this case too, since it is equal to $\partial_{y'}P_x''$, it is clear from the 2nd figure on p.~\textcircled{\scriptsize 19} that $P_x''(y')$ is an odd function of $y'$, so $\partial_{y'}P_x''=0$.
+
+Let us also write down the derivation by calculation, just in case.)
+\end{quote}
+
+% TODO: Check feedback.md
+\begin{equation}
+(\partial_{y'}\partial_{x''}\widetilde{N_{\mathrm{cl}}})
+=(\partial_{x''}\partial_{y'}\widetilde{N_{\mathrm{cl}}})
+=\partial_{x''}P_y'(x',t';x'',t'')\qquad\cdots
+\tag{25.1}
+\end{equation}
+
+To find the rightmost side of (25.1), operate with $\partial_{x''}$ on both sides of (17.1).
+
+% TODO: Check feedback.md
+\begin{align*}
+y'' &\sim
+\sqrt{\left\{P_y'(x',t';x'',t'')/P_x'(x',t';x'',t'')\right\}^{2}}
+\,\sinh\Biggl\{P_x'(x',t';x'',t'')\cdot(t''-t')\\
+&\qquad\qquad
++\operatorname{Arcsinh}\left(
+\frac{y'}{\sqrt{P_y^{\prime 2}(x',t';x'',t'')/P_x^{\prime 2}(x',t';x'',t'')-y^{\prime 2}}}
+\right)\Biggr\}.
+\end{align*}
+
+% TODO: Check feedback.md
+\begin{align*}
+\Rightarrow\quad 0
+&\sim \partial_{x''}\left(\frac{P_y'\sinh(\star)}{P_x'}\right)
+\qquad
+\star\mathrel{:\equiv}P_x'\cdot(t''-t')
++\operatorname{arcsinh}\left(\frac{y'}{\sqrt{(P_y'/P_x')^2-y^{\prime 2}}}\right)\\[4pt]
+&\sim
+\frac{\bigl[\PageBlue{(\partial_{x''}P_y')}\cdot\sinh(\star)
++P_y'\cosh(\star)\cdot(\partial_{x''}\star)\bigr]\cdot P_x'
+-P_y'\sinh(\star)\cdot\PageOrange{(\partial_{x''}P_x')}}{P_x^{\prime 2}}.
+\end{align*}
+
+% TODO: Check feedback.md
+\begin{equation*}
+\left(
+\begin{aligned}
+\text{Here}\quad (\partial_{x''}\star)
+&=\partial_{x''}\left(P_x'(t''-t')+\operatorname{Arcsinh}\left(\frac{y'}{\sqrt{(P_y'/P_x')^2-y^{\prime 2}}}\right)\right)\\
+&=\PageOrange{(\partial_{x''}P_x')}\cdot(t''-t')
++\frac{1}{1+\left(\dfrac{y^{\prime 2}}{(P_y'/P_x')^2-y^{\prime 2}}\right)}\times\\
+&\quad y''\left(-\frac12\right)
+\frac{1}{\bigl[(P_y'/P_x')^2-y^{\prime 2}\bigr]^{3/2}}
+\cdot\left[2(P_y'/P_x')\cdot
+\frac{\PageBlue{(\partial_{x''}P_y')}P_x'-P_y'\PageOrange{\partial_{x''}P_x'}}{P_x^{\prime 2}}\right]
+\end{aligned}
+\right)
+\end{equation*}
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\sim \PageBlue{(\partial_{x''}P_y')}
+\left[
+\PageOrder{\frac{\sinh(x'')}{P_x^{\prime 2}}}{1}
++\PageOrder{P_y'\cdot\left(\frac{\cosh(x'')}{P_x'}\right)}{\varepsilon}
+-\PageOrder{\left(\frac{y'}{P_y'}\right)\cdot\cosh(x'')}{\varepsilon}
+\right]\\[4pt]
+&\quad+\PageOrange{(\partial_{x''}P_x')}
+\left[
+\PageOrder{-P_y'\cdot\left(\frac{\sinh(x'')}{P_x^{\prime 2}}\right)}{\varepsilon}
++\PageOrder{P_y'\cosh(x'')P_x'\cdot t''}{\varepsilon}
++\PageOrder{\cosh(x'')P_x'\cdot y'}{\varepsilon^2}
+\right]\qquad\cdots
+\end{aligned}
+\tag{25.2}
+\end{equation}
+\endgroup
+
+% ======================================================================
+% 26 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent $\S\,2$
+
+Find $\left(\partial_{x''}P_x'\right)_{\text{with }x'=y'=t'=y''=0}$:
+
+% FIGURE_1 bounding box (0--1000): x_min=153, y_min=205, x_max=373, y_max=337
+[[FIGURE_1]]
+
+\noindent Fig 26-1
+
+From the figure on the left,
+\begin{align*}
+&\left(\partial_{x''}P_x'\right)_{\text{with }x'=y'=t'=y''=0}\\
+&\quad=\lim_{\delta x''\to 0}\left\{\frac{\left(\dfrac{x''+\delta x''}{t''}\right)-\left(\dfrac{x''}{t''}\right)}{\delta x''}\right\}\\
+&\quad=\frac{1}{t''}.
+\end{align*}
+
+\noindent i.e.
+\begin{equation*}
+\underline{\left(\partial_{x''}P_x'\right)_{\text{with }x'=y'=t'=y''=0}=\frac{1}{t''}}
+\end{equation*}
+
+Substituting this into (25.2), $(25.2)\sim$
+% TODO: Check feedback.md
+\begin{align*}
+&\sim \underline{\left(\partial_{x''}P_y'\right)}
+\left[
+\underbrace{\frac{\sinh(x'')}{P_x^{\prime 2}}}_{\sim O(1)}
++\underbrace{P_y'\cdot\left(\frac{\cosh(x'')}{P_x'}\right)}_{\sim O(\varepsilon)}
+-\underbrace{\left(\frac{y'}{P_y'}\right)\cdot\cosh(x'')}_{\sim O(\varepsilon)}\,.
+\right]\\
+&\quad+\frac{1}{t''}\left[
+\underbrace{-P_y'\cdot\left(\frac{\sinh(x'')}{P_x^{\prime 2}}\right)}_{\sim O(\varepsilon)}
++\underbrace{P_y'\cdot\cosh(x'')P_x'\cdot t''}_{\sim O(\varepsilon)}
++\underbrace{\cosh(x'')P_x'\cdot y'}_{\sim O(\varepsilon^2)}
+\right]
+\end{align*}
+
+\noindent i.e.
+% TODO: Check feedback.md
+\begin{equation*}
+\left(\partial_{x''}P_y'\right)\sim
+\frac{\displaystyle
+-\underbrace{\frac{1}{t''}}_{O(1)}\left[
+\underbrace{-P_y'\cdot\left(\frac{\sinh(x'')}{P_x^{\prime 2}}\right)}_{\sim O(\varepsilon)}
++\underbrace{P_y'\cdot\cosh(x'')P_x'\cdot t''}_{\sim O(\varepsilon)}
++\underbrace{\cosh(x'')P_x'\cdot y'}_{\sim O(\varepsilon^2)}
+\right]}{\displaystyle
+\left[
+\underbrace{\frac{\sinh(x'')}{P_x^{\prime 2}}}_{\sim O(1)}
++\underbrace{P_y'\cdot\left(\frac{\cosh(x'')}{P_x'}\right)}_{\sim O(\varepsilon)}
+-\underbrace{\left(\frac{y'}{P_y'}\right)\cdot\cosh(x'')}_{\sim O(\varepsilon)}\,.
+\right]}
+\quad\bigl(\sim O(\varepsilon)\bigr)
+\end{equation*}
+
+Therefore,
+% TODO: Check feedback.md
+\begin{equation*}
+\boxed{\left(\partial_{y'}\partial_{x''}\widetilde{S}_{\alpha}\right)_{\underline{x'=y'=t'=y''=0}}=0\qquad\cdots\,(26.1)}
+\end{equation*}
+
+% ======================================================================
+% 27 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill $\S\,2$\par
+
+% TODO: Check feedback.md
+\noindent$\bullet$ From the above discussion, the Van-Vleck matrix $\widetilde{D}_{\mathrm{cl}}$ that was the objective, \underline{with $x'=y'=t'=y''=0$}, is finally obtained as follows:
+
+% TODO: Check feedback.md
+\noindent\fbox{\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+\begin{equation}
+\begin{aligned}[b]
+&\left(
+\begin{aligned}
+&\text{Van-Vleck matrix on a classical periodic orbit in hyperbolic space} \\
+&\bigl(\widetilde{D}_{\mathrm{cl}}\bigr)_{\underline{\text{with }x'=y'=t'=y''=0}} \\[1ex]
+&\quad\coloneqq
+\begin{bmatrix}
+\bigl(\partial_{x'}\partial_{x''}\widetilde{S}_{\mathrm{cl}}\bigr) & \bigl(\partial_{x'}\partial_{y''}\widetilde{S}_{\mathrm{cl}}\bigr) \\
+\bigl(\partial_{y'}\partial_{x''}\widetilde{S}_{\mathrm{cl}}\bigr) & \bigl(\partial_{y'}\partial_{y''}\widetilde{S}_{\mathrm{cl}}\bigr)
+\end{bmatrix}_{\underline{\text{with }x'=y'=t'=y''=0}}
+\end{aligned}
+\right) \\[1ex]
+&\quad=
+\begin{bmatrix}
+-\dfrac{1}{t''} & 0 \\
+0 & -\dfrac{x''}{t''\sinh(x'')}
+\end{bmatrix}\quad\cdots
+\end{aligned}
+\tag{27.1}
+\end{equation}
+\end{minipage}}
+
+% ======================================================================
+% 28 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\hfill \S 2\par
+
+\begin{itemize}
+\item Using the Van-Vleck matrix $\widetilde{D}_{\mathrm{cl}}$, let us show the following lemma, which forms the foundation of this manuscript.
+\end{itemize}
+
+\noindent\fbox{%
+\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+\noindent Lemma $28.\star$
+
+% TODO: Check feedback.md
+\begin{align}
+&-\frac{\hbar^2}{2}g^{\prime\prime-1/2}\partial_a^{\prime\prime}
+\Bigl(g^{\prime\prime 1/2}g^{\prime\prime ab}\partial_b^{\prime\prime}
+\bigl\{g^{\prime\prime-1/4}g^{\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\bigr\}\Bigr)
+\notag\\
+&\quad = i\hbar\partial_t^{\prime\prime}
+\bigl\{g^{\prime\prime-1/4}g^{\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\bigr\}
+\notag\\
+&\qquad -\frac{\hbar^2}{2}(\mathrm{ER})
+\bigl\{g^{\prime\prime-1/4}g^{\prime-1/4}\sqrt{\widetilde{D}}\,e^{(i/\hbar)\widetilde{S}_{\mathrm{cl}}}\bigr\}
+\quad \underline{\text{with }x^{\prime}=y^{\prime}=t^{\prime}=y^{\prime\prime}=0}
+\notag\\[0.6em]
+&\text{where }\underset{\text{(error term)}}{\mathrm{ER.}}\equiv
+\left\{\frac{g^{\prime\prime-1/4}\partial_a^{\prime\prime}
+\Bigl(g^{\prime\prime 1/2}g^{\prime\prime ab}\partial_b^{\prime\prime}
+\bigl[g^{\prime\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\bigr]\Bigr)}
+{\sqrt{\widetilde{D}_{\mathrm{cl}}}}\right\}
+\tag*{$\cdots\ (28.0)$}
+\end{align}
+
+% TODO: Check feedback.md
+\begin{align}
+&\Rightarrow -\frac{\hbar^2}{2}\partial_{x^{\prime\prime}}^2
+\left\{\frac{1}{t^{\prime\prime}}
+\sqrt{\frac{x^{\prime\prime}}{\underbrace{\sinh(x^{\prime\prime})}_{\text{key factor}}}}
+\exp\left[\frac{i}{\hbar}\frac{x^{\prime\prime 2}}{2t^{\prime\prime}}\right]\right\}
+\notag\\
+&\quad = i\hbar\partial_{t^{\prime\prime}}
+\left\{\frac{1}{t^{\prime\prime}}
+\sqrt{\frac{x^{\prime\prime}}{\underline{\sinh(x^{\prime\prime})}}}
+\exp\left[\frac{i}{\hbar}\frac{x^{\prime\prime 2}}{2t^{\prime\prime}}\right]\right\}
+\notag\\
+&\qquad \underbrace{+i\hbar
+\left\{\frac{x^{\prime\prime}\coth(x^{\prime\prime})}{2t^{\prime\prime}}\right\}
+\left\{\frac{1}{t^{\prime\prime}}
+\sqrt{\frac{x^{\prime\prime}}{\underline{\sinh(x^{\prime\prime})}}}
+\exp\left[\frac{i}{\hbar}\frac{x^{\prime\prime 2}}{2t^{\prime\prime}}\right]\right\}}_{\text{(key term)}}
+\notag\\[1.2em]
+&\qquad \underbrace{-\frac{\hbar^2}{2}
+\left\{-\frac{1}{4x^{\prime\prime 2}}-\frac{1}{2x^{\prime\prime}}\coth(x^{\prime\prime})
++\frac{3}{4}\coth^2(x^{\prime\prime})-\frac{1}{2}\right\}
+\left\{\frac{1}{t^{\prime\prime}}\sqrt{\frac{x^{\prime\prime}}{\sinh(x^{\prime\prime})}}
+\exp\left[\frac{i}{\hbar}\frac{x^{\prime\prime 2}}{2t^{\prime\prime}}\right]\right\}}_{\text{(zeroing error term)}}
+\notag\\
+&\tag*{$\cdots\ (28.1)$}
+\end{align}
+\end{minipage}}
+
+% TODO: Check feedback.md
+\par\hfill [unreadable]
+
+% ======================================================================
+% 29 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S\,2\par
+\noindent proof)
+
+% TODO: Check feedback.md
+For the metric tensor $\{g_{ab}(\mathcal{X})\}_{\mathcal{X}\in\text{classical periodic orbit }(\equiv\colon\mathrm{c.p.o.})}$ obtained from Fig 16-0, its determinant $g(\mathcal{X})$, and their derivatives of order $\ell$, let us take note of the following equalities.
+
+\begin{equation}
+\tag{29.0}
+\left\{
+\begin{aligned}
+&\bullet\quad g_{ab}(\mathcal{X}\in\mathrm{c.p.o.})=g^{ab}(\mathcal{X}\in\mathrm{c.p.o.})=\begin{pmatrix}1&0\\0&1\end{pmatrix} \\
+&\bullet\quad g(\mathcal{X}\in\mathrm{c.p.o.})=1 \\
+&\bullet\quad \{\partial_x^\ell g^{ab}(\mathcal{X})\}_{\mathcal{X}\in\mathrm{c.p.o.}}=0\quad\text{for }\forall\ell\in\mathbb{N},\ \forall a,b\in\{1,2\} \\
+&\qquad\begin{aligned}[t]
+&\bigl(\because\ \text{It should be clear from the fact that the circumferential}\\
+&\phantom{\bigl(\because\ }\text{coordinate $x$ in Fig 16-0 is circularly symmetric in the $XY$ plane.}\bigr)
+\end{aligned} \\
+&\bullet\quad \{\partial_y g^{ab}(\mathcal{X})\}_{\mathcal{X}\in\mathrm{c.p.o.}}=0\quad\text{for }\forall a,b\in\{1,2\} \\
+&\qquad\begin{aligned}[t]
+&\bigl(\because\ \text{Since each $g^{ab}(\mathcal{X})$ is an even function in the $y$ direction,}\\
+&\phantom{\bigl(\because\ }\text{its first derivative is an odd function in the $y$ direction.}\bigr)
+\end{aligned} \\
+&\bullet\quad \{\partial_x^\ell g(\mathcal{X})\}_{\mathcal{X}\in\mathrm{c.p.o.}}=0\quad\text{for }\forall\ell\in\mathbb{N}, \\
+&\bullet\quad \{\partial_y g(\mathcal{X})\}_{\mathcal{X}\in\mathrm{c.p.o.}}=0
+\end{aligned}
+\right.
+\end{equation}
+
+% TODO: Check feedback.md
+Keeping these equations in mind, $(28.0\Leftrightarrow)$\qquad
+$\mathord{\overset{\cdot}{\underset{\cdot}{\cdot\!\times\!\cdot}}}$ $\widetilde{D}_{\mathrm{cl}}$ is the Van-Vleck determinant.
+
+% TODO: Check feedback.md
+\begin{equation*}
+\begin{aligned}
+&\left[
+\begin{aligned}
+&-\frac{\hbar^2}{2}\left\{
+\begin{aligned}
+&g^{\prime\prime-1/2}\,\partial_{x''}\left(g^{\prime\prime 1/2}\cdot g^{\prime\prime 11}\,\partial_{x''}\left\{g^{\prime\prime-1/4}g^{\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\right\}\right)\\
+&+g^{\prime\prime-1/2}\,\partial_{x''}\left(g^{\prime\prime 1/2}g^{\prime\prime 12}\,\partial_{y''}\left\{g^{\prime\prime-1/4}g^{\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\right\}\right)\\
+&+g^{\prime\prime-1/2}\,\partial_{y''}\left(g^{\prime\prime 1/2}g^{\prime\prime 21}\,\partial_{y''}\left\{g^{\prime\prime-1/4}g^{\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\right\}\right)\\
+&+g^{\prime\prime-1/2}\,\partial_{y''}\left(g^{\prime\prime 1/2}g^{\prime\prime 22}\,\partial_{y''}\left\{g^{\prime\prime-1/4}g^{\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\right\}\right)
+\end{aligned}
+\right\}\\[4pt]
+&+\frac{\hbar^2}{2}\left\{1/\sqrt{\widetilde{D}_{\mathrm{cl}}}\right\}\left\{
+\begin{aligned}
+&g^{\prime\prime-1/4}\,\partial_{x''}\left(g^{\prime\prime 1/2}g^{\prime\prime 11}\,\partial_{x''}\left\{g^{\prime\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\right\}\right)\\
+&+g^{\prime\prime-1/4}\,\partial_{x''}\left(g^{\prime\prime 1/2}g^{\prime\prime 12}\,\partial_{y''}\left\{g^{\prime\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\right\}\right)\\
+&+g^{\prime\prime-1/4}\,\partial_{y''}\left(g^{\prime\prime 1/2}g^{\prime\prime 21}\,\partial_{x''}\left\{g^{\prime\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\right\}\right)\\
+&+g^{\prime\prime-1/4}\,\partial_{y''}\left(g^{\prime\prime 1/2}g^{\prime\prime 22}\,\partial_{y''}\left\{g^{\prime\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\right\}\right)
+\end{aligned}
+\right\}\\
+&\qquad\left\{g^{\prime\prime-1/4}g^{\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\right\}
+\end{aligned}
+\right]_{\mathcal{X}',\mathcal{X}''\in\mathrm{c.p.o.}}\\[4pt]
+&\quad=i\hbar\,\partial_{t''}\left\{g^{\prime\prime-1/4}g^{\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\right\}_{\mathcal{X}',\mathcal{X}''\in\mathrm{c.p.o.}}
+\end{aligned}
+\end{equation*}
+
+% ======================================================================
+% 30 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S~2
+
+% TODO: Check feedback.md
+\begin{align}
+\Longleftrightarrow\quad &\left[
+\begin{aligned}
+&-\frac{\hbar^2}{2}\Bigl\{
+ \partial_{x''}^{2}\Bigl({g''}^{-1/4}{g'}^{-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\Bigr)\\
+&\qquad\qquad +\partial_{y''}^{2}\Bigl({g''}^{-1/4}{g'}^{-1/4}e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\Bigr)\Bigr\}\\
+&+\frac{\hbar^2}{2}\Bigl\{1/\sqrt{\widetilde{D}_{\mathrm{cl}}}\Bigr\}
+ \Bigl\{\partial_{x''}^{2}\Bigl({g''}^{-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\Bigr)
+ +\partial_{y''}^{2}\Bigl({g''}^{-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\Bigr)\Bigr\}\\
+&\quad\times\Bigl\{\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\Bigr\}
+\end{aligned}
+\right]_{x',x''\in\mathrm{c.p.o.}}\notag\\[0.5em]
+&=i\hbar\partial_{t''}\Bigl\{{g''}^{-1/4}{g'}^{-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\Bigr\}_{x',x''\in\mathrm{c.p.o.}}
+\qquad\cdots\tag{30.0}
+\end{align}
+
+% TODO: Check feedback.md
+(\textcircled{$\because$}\ By the symmetry of the space of definition in the $y''$ direction, one need only note that substituting $y''=0$ into the first derivative with respect to $y''$ yields $0$.)
+
+Let us find each element explicitly:
+\begin{itemize}
+\item First, from the preceding calculation,
+% TODO: Check feedback.md
+\begin{equation*}
+\boxed{\bigl\{\widetilde{D}_{\mathrm{cl}}\bigr\}_{\mathrm{c.p.o.}}
+ =\frac{x''}{(t'')^2\cdot\sinh(x'')}
+ \qquad\cdots\quad\text{(30.1)}}
+\end{equation*}
+
+\item Next,
+% TODO: Check feedback.md
+\begin{align*}
+\bigl(\widetilde{S}_{\mathrm{cl}}\bigr)_{\mathrm{c.p.o.}}
+ &=\Bigl(\bigl\{\widetilde{S}_{\mathrm{cl}}\bigr\}_{\mathrm{c.p.o.}}+Et''\Bigr)-Et''\\
+ &=\Biggl\{\int_{t'(=0)}^{t''}\mathrm{d}t\,\bigl(\bm{p}\cdot\dot{\bm{x}}-\mathcal{H}\bigr)_{\mathrm{c.p.o.}}+Et''\Biggr\}-Et''\\
+ &=\Biggl\{\int_{t'}^{t''}\mathrm{d}t\,\bm{p}\cdot\dot{\bm{x}}\Biggr\}_{\mathrm{c.p.o.}}-Et\\
+ &=\Biggl\{\int_{t'}^{t''}\mathrm{d}t\,\sqrt{2E}\,\frac{\mathrm{d}x}{\mathrm{d}t}\Biggr\}_{\mathrm{c.p.o.}}-Et
+\end{align*}
+\end{itemize}
+% TODO: Check feedback.md
+
+% ======================================================================
+% 31 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S\,2\par
+
+% TODO: Check feedback.md
+\begin{align*}
+&=\left\{\sqrt{2E}\int_{x(t')}^{x(t'')}\mathrm{d}x\right\}_{\mathrm{c.p.o.}}-Et''
+ =\sqrt{2E}\left(x''-\underset{(=0)}{x'}\right)-Et''\\
+&=\sqrt{2E}\,x''-\frac{1}{2}\left(\frac{x''}{t''}\right)^2t''
+ =\frac{x''}{t''}\,x''-\frac{1}{2}\frac{{x''}^{2}}{t''}
+ =\frac{1}{2}\frac{{x''}^{2}}{t''}.
+\end{align*}
+\noindent i.e.
+% TODO: Check feedback.md
+\begin{equation}
+\boxed{\left(\widetilde{\mathcal{S}}_{\mathrm{cl}}\right)_{\mathrm{c.p.o.}}=\frac{{x''}^{2}}{2t''}\qquad\cdots}
+\tag{31.1}
+\end{equation}
+
+\noindent\textbullet\ Using these,
+% TODO: Check feedback.md
+\begin{align*}
+&\left\{-\frac{\hbar^2}{2}\partial_{x''}^{2}\left({g''}^{-1/4}{g'}^{-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{\mathcal{S}}_{\mathrm{cl}}}\right)\right\}_{\mathrm{c.p.o.}}
+ =\left\{-\frac{\hbar^2}{2}\partial_{x''}^{2}\left(\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{\mathcal{S}}_{\mathrm{cl}}}\right)\right\}_{\mathrm{c.p.o.}}\\
+&\qquad=-\frac{\hbar^2}{2}\partial_{x''}^{2}\left(\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,e^{\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}}\right).
+\end{align*}
+\noindent i.e.
+% TODO: Check feedback.md
+\begin{equation}
+\boxed{\left\{-\frac{\hbar^2}{2}\partial_{x''}^{2}\left({g''}^{-1/4}{g'}^{-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{\mathcal{S}}_{\mathrm{cl}}}\right)\right\}_{\mathrm{c.p.o.}}
+=-\frac{\hbar^2}{2}\partial_{x''}^{2}\left(\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,e^{\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}}\right)\quad\cdots}
+\tag{31.2}
+\end{equation}
+
+\noindent\textbullet\ Furthermore,
+% TODO: Check feedback.md
+\begin{align*}
+&\left\{-\frac{\hbar^2}{2}\partial_{y''}^{2}\left({g''}^{-1/4}{g'}^{-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{\mathcal{S}}_{\mathrm{cl}}}\right)\right\}_{\mathrm{c.p.o.}}\\
+&=\left(-\frac{\hbar^2}{2}\right)\left\{\left(\partial_{y''}^{2}{g''}^{-1/4}\right)\cdot\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{\mathcal{S}}_{\mathrm{cl}}}
++\partial_{y''}^{2}\left(\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{\mathcal{S}}_{\mathrm{cl}}}\right)\right\}_{\mathrm{c.p.o.}}\\
+&=\left(-\frac{\hbar^2}{2}\right)\left\{
+\begin{aligned}
+&-\frac{1}{4}\left(\partial_{y''}^{2}g''\right)\left(\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{\mathcal{S}}_{\mathrm{cl}}}\right)\\
+&+\frac{1}{2}\frac{\left(\partial_{y''}^{2}\widetilde{D}_{\mathrm{cl}}\right)\cdot\sqrt{\widetilde{D}_{\mathrm{cl}}}-\left(\partial_{y''}\widetilde{D}_{\mathrm{cl}}\right)\left(\dfrac{\partial_{y''}\widetilde{D}_{\mathrm{cl}}}{2\sqrt{\widetilde{D}_{\mathrm{cl}}}}\right)}{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{\mathcal{S}}_{\mathrm{cl}}}\\
+&+\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{\mathcal{S}}_{\mathrm{cl}}}\,\frac{i}{\hbar}\left(\partial_{y''}^{2}\widetilde{\mathcal{S}}_{\mathrm{cl}}\right)
+\end{aligned}
+\right\}_{\mathrm{c.p.o.}}
+\end{align*}
+
+% TODO: Check feedback.md
+\noindent(
+[[FIGURE_1]]
+It suffices to calculate carefully, bearing in mind the values given in Fig(13.0) for the respective metric tensors and their derivatives.)
+% TODO: Check feedback.md
+
+% ======================================================================
+% 32 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S\,2
+
+% TODO: Check feedback.md
+\begin{align*}
+={}&\Biggl\{\frac{\hbar^{2}}{8}\bigl(\partial_{y''}^{2}g''\bigr)
+  \bigl(\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\bigr)\\
+ &\quad-\frac{\hbar^{2}}{4}
+  \left(\frac{\bigl(\partial_{y''}^{2}\widetilde{D}_{\mathrm{cl}}\bigr)\sqrt{\widetilde{D}_{\mathrm{cl}}}
+    -\bigl(\partial_{y''}\widetilde{D}_{\mathrm{cl}}\bigr)
+     \left(\dfrac{\partial_{y''}\widetilde{D}_{\mathrm{cl}}}{2\sqrt{\widetilde{D}_{\mathrm{cl}}}}\right)}{\widetilde{D}_{\mathrm{cl}}}\right)
+  e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\\
+ &\quad-\frac{\hbar^{2}}{2}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}
+      \frac{i}{\hbar}\bigl(\partial_{y''}^{2}\widetilde{S}_{\mathrm{cl}}\bigr)\Biggr\}_{\mathrm{c.p.o.}}
+\end{align*}
+
+% TODO: Check feedback.md
+\begin{equation}
+\boxed{\begin{aligned}
+ &\text{i.e.}\quad\left\{-\frac{\hbar^{2}}{2}\partial_{y''}^{2}
+   \left(g^{\prime\prime-1/4}g^{\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,
+   e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\right)\right\}_{\mathrm{c.p.o.}}=\\[3pt]
+ &\quad\Biggl\{\frac{\hbar^{2}}{8}\bigl(\partial_{y''}^{2}g''\bigr)
+   \bigl(\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\bigr)\\
+ &\qquad-\frac{\hbar^{2}}{4}
+  \left(\frac{\bigl(\partial_{y''}^{2}\widetilde{D}_{\mathrm{cl}}\bigr)\sqrt{\widetilde{D}_{\mathrm{cl}}}
+   -\bigl(\partial_{y''}\widetilde{D}_{\mathrm{cl}}\bigr)
+    \left(\dfrac{\partial_{y''}\widetilde{D}_{\mathrm{cl}}}{2\sqrt{\widetilde{D}_{\mathrm{cl}}}}\right)}{\widetilde{D}_{\mathrm{cl}}}\right)
+  e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\\
+ &\qquad\underline{-\frac{\hbar^{2}}{2}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}
+      \frac{i}{\hbar}\bigl(\partial_{y''}^{2}\widetilde{S}_{\mathrm{cl}}\bigr)}\Biggr\}_{\mathrm{c.p.o.}}\qquad\cdots\\[4pt]
+ &\qquad\left(\begin{gathered}
+     \ast\ \text{It is this term that becomes one of the greatest}\\
+     \text{keys of this manuscript.}
+   \end{gathered}\right)
+\end{aligned}}
+\tag{32.0}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{align*}
+&\bullet\ \left\{\frac{\hbar^{2}}{2}\left(\frac{1}{\sqrt{\widetilde{D}_{\mathrm{cl}}}}\right)
+ \left[\partial_{x''}^{2}\left(g^{\prime\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\right)\right]\cdot
+ \left(\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\right)\right\}_{\mathrm{c.p.o.}}\\
+&=\left\{\frac{\hbar^{2}}{2}\left(\frac{1}{\sqrt{\widetilde{D}_{\mathrm{cl}}}}\right)
+ \bigl(\partial_{x''}^{2}\sqrt{\widetilde{D}_{\mathrm{cl}}}\bigr)
+ \left(\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\right)\right\}_{\mathrm{c.p.o.}}\\
+&=\left\{\frac{\hbar^{2}}{2}\left(t''\sqrt{\frac{\sinh(x'')}{x''}}\right)
+ \left(\partial_{x''}^{2}\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\right)\cdot
+ \left(\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,e^{\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}}\right)\right\}\\
+&=\frac{\hbar^{2}}{2}\left\{-\frac{1}{4{x''}^{2}}-\frac{1}{2x''}\coth(x'')+\frac{3}{4}\coth^{2}(x'')-\frac{1}{2}\right\}
+ \left\{\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,e^{\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}}\right\}.
+\end{align*}
+\noindent i.e.
+
+% TODO: Check feedback.md
+\begin{equation}
+\boxed{\begin{aligned}
+ &\left\{\frac{\hbar^{2}}{2}\left(\frac{1}{\sqrt{\widetilde{D}_{\mathrm{cl}}}}\right)
+  \left[\partial_{x''}^{2}\left(g^{\prime\prime-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\right)\right]\cdot
+  \left(\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\right)\right\}_{\mathrm{c.p.o.}}\\
+ &\quad=\frac{\hbar^{2}}{2}\left\{-\frac{1}{4{x''}^{2}}-\frac{1}{2x''}\coth(x'')+\frac{3}{4}\coth^{2}(x'')-\frac{1}{2}\right\}\\
+ &\qquad\quad\times\left\{\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,e^{\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}}\right\}\quad\cdots
+\end{aligned}}
+\tag{32.1}
+\end{equation}
+
+% ======================================================================
+% 33 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S\,2
+
+% TODO: Check feedback.md
+\begin{align*}
+\bullet\quad &\left\{\frac{\hbar^2}{2}\left(\frac{1}{\sqrt{\widetilde D_a}}\right)
+\left[\partial_{y''}^{2}\left({g''}^{-1/4}\sqrt{\widetilde D_a}\right)\right]\cdot
+\left(\sqrt{\widetilde D_a}\,e^{\frac{i}{\hbar}\widetilde S_a}\right)\right\}_{\mathrm{C.P.O.}}
+\\
+&=\left\{\frac{\hbar^2}{2}\left(\frac{1}{\sqrt{\widetilde D_a}}\right)
+\left(-\frac14\left[\partial_{y''}^{2}g''\right]\sqrt{\widetilde D_a}
++\frac{(\partial_{y''}^{2}\widetilde D_a)\sqrt{\widetilde D_a}
+-(\partial_{y''}\widetilde D_a)\left(\dfrac{\partial_{y''}\widetilde D_a}{2\sqrt{\widetilde D_a}}\right)}{2\widetilde D_a}\right)
+\left(\sqrt{\widetilde D_a}\,e^{\frac{i}{\hbar}\widetilde S_a}\right)\right\}_{\mathrm{C.P.O.}}
+\\
+&=\left\{-\frac{\hbar^2}{8}(\partial_{y''}^{2}g'')\left(\sqrt{\widetilde D_a}\,e^{\frac{i}{\hbar}\widetilde S_a}\right)
++\frac{\hbar^2}{4}\left(\frac{(\partial_{y''}^{2}\widetilde D_a)\sqrt{\widetilde D_a}
+-(\partial_{y''}\widetilde D_a)\left(\dfrac{\partial_{y''}\widetilde D_a}{2\sqrt{\widetilde D_a}}\right)}{2\widetilde D_a}\right)e^{\frac{i}{\hbar}\widetilde S_a}\right\}_{\mathrm{C.P.O.}}.
+\end{align*}
+i.e.
+% TODO: Check feedback.md
+\begin{equation}
+\boxed{\begin{aligned}
+&\left\{\frac{\hbar^2}{2}\left(\frac{1}{\sqrt{\widetilde D_a}}\right)
+\left[\partial_{y''}^{2}\left({g''}^{-1/4}\sqrt{\widetilde D_a}\right)\right]\cdot
+\left(\sqrt{\widetilde D_a}\,e^{\frac{i}{\hbar}\widetilde S_a}\right)\right\}_{\mathrm{C.P.O.}}
+\\
+&=\left\{-\frac{\hbar^2}{8}(\partial_{y''}^{2}g'')\left(\sqrt{\widetilde D_a}\,e^{\frac{i}{\hbar}\widetilde S_a}\right)
++\frac{\hbar^2}{4}\left(\frac{(\partial_{y''}^{2}\widetilde D_a)\sqrt{\widetilde D_a}
+-(\partial_{y''}\widetilde D_a)\left(\dfrac{\partial_{y''}\widetilde D_a}{2\sqrt{\widetilde D_a}}\right)}{2\widetilde D_a}\right)e^{\frac{i}{\hbar}\widetilde S_a}\right\}_{\mathrm{C.P.O.}}\quad\cdots
+\end{aligned}}
+\tag{33.1}
+\end{equation}
+
+\noindent\(\bullet\)\quad Substituting (30.1)--(33.1) into (31.0), we obtain the following equation.
+
+% TODO: Check feedback.md
+\begin{equation*}
+\begin{aligned}
+&\left\{
+\begin{aligned}
+&-\frac{\hbar^2}{2}\,\partial_{x''}^{2}\left(\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,e^{\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}}\right)\\
+&+\left\{\begin{aligned}
+&\frac{\hbar^2}{8}(\partial_{y''}^{2}g'')\left(\sqrt{\widetilde D_a}\,e^{\frac{i}{\hbar}\widetilde S_a}\right)
+-\frac{\hbar^2}{4}\left(\frac{(\partial_{y''}^{2}\widetilde D_a)\sqrt{\widetilde D_a}
+-(\partial_{y''}\widetilde D_a)\left(\dfrac{\partial_{y''}\widetilde D_a}{2\sqrt{\widetilde D_a}}\right)}{\widetilde D_a}\right)e^{\frac{i}{\hbar}\widetilde S_a}\\
+&\underbrace{-\frac{\hbar^2}{2}\sqrt{\widetilde D_a}\,e^{\frac{i}{\hbar}\widetilde S_a}\,\frac{i}{\hbar}(\partial_{y''}^{2}\widetilde S_a)}_{\text{(key term)}}
+\end{aligned}\right\}
+\end{aligned}
+\right\}_{\mathrm{C.P.O.}}
+\\[4pt]
+&+\left\{
+\begin{aligned}
+&\frac{\hbar^2}{2}\left\{-\frac{1}{4{x''}^{2}}-\frac{1}{2x''}\coth(x'')+\frac34\coth^2(x'')-\frac12\right\}
+\left\{\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,e^{\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}}\right\}\\
+&+\left\{-\frac{\hbar^2}{8}(\partial_{y''}^{2}g'')\left(\sqrt{\widetilde D_a}\,e^{\frac{i}{\hbar}\widetilde S_a}\right)
++\frac{\hbar^2}{4}\left(\frac{(\partial_{y''}^{2}\widetilde D_a)\sqrt{\widetilde D_a}
+-(\partial_{y''}\widetilde D_a)\left(\dfrac{\partial_{y''}\widetilde D_a}{2\sqrt{\widetilde D_a}}\right)}{2\widetilde D_a}\right)e^{\frac{i}{\hbar}\widetilde S_a}\right\}
+\end{aligned}
+\right\}_{\mathrm{C.P.O.}}
+\\[4pt]
+&=i\hbar\,\partial_{t''}\left\{{g''}^{-1/4}{g'}^{-1/4}\sqrt{\widetilde D_a}\,e^{\frac{i}{\hbar}\widetilde S_a}\right\}_{\mathrm{C.P.O.}}
+\end{aligned}
+\end{equation*}
+
+% TODO: Check feedback.md
+\noindent($\ast$\enspace Note the fact that (35.0) and (36.1), which sprang forth from completely separate places, cancel each other out neatly, and that from each of them the most important key term of this manuscript,
+\begin{equation*}
+\underline{\left\{-\frac{\hbar^2}{2}\sqrt{\widetilde D_a}\,e^{\frac{i}{\hbar}\widetilde S_a}\,\frac{i}{\hbar}\partial_{y''}^{2}\widetilde S_a\right\}_{\mathrm{C.P.O.}}},
+\end{equation*}
+naturally emerges.)
+
+% ======================================================================
+% 34 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent $\S\,2$
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\Longleftrightarrow\quad -\frac{\hbar^2}{2}\,\partial_{x''}^{2}
+ \left(\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,e^{\frac{i}{\hbar}\frac{x''^{2}}{2t''}}\right)_{\mathrm{c.p.o.}}\\
+&\quad= i\hbar\,\partial_{t''}\left\{(g'')^{-1/4}(g')^{-1/4}\sqrt{D_a}\,e^{\frac{i}{\hbar}\widetilde S_a}\right\}_{\mathrm{c.p.o.}}
+ +\left\{\underbrace{\frac{\hbar^2}{2}\sqrt{D_a}\,e^{\frac{i}{\hbar}\widetilde S_a}\,\frac{i}{\hbar}\left(\partial_{y''}^{2}\widetilde S_a\right)}_{\text{(key term)}}\right\}_{\mathrm{c.p.o.}}\\
+&\qquad\underbrace{-\frac{\hbar^2}{2}\left\{-\frac{1}{4x''^{2}}-\frac{1}{2x''}\coth(x'')+\frac{3}{4}\coth^{2}(x'')-\frac{1}{2}\right\}
+ \left\{\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,e^{\frac{i}{\hbar}\frac{x''^{2}}{2t''}}\right\}_{\mathrm{c.p.o.}}}_{\text{(quantization error term)}}\qquad\cdots
+\end{aligned}
+\tag{34.1}
+\end{equation}
+
+\begin{itemize}
+\item The only work remaining is to find the factor $\left(\partial_{y''}^{2}\widetilde S_a\right)_{\mathrm{c.p.o.}}$ in the key term. Once again, note the following equation (34.2).
+\end{itemize}
+
+% TODO: Check feedback.md
+\begin{align*}
+P_y''(x',t';x'',t'')
+&\sim P_x'(x',t'\mid x'',t'')\sqrt{P_y'^{2}(x',t';x'',t'')/P_x'^{2}(x',t';x'',t'')-y'^{2}}\\
+&\quad\times\cosh\!\left\{P_x'(x',t';x'',t'')\cdot(t''-t')
+ +\operatorname{Arcsinh}\!\left(y'/\sqrt{P_y'^{2}(x',t';x'',t'')/P_x'^{2}(x',t';x'',t'')-y'^{2}}\right)\right\}.
+\end{align*}
+
+Operating with $\partial_{y''}$ on both sides.
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\Rightarrow\quad \partial_{y''}P_y''
+&\sim \frac{P_x'\cdot 2P_y'\cdot(1/P_x'^{2})\cdot\partial_{y''}P_y'\mathclose{)}}{2\sqrt{\square}}\cosh(\sim\!\sim)\\
+&\quad-P_x'\sqrt{\square}\,\sinh(\sim\!\sim)
+ \left(\frac{\dfrac{y'\cdot 2P_y'(1/P_x'^{2})(\partial_{y''}P_y')}{2\sqrt{\square}}}{1+(y'/\sqrt{\square})}\right)\qquad\cdots
+\end{aligned}
+\tag{34.2}
+\end{equation}
+
+% TODO: Check feedback.md
+\[
+\left(\begin{aligned}
+\text{Where}\quad \sim\!\sim &\coloneqq P_x'(t''-t)+\operatorname{arc\,sinh}(y'/\sqrt{\square})\\
+\square &\coloneqq (P_y'/P_x')^{2}-y'^{2}
+\end{aligned}\right)
+\]
+
+When $y'\to 0$, the second term on the right-hand side of equation (34.2) $\to 0$. Furthermore, the following holds for the first term.
+
+% TODO: Check feedback.md
+\begin{align*}
+\frac{P_x'\cdot 2P_y'\cdot(1/P_x'^{2})\cdot\partial_{y''}P_y'\mathclose{)}}{2\sqrt{(P_y'/P_x')^{2}-y'^{2}}}\cosh(\sim\!\sim)
+&\sim \frac{P_y'}{P_x'}\cdot\frac{P_x'}{P_y'}(\partial_{y''}P_y')\cosh(\sim\!\sim)\\
+&\sim (\partial_{y''}P_y')\cosh(x'').
+\end{align*}
+
+Substituting these into (34.2), (34.2) $\Rightarrow$
+\begin{equation}
+\partial_{y''}P_y''\sim (\partial_{y''}P_y')\cdot\cosh(x'')\qquad\cdots
+\tag{34.3}
+\end{equation}
+
+% ======================================================================
+% 35 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S\,2
+
+Furthermore,
+% TODO: Check feedback.md
+\begin{equation*}
+\partial_{y''}P_y'
+=\left\{\partial_{y''}\left(-\partial_{y'}\widetilde{S}_{\mathrm{cl}}\right)\right\}_{\mathrm{c.p.o.}}
+=-\left(\partial_{y'}\partial_{y''}\widetilde{S}_{\mathrm{cl}}\right)_{\mathrm{c.p.o.}}
+=-\left(\partial_{y'}P_y''\right)_{\mathrm{c.p.o.}}
+\end{equation*}
+We had already found the rightmost side of this.
+\begin{equation*}
+\text{i.e.}\quad -\left(\partial_{y'}P_y''\right)_{\mathrm{c.p.o.}}
+=x''/\{t''\sinh(x'')\}
+\end{equation*}
+% TODO: Check feedback.md
+
+Substituting this into (34.3),
+\begin{align}
+\partial_{y''}P_y'' &\sim (x''/t'')\coth(x'') \notag\\
+\text{i.e.}\quad \left(\partial_{y''}^{2}\widetilde{S}_{\mathrm{cl}}\right)_{\mathrm{c.p.o.}}
+&\sim (x''/t'')\coth(x'')\qquad\cdots \tag{35.1}
+\end{align}
+
+% TODO: Check feedback.md
+Finally, substituting (35.1) into (34.1) $\sim\!\!\sim\!\!\sim$, we obtain the following conclusion.
+\begin{equation}
+\begin{aligned}
+&-\frac{\hbar^2}{2}\partial_{x''}^{2}
+\left(\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,e^{\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}}\right)_{\mathrm{c.p.o.}}
+\\[4pt]
+&=i\hbar\partial_{t''}\left\{{g''}^{-1/4}{g'}^{-1/4}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\right\}_{\mathrm{c.p.o.}}
++\underbrace{\left\{\frac{\hbar^2}{2}\sqrt{\widetilde{D}_{\mathrm{cl}}}\,e^{\frac{i}{\hbar}\widetilde{S}_{\mathrm{cl}}}\frac{i}{\hbar}\left(\frac{x''\cdot\coth(x'')}{t''}\right)\right\}}_{\text{(key term)}}{}_{\mathrm{c.p.o.}}
+\\[4pt]
+&\quad\underbrace{-\frac{\hbar^2}{2}\left\{-\frac{1}{4{x''}^{2}}-\frac{1}{2x''}\coth(x'')+\frac{3}{4}\coth^2(x'')-\frac{1}{2}\right\}\left\{\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,e^{\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}}\right\}_{\mathrm{c.p.o.}}}_{\text{(zeroing error term)}}\qquad\cdots
+\end{aligned}
+\tag{35.2}
+\end{equation}
+
+\hfill$ /\!/$
+% TODO: Check feedback.md
+
+% ======================================================================
+% 36 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S~2\par
+
+\begin{itemize}
+\item
+% TODO: Check feedback.md
+Now, as for (53.2), which was obtained in this way through a somewhat lengthy process, everything depends on how we interpret this equation from here on.
+
+It is clear at a glance that the presence of the (second term $+$ third term) on the right-hand side breaks the form of the Schr\"odinger equation. So, setting aside the matter of its imaginary character, let us for the moment interpret these two terms as a Potential. That is, (53.2) $\Longleftrightarrow$
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\left[
+-\frac{\hbar^{2}}{2}\partial_{x''}^{2}
++\underbrace{\left(
+\begin{aligned}
+&-i\hbar\frac{x''\coth(x'')}{2t''}
++\frac{\hbar^{2}}{2}\biggl\{-\frac{1}{4{x''}^{2}}
+-\frac{1}{2x''}\coth(x'')\vphantom{\biggr\}}\\
+&\qquad\qquad\qquad\qquad
++\frac{3}{4}\coth^{2}(x'')-\frac{1}{2}\biggr\}
+\end{aligned}
+\right)}_{\text{(potential)}}
+\right]\\
+&\qquad\left\{\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}
+\exp\left[\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}\right]\right\}\\
+&\quad=i\hbar\partial_{t''}\left\{\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}
+\exp\left[\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}\right]\right\}\quad\cdots
+\end{aligned}
+\tag{36.1}
+\end{equation}
+and thus the Schr\"odinger-equation character is formally restored.
+
+Here, since the second Potential term is a higher-order infinitesimal in $\hbar$ compared with the first Potential term, we move the second term outside the Schr\"odinger form for now and regard it as an error term. i.e.\ (36.1) $\Longleftrightarrow$
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\underbrace{\left[
+-\frac{\hbar^{2}}{2}\partial_{x''}^{2}
++\underbrace{\left(-i\hbar\frac{x''\coth(x'')}{2t''}\right)}_{\text{(potential)}}
+\right]}_{\text{non-Hermitian Hamiltonian}}
+\left\{\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}
+\exp\left[\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}\right]\right\}\\
+&\quad=i\hbar\partial_{t''}\left\{\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}
+\exp\left[\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}\right]\right\}
++\bigl(\text{error term of }\theta(\hbar^{2})\bigr)\quad\cdots
+\end{aligned}
+\tag{36.2}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation*}
+\left(
+\begin{aligned}
+&\text{Where (error term)}\mathrel{:\equiv}
+-\frac{\hbar^{2}}{2}\left\{-\frac{1}{4{x''}^{2}}
+-\frac{1}{2x''}\coth(x'')+\frac{3}{4}\coth^{2}(x'')-\frac{1}{2}\right\}\\
+&\qquad\times\left\{\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}
+\exp\left[\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}\right]\right\}
+\end{aligned}
+\right)
+\end{equation*}
+
+\item
+The Hamiltonian in equation (36.2) is \textbf{non-Hermitian}, and for that reason it is incompatible with the Hilbert--P\'{o}lya conjecture and has no compatibility at all with normal physics.
+
+% TODO: Check feedback.md
+However, as was also explained in the intoroduction, if this equation [unreadable]
+\end{itemize}
+
+% ======================================================================
+% 37 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S~2\par
+
+% TODO: Check feedback.md
+As long as it is used within the integral of the integration operator:
+$\displaystyle\int_{-\infty}^{\infty} dx''\,\biggl($
+[[FIGURE_1]]
+% FIGURE_1 bbox: x_min=283, y_min=196, x_max=353, y_max=241
+$\biggr)\left(-2i\frac{R}{2t''\hbar}\right)$,
+it was the case that the product object of the factor
+$\exp\left[\frac{i}{\hbar}\frac{x''^{2}}{2t''}\right]$ and
+$\biggl\{\biggl($
+[[FIGURE_2]]
+% FIGURE_2 bbox: x_min=480, y_min=245, x_max=532, y_max=273
+$\biggr)\left(-2i\frac{R}{2t''\hbar}\right)\biggr\}$
+converges to $\delta(\xi-R)$ as $\hbar\to 0$.
+
+In other words, within the same integration operator, as $\hbar\to 0$, in effect only the neighborhood of $x''\sim R$ contributes to the integration, that is, has meaning.
+
+Taking this fact into consideration, let us consider changing the Potential from
+\[
+\left(-i\hbar\frac{x''\coth(x'')}{2t''}\right)
+\quad\text{to}\quad
+\left(-i\hbar\frac{x''\coth(x'')-R\coth(R)}{2t''}\right)
+\]
+while keeping the Schrödinger form.
+
+Let us try the following trick:
+
+% TODO: Check feedback.md
+``Multiply both sides of equation (36.2) by the factor
+$\underline{\left[\int_c^{t''} dA\,\left(\frac{1}{2A}\right)\bigl(R\coth(R)\bigr)\right]}$
+($c$ is an arbitrary real constant that cancels in the equation as a whole).''
+
+Then, left-hand side $\longrightarrow$
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\underline{\exp\left[\int_c^{t''} dA\,\left(\frac{1}{2A}\right)\bigl(R\coth(R)\bigr)\right]}\\
+&\qquad\times\left[
+\left\{-\frac{\hbar^2}{2}\partial_{x''}^{2}-i\hbar\frac{x''\coth(x'')}{2t''}\right\}
+\left\{\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,\exp\left[\frac{i}{\hbar}\frac{x''^{2}}{2t''}\right]\right\}
+\right]\\
+&=\left[-\frac{\hbar^2}{2}\partial_{x''}^{2}-i\hbar\frac{x''\coth(x'')}{2t''}\right]
+\biggl[\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\,\exp\left[\frac{i}{\hbar}\frac{x''^{2}}{2t''}\right]\\
+&\hspace{6em}\underline{\exp\left[\int_c^{t''} dA\,\left(\frac{1}{2A}\right)\bigl(R\coth(R)\bigr)\right]}\biggr]
+\end{aligned}
+\tag*{$\cdots$ (37.1)}
+\end{equation}
+
+% TODO: Check feedback.md
+On the other hand, as for the right-hand side, let us transform it, paying attention to the following equation (the equality of the two sides of this equation should be clear).
+
+% ======================================================================
+% 38 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent p2
+
+% TODO: Check feedback.md
+\begin{align}
+\text{Right-hand side}\;\to{}&
+\underline{\exp\!\left[\int_C^{t''}\mathrm{d}A\left(\frac{1}{2A}\right)\left(R\coth(R)\right)\right]}
+\,i\hbar\,\partial t''\left(\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\exp\!\left[\frac{i}{\hbar}\frac{x^{\prime\prime 2}}{2t''}\right]\right)\notag\\
+&+\underline{\exp\!\left[\int_C^{t''}\mathrm{d}A\left(\frac{1}{2A}\right)\left(R\coth(R)\right)\right]}
+\left(\begin{aligned}
+&\frac{\hbar^2}{2}\left\{-\frac{1}{4x^{\prime\prime 2}}-\frac{1}{2x''}\coth(x'')+\frac{3}{4}\coth^2(x'')-\frac{1}{2}\right\}\\
+&\times\left\{\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\exp\!\left[\frac{i}{\hbar}\frac{x^{\prime\prime 2}}{2t''}\right]\right\}
+\end{aligned}\right)\notag\\
+={}&i\hbar\,\partial t''\left(\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\exp\!\left[\frac{i}{\hbar}\frac{x^{\prime\prime 2}}{2t''}\right]
+\underline{\exp\!\left[\int_C^{t''}\mathrm{d}A\left(\frac{1}{2A}\right)\left(R\coth(R)\right)\right]}\right)\notag\\
+&-i\hbar\left(\frac{R\coth(x'')}{2t''}\right)
+\left(\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\exp\!\left[\frac{i}{\hbar}\frac{x^{\prime\prime 2}}{2t''}\right]
+\underline{\exp\!\left[\int_C^{t''}\mathrm{d}A\left(\frac{1}{2A}\right)\left(R\coth(R)\right)\right]}\right)\notag\\
+&-\left(\begin{aligned}
+&\frac{\hbar^2}{2}\left\{-\frac{1}{4x^{\prime\prime 2}}-\frac{1}{2x''}\coth(x'')+\frac{3}{4}\coth^2(x'')-\frac{1}{2}\right\}\\
+&\times\left\{\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\exp\!\left[\frac{i}{\hbar}\frac{x^{\prime\prime 2}}{2t''}\right]
+\underline{\exp\!\left[\int_C^{t''}\mathrm{d}A\left(\frac{1}{2A}\right)\left(R\coth(R)\right)\right]}\right\}
+\end{aligned}\right)\quad\cdots\tag{38.1}
+\end{align}
+
+Therefore, $\text{right-hand side of (37.1)}=\text{right-hand side of (38.1)}$ holds. i.e., $(36.2)\Rightarrow$
+
+% TODO: Check feedback.md
+\begin{align}
+&\left[-\frac{\hbar^2}{2}\partial x^{\prime\prime 2}-i\hbar\frac{x''\coth(x'')}{2t''}\right]
+\left[\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\exp\!\left[\frac{i}{\hbar}\frac{x^{\prime\prime 2}}{2t''}\right]
+\underline{\exp\!\left[\int_C^{t''}\mathrm{d}A\left(\frac{1}{2A}\right)\left(R\coth(R)\right)\right]}\right]\notag\\
+={}&i\hbar\,\partial t''\left(\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\exp\!\left[\frac{i}{\hbar}\frac{x^{\prime\prime 2}}{2t''}\right]
+\underline{\exp\!\left[\int_C^{t''}\mathrm{d}A\left(\frac{1}{2A}\right)\left(R\coth(R)\right)\right]}\right)\notag\\
+&-i\hbar\left(\frac{R\coth(x'')}{2t''}\right)
+\left(\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\exp\!\left[\frac{i}{\hbar}\frac{x^{\prime\prime 2}}{2t''}\right]
+\underline{\exp\!\left[\int_C^{t''}\mathrm{d}A\left(\frac{1}{2A}\right)\left(R\coth(R)\right)\right]}\right)\notag\\
+% TODO: Check feedback.md
+&-\left(\begin{aligned}
+&\frac{\hbar^2}{2}\left\{-\frac{1}{4x^{\prime\prime 2}}-\frac{1}{2x''}\coth(x'')+\frac{3}{4}\coth^2(x'')-\frac{1}{2}\right\}\\
+&\times\left\{\frac{1}{t''}\sqrt{\frac{x''}{\sinh(x'')}}\exp\!\left[\frac{i}{\hbar}\frac{x^{\prime\prime 2}}{2t''}\right]
+\underline{\exp\!\left[\int_C^t\mathrm{d}A\left(\frac{1}{2A}\right)\left(R\coth(R)\right)\right]}\right\}
+\end{aligned}\right)\quad\cdots\tag{38.2}
+\end{align}
+
+% TODO: Check feedback.md
+\noindent [unreadable]
+
+% ======================================================================
+% 39 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S~2
+
+\begin{itemize}
+\item Finally, move the second term on the right-hand side of Eq.~(38.2) to the left-hand side and combine it with the potential term.
+\end{itemize}
+
+% TODO: Check feedback.md
+\begin{align}
+\Longleftrightarrow\quad
+&\left[-\frac{\hbar^2}{2}\partial_{x''}^{2}
+\underbrace{-i\hbar\left(\frac{x''\coth(x'')-R\coth(R)}{2t''}\right)}_{\text{potential}}
+\right]
+\tag{39.2}\\
+\intertext{\begin{quote}
+\noindent\(\ast\) As $\hbar\to0$, this term, in conjunction with the effect of $\delta(\zeta-R)$, effectively becomes zero and makes the Hamiltonian Hermitian.
+
+% TODO: Check feedback.md
+\noindent\(\ast\) That said, this potential term, once generated, gives rise to the following extremely strong real exponential function factor, independent of $\hbar$, in $KiP(\beta,\zeta\mid\alpha,\xi)$ in the time-evolution transformation formula:
+\[
+\exp\!\left[\frac{-1}{2(t-t_0)}
+\left\{\begin{aligned}
+& (\zeta-R)\bigl([t-t_0]-t_0\ln[t/t_0]\bigr)\\
+& {}+(\xi-R)\bigl(t\ln[t/t_0]-[t-t_0]\bigr)
+\end{aligned}\right\}\right].
+\]
+(However, owing to the combined effect of the other delta function $\delta(\zeta-\xi)$, which arises as $\hbar\to0$, and the above $\delta(\zeta-R)$, this factor too ultimately $\to1$.) It thereby becomes one of the elements that can be called key to this manuscript, strongly governing the convergence of the integrals, series, and the like that appear in the intermediate process before the $\hbar\to0$ limit is taken.
+
+% TODO: Check feedback.md
+\noindent\(\ast\) The other key element is the $\sim\!\sim\!\sim$ factor $\sqrt{x''/\sinh(x'')}$. Through the action of these two, the analytic continuation of integrals convergent for $\sigma\geq1$ to integrals convergent for $\sigma>1/2$ is realized.
+\end{quote}}
+% TODO: Check feedback.md
+&\quad\times\left[
+\frac{1}{t''}\underset{\sim\!\sim\!\sim}{\sqrt{\frac{x''}{\sinh(x'')}}}
+\exp\!\left[\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}\right]
+\underset{\sim\!\sim\!\sim\!\sim\!\sim}{\exp\!\left[\int_{c}^{t''}dA\left(\frac{1}{2A}\right)\bigl(R\coth(R)\bigr)\right]}
+\right]\notag\\
+&=i\hbar\partial_{t''}\left(
+\frac{1}{t''}\underset{\sim\!\sim\!\sim}{\sqrt{\frac{x''}{\sinh(x'')}}}
+\exp\!\left[\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}\right]
+\underset{\sim\!\sim\!\sim\!\sim\!\sim}{\exp\!\left[\int_{c}^{t''}dA\left(\frac{1}{2A}\right)\bigl(R\coth(R)\bigr)\right]}
+\right)\notag\\
+% TODO: Check feedback.md
+&\quad-\underbrace{\left(\begin{aligned}
+&\frac{\hbar^2}{2}\left\{-\frac{1}{4{x''}^{2}}-\frac{1}{2x''}\coth(x'')+\frac{3}{4}\coth^2(x'')-\frac{1}{2}\right\}\\
+&\qquad\times\left\{
+\frac{1}{t''}\underset{\sim\!\sim\!\sim}{\sqrt{\frac{x''}{\sinh(x'')}}}
+\exp\!\left[\frac{i}{\hbar}\frac{{x''}^{2}}{2t''}\right]
+\underset{\sim\!\sim\!\sim\!\sim\!\sim}{\exp\!\left[\int_{c}^{t''}dA\left(\frac{1}{2A}\right)\bigl(R\coth(R)\bigr)\right]}
+\right\}
+\end{aligned}\right)}_{O(\hbar^2)\,\text{error term}}\notag
+\end{align}
+
+% ======================================================================
+% 40 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S\,2\par
+
+\noindent\textbullet\ The discussion up to this point is summarized as follows:
+
+\medskip
+\newsavebox{\statementfortybox}
+\begin{lrbox}{\statementfortybox}
+\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+\textbf{Statement 40-$\star$}
+
+% TODO: Check feedback.md
+For the following pseudo-Schr\"odinger equation
+\begin{equation}
+\begin{aligned}[b]
+&\left[-\frac{\hbar^2}{2}\partial_{x''}^{2}
+ -\underline{i\hbar\left(\frac{x''\coth(x'')-R\coth(R)}{2t''}\right)}\right]\Psi(t'',x'')\\
+&\qquad = i\hbar\,\partial_{t''}\Psi(t'',x'')\quad\cdots
+\end{aligned}
+\tag{40.1}
+\end{equation}
+the following is an approximate solution as $\hbar\to 0$:
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}[b]
+&\Psi(t'',x'')\sim{}\\
+&\qquad\frac{1}{t''}\,\underline{\sqrt{\frac{x''}{\sinh(x'')}}}
+ \exp\!\left[\frac{i}{\hbar}\frac{x''^{2}}{2t''}\right]\\
+&\qquad\times\underline{\exp\!\left[\int_{C}^{t''}dA\,\left(\frac{1}{2A}\right)\bigl(R\coth(R)\bigr)\right]}\quad\cdots
+\end{aligned}
+\tag{40.2}
+\end{equation}
+
+% TODO: Check feedback.md
+Its error is exactly as follows, that is, it is of order $O(\hbar^2)$:
+\begin{equation*}
+\begin{aligned}
+&-\frac{\hbar^2}{2}\left\{-\frac{1}{4x''^{2}}-\frac{1}{2x''}\coth(x'')
+ +\frac{3}{4}\coth^{2}(x'')-\frac{1}{2}\right\}\\
+&\quad\times\Biggl\{\frac{1}{t''}\,\underline{\sqrt{\frac{x''}{\sinh(x'')}}}
+ \exp\!\left[\frac{i}{\hbar}\frac{x''^{2}}{2t''}\right]\\
+&\qquad\qquad\underline{\exp\!\left[\int_{C}^{t''}dA\,\left(\frac{1}{2A}\right)\bigl(R\coth(R)\bigr)\right]}\Biggr\}.
+\end{aligned}
+\end{equation*}
+\hfill (Add this to the right-hand side.)\par
+
+\medskip
+(And insofar as this equation is used within the integral of the integration operator
+% TODO: Check feedback.md
+\begin{center}
+$\displaystyle\int_{-\infty}^{\infty}dx''\,\Biggl($%
+\begingroup\catcode`\_=12\relax
+[[FIGURE_1]]
+\endgroup
+$\displaystyle\Biggr)\left(-2i\frac{R}{2t''\hbar}\right)$
+\end{center}
+the non-Hermitian Hamiltonian above recovers Hermiticity as $\hbar\to 0$.)
+\end{minipage}
+\end{lrbox}
+\noindent\fbox{\usebox{\statementfortybox}}
+
+\medskip
+\noindent$\ast$ Independently of the derivation of this statement, the reader should be able simply to confirm by direct calculation that the result above is exactly correct.
+
+% ======================================================================
+% 41 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S~2\par
+
+% TODO: Check feedback.md
+\noindent\textbullet\enspace However, in this manuscript, let us use instead, for convenience, the following Statement 60-1, which, while essentially equivalent to (40.1) with (40.2), considerably simplifies the calculations and discussion.
+
+\begin{quote}
+\noindent(However, in doing so, to prevent divergence in the region on the left, we must include the following forced cutoff function $\text{\textcircled{\scriptsize H}}_c(\xi)$ of class $C^\infty$ as a factor.
+% TODO: Check feedback.md
+\begin{equation*}
+\underline{\underset{\xi\in(-\infty,\infty)}{\text{\textcircled{\scriptsize H}}_c(\xi)\mathrel{: \!\equiv}}}
+\begin{cases}
+0, & \text{if }\tilde{\xi}\leq c,\\[4pt]
+\dfrac{\displaystyle\int_a^{\tilde{\xi}}\mathrm{d}x\,\exp\!\left[(x-a)^{-1}\cdot(x-b)^{-1}\right]}{\displaystyle\int_a^b\mathrm{d}x\,\exp\!\left[(x-a)^{-1}\cdot(x-b)^{-1}\right]},
+& \text{if }c<\tilde{\xi}<c+\dfrac{1}{1000},\\[8pt]
+1, & \text{if }c+\dfrac{1}{1000}\leq\tilde{\xi}.
+\end{cases}
+\end{equation*}
+% TODO: Check feedback.md
+% FIGURE_1: {"x_min": 334, "y_min": 499, "x_max": 579, "y_max": 586}
+\noindent$\bigl(={}$
+[[FIGURE_1]]
+$\bigr)\quad\cdots\,(41.1)$\par
+\noindent)
+\end{quote}
+
+% TODO: Check feedback.md
+\noindent\textasteriskcentered\enspace At $x''\sim\infty$, focus on the following asymptotic approximation properties and find an approximate form in the far region. Then one need only rigorously derive the error associated with that form.
+% TODO: Check feedback.md
+\begin{align*}
+&\bullet\quad \sinh(x'')\sim e^x\\
+&\bullet\quad \coth(x'')\sim 1\\
+&\bullet\quad \exp\!\left[\int_C^{t''}\mathrm{d}A\,\frac{1}{2A}\bigl(R\coth(R)\bigr)\right]
+\sim \exp\!\left[\int_1^{t''}\mathrm{d}A\,\frac{1}{2A}\,R\right]\\
+&\phantom{\bullet\quad}\sim \exp\!\left[\frac{R}{2}\ln t''\right]=(t'')^{R/2}
+\end{align*}
+\noindent And restore the mass $M$.
+
+% ======================================================================
+% 42 page
+% ======================================================================
+
+\begingroup
+\newcommand{\manuscriptwave}[2]{\ifdefined\textcolor\textcolor[rgb]{#1}{\ensuremath{#2}}\else#2\fi}
+\newcommand{\bluewave}{\manuscriptwave{0,0.45,0.8}{\sim\!\sim\!\sim\!\sim}}
+\newcommand{\redwave}{\manuscriptwave{0.85,0.15,0.2}{\sim\!\sim\!\sim}}
+\newcommand{\purplewave}{\manuscriptwave{0.55,0.15,0.55}{\sim\!\sim\!\sim\!\sim}}
+
+% TODO: Check feedback.md
+\noindent\hfill \S\,2\quad\textcircled{\scriptsize 42}\par
+\medskip
+
+\noindent\fbox{\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+\textbf{Statement 42-$\star$}
+
+For the following pseudo-Schrödinger equation
+% TODO: Check feedback.md
+\begin{equation}
+\left[
+-\frac{\hbar^{2}}{2M}\partial_{x''}^{2}
+-i\underset{\bluewave}{\hbar\left(\frac{x''-R}{2t''}\right)}
+\right]\Phi(t'',x'')
+=i\hbar\partial_{t''}\Phi(t'',x'')
+\tag*{\(\cdots\) (42.1)}
+\end{equation}
+there is the following asymptotic solution as $\hbar\to0$.
+% TODO: Check feedback.md
+\begin{equation*}
+\Phi(t'',x'')\sim
+\sqrt{x''}\,e^{-x''/2}\,\Theta_c(x'')\,
+e^{\frac{i}{\hbar}\frac{M}{2t''}x''^{2}}\,(t'')^{R/2-1}
+\end{equation*}
+% TODO: Check feedback.md
+Its error is exactly as follows, that is, of order $O(\hbar^{2})$.\hfill
+\mbox{$\cdots$ (42.2)}
+
+% TODO: Check feedback.md
+($\ast$ However, the $\redwave$ part could spoil the $O(\hbar^{2})$ property, but if, for example, one takes $R\geq2$, there is no common part between the support of $\purplewave$ (a sufficiently small finite neighborhood around $\zeta=1$) and the support of the Step function ($\zeta\geq R\geq2$), and the $O(\hbar^{2})$ property is kept.)
+
+% TODO: Check feedback.md
+\begin{align*}
+&-\frac{\hbar^{2}}{2M}\Biggl\{
+ \left(-\frac{1}{4\zeta^{2}}-\frac{1}{2\zeta}+\frac{1}{4}\right)\Theta_c(\zeta)
+ +\left(\frac{1}{2\zeta}-\frac{1}{2}
+ +\underset{\redwave}{\frac{i}{\hbar}\frac{M}{t}\zeta}\right)
+ 2\underset{\purplewave}{\partial_{\zeta}\Theta_c(\zeta)}
+ \\
+&\qquad {}+\partial_{\zeta}^{2}\Theta_c(\zeta)\Biggr\}
+ \\
+&\quad {}\times\left\{\sqrt{x''}\,e^{-x''/2}\,
+ e^{\frac{i}{\hbar}\frac{M}{2t''}x''^{2}}\,(t'')^{R/2-1}\right\}
+ \qquad\text{(add this to the right-hand side).}
+\end{align*}
+
+(And, insofar as this equation is used within the integral of the integral operator
+% TODO: Check feedback.md
+% Figure 1 bounding box (normalized to 0--1000): x_min=265, y_min=647, x_max=328, y_max=684
+\begin{center}
+\(\displaystyle\int_{-\infty}^{\infty}dx''\,\biggl(\)
+[[FIGURE_1]]
+\(\biggr)\left(-2i\frac{R}{2t''\hbar}\right)\)
+\end{center}
+the above non-Hermitian Hamiltonian recovers Hermiticity as $\hbar\to0$.)
+\end{minipage}}
+
+\medskip
+\noindent $\ast$ Concerning this statement as well, the reader will probably be able simply to confirm by direct calculation that the above result is strictly correct.
+
+\noindent $\ast$ By this change to the simple form, it becomes possible for us to use a certain one from the existing list in quantum electrodynamics as the Green's function ($=$ propagator) of the Hamiltonian.
+\endgroup
+
+% ======================================================================
+% 43 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill \S~2\par
+
+% TODO: Check feedback.md
+\noindent\textbullet\enspace In this way, we were able to derive the desired Hamiltonian and its asymptotic solution.
+
+Once a Hamiltonian that \emph{must be meaningful} has been identified, the corresponding propagator-type exact solution (the Green function of the Hamiltonian) can be obtained as follows:
+
+% TODO: Check feedback.md
+In the result well known in quantum electromagnetism that, when the Potential is of the form
+\[
++\frac{M\omega^2}{2}x^2-f(t)x,\qquad (M,\omega,f(t)\in\mathbb{R}),
+\]
+the propagator $K(t_b,x_b;t_a,x_a)$ can be written as follows, if one takes the limit $\omega\to 0$ and analytically continues $f(t)$ directly in the imaginary direction, then even if the Potential becomes imaginary, analytic properties such as exact solvability are likewise preserved as they are.
+
+% TODO: Check feedback.md
+\begin{equation*}
+\begin{aligned}
+K(t_b,x_b;t_a,x_a)
+&=\sqrt{\frac{M\omega}{2\pi i\hbar\sin\{\omega(t_b-t_a)\}}} \\
+&\quad\times\exp\Biggl[\frac{i}{\hbar}\cdot
+\frac{M\omega}{2\sin\{\omega(t_b-t_a)\}}\Biggl\{
+\cos\{\omega(t_b-t_a)\}(x_b^2+x_a^2)-2x_bx_a \\
+&\qquad\qquad+\frac{2x_b}{M\omega}\int_{t_a}^{t_b}dt\,f(t)\sin\{\omega(t-t_a)\}
++\frac{2x_a}{M\omega}\int_{t_a}^{t_b}dt\,f(t)\sin\{\omega(t_b-t_a)\} \\
+&\qquad\qquad-\frac{2}{M^2\omega^2}\int_{t_a}^{t_b}dt\int_{t_a}^{t}d\ell\,f(t)f(\ell)
+\sin\{\omega(t_b-t_a)\}\cdot\sin\{\omega(\ell-t_a)\}\Biggr\}\Biggr].
+\end{aligned}
+\end{equation*}
+
+% TODO: Check feedback.md
+\noindent\hfill \(/ \!/\)\par
+\noindent\hfill \S~$2^{\prime\prime\prime}$\quad The end
+
