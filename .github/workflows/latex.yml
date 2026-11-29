@@ -1,0 +1,60 @@
+
+name: Build Manuscript PDFs
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-manuscript-pdfs
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Compile all manuscripts
+        uses: xu-cheng/texlive-action@v3
+        with:
+          texlive_version: "2026"
+          run: |
+            shopt -s globstar nullglob
+            : > .compiled-pdfs
+
+            for tex in **/manuscript.tex; do
+              echo "Compiling: $tex"
+
+              (
+                cd "$(dirname "$tex")"
+                latexmk -pdf \
+                  -interaction=nonstopmode \
+                  -halt-on-error \
+                  -file-line-error \
+                  manuscript.tex
+              )
+
+              printf '%s\0' "${tex%.tex}.pdf" >> .compiled-pdfs
+            done
+
+      - name: Commit and push PDFs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          while IFS= read -r -d '' pdf; do
+            git add -f -- "$pdf"
+          done < .compiled-pdfs
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Automatically update manuscript PDFs"
+            git push
+          fi
