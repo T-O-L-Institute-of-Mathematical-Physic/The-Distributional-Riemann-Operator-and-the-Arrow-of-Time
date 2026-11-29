@@ -1,0 +1,1535 @@
+% ======================================================================
+% 1 page
+% ======================================================================
+
+\section*{\S\,3\quad Frequently Used Oscillatory Integral Formulas, List of Definitions}
+% TODO: Check feedback.md
+
+\noindent 3-1) Let us first list the oscillatory integral formulas frequently used in the full-fledged discussion of analytic continuation beginning in \S\,4, together with their proofs. These indefinite integrals all lie outside the elementary functions, and care is required in handling them. Fortunately, in our setting, for $\hbar\sim 0$ they can be expressed by asymptotic representations that retain sufficient accuracy.
+
+% TODO: Check feedback.md
+\noindent\hspace*{2em}$3\text{-}$\par\nobreak
+\noindent\fbox{\begin{minipage}{0.96\linewidth}
+\noindent\textbf{Lemma (4-1). Basics of Fresnel-Type Oscillatory Integral Formulas:}
+
+% FIGURE_1: x_min=288, y_min=309, x_max=329, y_max=334
+\newcommand{\ManuscriptBoxSample}{%
+[[FIGURE_1]]
+\unskip}
+% TODO: Check feedback.md
+\noindent $\ast$ The contents of the \ManuscriptBoxSample\ boxes in Lemma (4-1) are the information necessary and sufficient for intuitively judging, at each step of the calculation, which term is dominant and which term is a degradation error term. Hence these are worth memorizing.
+
+\medskip
+\noindent For $\forall m\,(\in\mathbb{R})>0$, $\forall x\,(\in\mathbb{R})$, define the function $H_m^\infty(|x|)$ by the following equation.
+
+% TODO: Check feedback.md
+\noindent\hfill\begin{minipage}{0.42\linewidth}
+\small ($\ast$ In fact, in this manuscript, as in $m\equiv M/(2\hbar\beta)$, $m=\Theta(1/\hbar)$.)
+\end{minipage}
+
+% TODO: Check feedback.md
+\begin{equation}
+\int_{\infty}^{|x|} dy\,e^{imy^2}
+  \equiv\!:\ e^{imx^2}\cdot H_m^\infty(|x|)
+  \quad x\in(-\infty,\infty)
+  \qquad\cdots
+\tag{1.1}
+\end{equation}
+
+% TODO: Check feedback.md
+\noindent 1) Then, for all $0\leq |x|<\infty$, $H_m^\infty(|x|)$, $\partial_x H_m^\infty(|x|)$, and $\partial_x^2 H_m^\infty(|x|)$ satisfy exactly the following three equalities, without approximation at this stage:
+
+\begin{equation}
+\bullet\quad H_m^\infty(|x|)
+ =\underline{\frac{-1}{2\sqrt{m}}\,\frac{e^{-im|x|^2}}{\sqrt{-i}}\,\Gamma\!\left(\frac{1}{2},-im|x|^2\right)}
+ \qquad\cdots
+\tag{1.2}
+\end{equation}
+\noindent is how it can be written.
+
+% TODO: Check feedback.md
+\begin{equation*}
+\left(\text{where }\quad
+\Gamma\!\left(\underline{\tfrac{1}{2}},-im|x|^2\right)
+  \coloneqq\int_{-im|x|^2}^{\infty}dt\,t^{\frac{1}{2}-1}e^{-t}
+  \quad\cdots\quad
+  \substack{\text{Incomplete gamma function}\\\text{of the second kind}}
+\right)
+\end{equation*}
+
+% FIGURE_2: x_min=323, y_min=686, x_max=381, y_max=724
+\newcommand{\ManuscriptStepA}{%
+[[FIGURE_2]]
+\unskip}
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\bullet\quad\partial_x H_m^\infty(|x|)
+ &=\bigl(\partial_x|x|\bigr)\cdot\bigl(\partial_{|x|}H_m^\infty(|x|)\bigr)\\
+ &=\underline{\underset{\text{\textcircled{1}}}{\underline{\left(\vcenter{\hbox{\ManuscriptStepA}}\right)}}\left(1-e^{-im|x|^2}\sqrt{-i}\sqrt{m}\,|x|\cdot\Gamma\!\left(\frac{1}{2},-im|x|^2\right)\right)}
+ \qquad\cdots
+\end{aligned}
+\tag{1.3}
+\end{equation}
+
+% FIGURE_3: x_min=250, y_min=744, x_max=305, y_max=783
+\newcommand{\ManuscriptStepB}{%
+[[FIGURE_3]]
+\unskip}
+% TODO: Check feedback.md
+\begin{equation*}
+\bullet\quad\partial_x\left\{\underset{\text{\textcircled{2}}}{\underline{\left(\vcenter{\hbox{\ManuscriptStepB}}\right)}}\times\partial_x H_m^\infty(|x|)\right\}
+\end{equation*}
+
+% FIGURE_4: x_min=664, y_min=838, x_max=703, y_max=865
+\newcommand{\ManuscriptStepC}{%
+[[FIGURE_4]]
+\unskip}
+% FIGURE_5: x_min=284, y_min=905, x_max=331, y_max=932
+\newcommand{\ManuscriptStepD}{%
+[[FIGURE_5]]
+\unskip}
+% FIGURE_6: x_min=360, y_min=905, x_max=399, y_max=932
+\newcommand{\ManuscriptStepE}{%
+[[FIGURE_6]]
+\unskip}
+% TODO: Check feedback.md
+\begin{quote}
+\noindent ($\ast$ In the calculations of this manuscript, $\partial_x^2 H_m^\infty(|x|)$ is involved only in the calculation of the $\mathrm{R2M}$ term in \S\,4. (Considerable delicacy is required on that occasion.) In that case, $\partial_x$ does not operate directly on $\{\partial_x H_m^\infty(|x|)\}$; rather, the $\partial_x$ operation acts after the factor $\underset{\text{\textcircled{2}}}{\underline{\left(\vcenter{\hbox{\ManuscriptStepC}}\right)}}$ has first been multiplied in. As a result,
+\begin{equation*}
+\underset{\text{\textcircled{1}}}{\underline{\left(\vcenter{\hbox{\ManuscriptStepD}}\right)}}\times
+\underset{\text{\textcircled{2}}}{\underline{\left(\vcenter{\hbox{\ManuscriptStepE}}\right)}}=1
+\end{equation*}
+is obtained, and the two step functions cancel completely. (As a result, something very good happens.))
+\end{quote}
+\end{minipage}}
+
+% ======================================================================
+% 2 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S~3\,\textcircled{2}\par
+
+% TODO: Check feedback.md
+\begin{align}
+ &= \partial_x\left(1-e^{-im|x|^2}\sqrt{-i}\,\sqrt{m}\,|x|\cdot\Gamma\left(\frac12;-im|x|^2\right)\right) \notag\\
+ &= (\partial_x|x|)\cdot\left\{\partial_{|x|}\left(1-e^{-im|x|^2}\sqrt{-i}\,\sqrt{m}\,|x|\cdot\Gamma\left(\frac12;-im|x|^2\right)\right)\right\} \notag\\
+ &= \left(\frac{x}{|x|}\underset{x\ne0}{\longrightarrow}x\right)
+ \left(\begin{aligned}
+ &2i\sqrt{-i}\,m^{1.5}|x|^2e^{-im|x|^2}\cdot\Gamma\left(\frac12;-im|x|^2\right)\\
+ &{}-\sqrt{-i}\,m^{0.5}e^{-im|x|^2}\Gamma\left(\frac12,-im|x|^2\right)\\
+ &{}-i2m|x|
+ \end{aligned}\right). \tag{2.2}
+\end{align}
+
+% TODO: Check feedback.md
+\noindent 2) Furthermore, $H_m^\infty(|x|)$ satisfies the following easy-to-use asymptotic equalities and inequalities as $m\to\infty$ (related to $m\sim O(1/\lambda)$).
+
+% TODO: Check feedback.md
+\begin{equation}
+\left.\begin{aligned}
+ &\text{When } |x|\gtrsim O\left(1/m^{\frac12-\epsilon}\right),\\[-2pt]
+ &\qquad \text{with $\epsilon$ an arbitrary positive real number sufficiently close to $0$;}\\[3pt]
+ &H_m^\infty(|x|)\overset{\text{(Important)}}{=}
+ \boxed{\frac{(-i/2)}{m|x|}+\frac{(-1/4)}{m^2|x|^3}}
+ +\frac{3i/8}{m^3|x|^5}+R\left(\frac{1}{m^4|x|^7}\right)\\[3pt]
+ &\text{can be set, where}\\[3pt]
+ &R\left(\frac{1}{m^4|x|^7}\right):\equiv
+ \frac{15}{16}\frac{1}{m^4|x|^7}
+ -\frac{105}{32}\frac{1}{\sqrt m}\int_0^\infty dy\,e^{iy}(y+mx^2)^{-9/2},\\[3pt]
+ &\text{and furthermore $R\left(\frac{1}{m^4|x|^7}\right)$ can be bounded from above as follows.}\\[3pt]
+ &\left|R\left(\frac{1}{m^4|x|^7}\right)\right|<\frac{15}{8}\frac{1}{m^4|x|^7}.
+\end{aligned}\right\}
+\tag*{\(\begin{gathered}2,3\\(2.3)\end{gathered}\)}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\text{(Important)}\quad
+\boxed{\begin{gathered}
+ \ast\ \text{In particular, when } |x|\gtrsim O\left(m^\alpha/\sqrt m,\ 0<\alpha\le\tfrac12\right)\quad\cdots\ \circledast\\
+ H_m^\infty(|x|)\lesssim O\left(1/m^{\frac12+\alpha}\right)\quad\text{as }m\sim\infty
+\end{gathered}}
+\tag{2.4}
+\end{equation}
+\noindent This is how it can be interpreted.\par
+\hfill $\ast$ Used frequently to see how the error term worsens.\par
+
+% TODO: Check feedback.md
+\noindent On the other hand, in the region $|x|\lesssim O(1/m^{\frac12-\epsilon})$ ($\epsilon>0$), $H_m^\infty(|x|)$ satisfies the following estimate:
+\begin{equation}
+\text{(Important)}\quad
+\boxed{\left|H_m^\infty(|x|)\right|<2/\sqrt m,\quad\text{for }\forall\,|x|\lesssim O\left(1/m^{\frac12+\epsilon}\right)}
+\tag{2.5}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\text{In particular,}\quad
+\boxed{H_m^\infty(0)=-\frac{\sqrt{2\pi}}{4}(1+i)/\sqrt m}
+\quad\text{(Important)}
+\tag{2.6}
+\end{equation}
+\hfill $\left(\left|-\frac{\sqrt{2\pi}}{4}(1+i)\right|\fallingdotseq 0.8862<2\right)$
+
+% ======================================================================
+% 3 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent 3) Next, $\partial_x H_m^\infty(|x|)$ satisfies the following asymptotic equality and inequalities;\hfill $\S\,3$
+
+\noindent\emph{(Important)}
+% TODO: Check feedback.md
+\begin{equation}
+\partial_x H_m^\infty(|x|)
+=\bigl(\text{[diagram]}\bigr)
+\left(
+\frac{(i/2)}{m|x|^2}
++\frac{(+3/4)}{m^2|x|^4}
++\frac{(-15i/8)}{m^3|x|^6}
++\mathcal{O}\!\left(\frac{1}{m^4|x|^8}\right)
+\right).
+\tag{3.1}
+\end{equation}
+[[FIGURE_1]]
+
+\noindent Furthermore, $\mathcal{O}\!\left(\frac{1}{m^4|x|^8}\right)$ can be bounded from above as follows.
+\begin{equation}
+\left|\mathcal{O}\!\left(\frac{1}{m^4|x|^8}\right)\right|
+<\frac{105}{8}\,\frac{1}{m^4|x|^8}.
+\tag{3.2}
+\end{equation}
+
+\noindent\emph{(Important)}
+% TODO: Check feedback.md
+
+\noindent $\ast$ In particular, when $|x|\gtrsim\theta(m^a/\sqrt{m},\,0<a\leq 1/2)$ $\cdots\;\text{\textcircled{\scriptsize $\ast$}}'$, it can be interpreted as follows:
+\begin{equation}
+\left|\partial_x H_m^\infty(|x|)\right|
+\lesssim\theta\!\left(\frac{1}{m^{2a}}\right),\qquad\text{as }m\sim\infty.
+\tag{3.3}
+\end{equation}
+\noindent\emph{$\ast$ Used frequently to make the error terms vanish.}
+
+\noindent On the other hand, when $|x|\lesssim\theta(1/m^{1/2-\varepsilon})$;
+
+\noindent\emph{(Important)}
+\begin{equation}
+\left|\partial_x H_m^\infty(|x|)\right|<1
+\qquad\text{for }\forall\ |x|\lesssim\theta(1/m^{1/2-\varepsilon}).
+\tag{3.4}
+\end{equation}
+% TODO: Check feedback.md
+\noindent\emph{Proof: N2-19--N2-20 in the ``Frequently Used~\textcircled{1}'' file.}
+
+% TODO: Check feedback.md
+\noindent In particular,
+\begin{equation}
+\left.\partial_x H_m^\infty(x)\right|_{x\to\pm0}
+=1-\sqrt{\frac{(-i\pi)}{m}}.
+\tag{3.5}
+\end{equation}
+\noindent\emph{Proof: p~\textcircled{\scriptsize 12} of the ``Frequently Used~\textcircled{1}'' file.}
+
+% TODO: Check feedback.md
+\noindent 4) The magnitude $\lambda_m(x)$ of the wavelength of $e^{imx^2}$ (i.e., the smallest positive real value $\lambda$ that satisfies $e^{im(x\pm\lambda)^2}=e^{imx^2}$ at position $x$) satisfies the following relation:
+
+\noindent\emph{(Important)}
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\lambda_m(x)
+&=\frac{2\pi/m}{|x|+\sqrt{|x|^2+2\pi/m}}\\[4pt]
+&=\begin{cases}
+\bullet\ \text{When }|x|\gtrsim\theta(m^a/\sqrt{m},\,0<a<1/2)\text{;} &\lesssim\theta\!\left(\dfrac{1}{m^{1/2+a}}\right),\\[6pt]
+\bullet\ \text{When }|x|\lesssim\theta(1/\sqrt{m})\text{;} &\lesssim\theta(1/\sqrt{m}).
+\end{cases}
+\end{aligned}
+\tag{3.6}
+\end{equation}
+\noindent\emph{$\ast$ Used frequently to make the error terms vanish.}
+
+\noindent\emph{($\ast$ Note that this agrees completely with the estimate for $|H_m^\infty(|x|)|$.)}
+
+% ======================================================================
+% 4 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent $\S\,3$\par
+
+\noindent\textbf{Lemma \(4\text{-}\star\)\quad Application of the oscillatory integral formula:}
+
+\newcommand{\MSplot}[1]{\mathord{\vcenter{\hbox{#1}}}}
+% FIGURE_1: {"x_min":318,"y_min":260,"x_max":368,"y_max":305}
+\newcommand{\MSplotOne}{%
+[[FIGURE_1]]
+}
+% FIGURE_2: {"x_min":390,"y_min":262,"x_max":453,"y_max":302}
+\newcommand{\MSplotTwo}{%
+[[FIGURE_2]]
+}
+% FIGURE_3: {"x_min":488,"y_min":253,"x_max":542,"y_max":302}
+\newcommand{\MSplotThree}{%
+[[FIGURE_3]]
+}
+
+% TODO: Check feedback.md
+When integrating
+\begin{equation*}
+  \int_{-\infty}^{\infty} d\xi\,
+  \underbrace{e^{im(\xi-a)^2}}_{\text{\textcircled{1}}}
+  \underbrace{\left(\MSplot{\MSplotOne}\right)}_{\text{\textcircled{2}}}
+  \underbrace{\left(\MSplot{\MSplotTwo}\right)}_{\text{\textcircled{3}}}
+  \underbrace{\left(\MSplot{\MSplotThree}\right)}_{\text{\textcircled{4}}}
+  \underbrace{f(\xi)}_{\text{\textcircled{5}}}
+\end{equation*}
+by parts (provided that the factor marked \textcircled{1} is adopted as the factor on the integration side), the following contraction (contraction) rules 1)--4) hold for the boundary terms (in the broad sense) that arise:
+
+\medskip
+\noindent 1) \textcircled{1} exerts a $\delta(\xi-a)$ effect. The coefficient in that case is $\underline{(-2)H_m^\infty(0)}$. As a result, the following term arises.
+
+% FIGURE_4: {"x_min":238,"y_min":528,"x_max":281,"y_max":563}
+\newcommand{\MSplotFour}{%
+[[FIGURE_4]]
+}
+% FIGURE_5: {"x_min":296,"y_min":527,"x_max":349,"y_max":561}
+\newcommand{\MSplotFive}{%
+[[FIGURE_5]]
+}
+% FIGURE_6: {"x_min":387,"y_min":526,"x_max":428,"y_max":563}
+\newcommand{\MSplotSix}{%
+[[FIGURE_6]]
+}
+% TODO: Check feedback.md
+\begin{equation*}
+  \left\{
+    1\cdot
+    \underbrace{\left(\MSplot{\MSplotFour}\right)}_{\text{\textcircled{2}}}
+    \underbrace{\left(\MSplot{\MSplotFive}\right)}_{\text{\textcircled{3}}}
+    \underbrace{\left(\MSplot{\MSplotSix}\right)}_{\text{\textcircled{4}}}
+    \underbrace{f(\xi)}_{\text{\textcircled{5}}}
+  \right\}_{\underbrace{\tilde{\xi}=a}_{\delta(\xi-a)\,\text{effect}}}
+  \times
+  \underbrace{\bigl[(-2)H_m^\infty(0)\bigr]}_{\text{coefficient factor}}
+\end{equation*}
+
+% TODO: Check feedback.md
+\noindent 2) \textcircled{2} exerts a $\underbrace{(+1)}_{(\equiv\!:\,\text{step-shape factor})}\,\delta(\xi-b)$ effect. The coefficient in that case is
+% FIGURE_7: {"x_min":291,"y_min":676,"x_max":329,"y_max":712}
+\newcommand{\MSplotSeven}{%
+[[FIGURE_7]]
+}
+\begin{equation*}
+  \left\{H_m^\infty(\xi-a)\left(\MSplot{\MSplotSeven}\right)\cdot\underline{(-1)}\right\}_{\underbrace{\tilde{\xi}=b}_{\delta(\xi-b)\,\text{effect}}}.
+\end{equation*}
+As a result, the following term arises.
+
+% FIGURE_8: {"x_min":339,"y_min":757,"x_max":391,"y_max":790}
+\newcommand{\MSplotEight}{%
+[[FIGURE_8]]
+}
+% FIGURE_9: {"x_min":432,"y_min":755,"x_max":472,"y_max":790}
+\newcommand{\MSplotNine}{%
+[[FIGURE_9]]
+}
+% FIGURE_10: {"x_min":432,"y_min":821,"x_max":471,"y_max":856}
+\newcommand{\MSplotTen}{%
+[[FIGURE_10]]
+}
+% TODO: Check feedback.md
+\begin{align*}
+  &\left\{
+    \underbrace{e^{im(\xi-a)^2}}_{\text{\textcircled{1}}}\cdot 1\cdot
+    \underbrace{\left(\MSplot{\MSplotEight}\right)}_{\text{\textcircled{3}}}
+    \underbrace{\left(\MSplot{\MSplotNine}\right)}_{\text{\textcircled{4}}}
+    \underbrace{f(\xi)}_{\text{\textcircled{5}}}
+  \right\}_{\underbrace{\tilde{\xi}=b}_{\delta(\xi-b)\,\text{effect}}}
+  \\
+  &\quad\times
+  \underbrace{(+1)}_{(\equiv\!:\,\text{step-shape factor})}
+  \left\{H_m^\infty(\xi-a)\left(\MSplot{\MSplotTen}\right)\cdot\underline{(-1)}\right\}_{\underbrace{\tilde{\xi}=b}_{\delta(\xi-b)\,\text{effect}}}
+\end{align*}
+
+% ======================================================================
+% 5 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent $\S 3$\par
+
+\newcommand{\MsCircled}[1]{\text{\textcircled{\scriptsize #1}}}
+\newcommand{\MsMarked}[2]{\underset{\substack{\sim\sim\\#2}}{#1}}
+\newcommand{\MsStep}[1]{\MsMarked{#1}{\text{($\equiv$: step shape factor)}}}
+\newcommand{\MsEffect}[1]{\underbrace{\xi=#1}_{\delta(\xi-#1)\,\text{effect}}}
+
+% TODO: Check feedback.md
+\noindent 3) \textcircled{3} exerts the $\MsStep{(-1)}\delta(\xi-c)$ effect. And the coefficient at that time is
+% FIGURE_1: {"x_min":299,"y_min":235,"x_max":333,"y_max":265}
+\newsavebox{\MsFigA}
+\begin{lrbox}{\MsFigA}\catcode95=12\relax\ttfamily
+[[FIGURE_1]]
+\end{lrbox}
+\[
+  \left\{H_m^{\infty}(\xi-a)
+    \left(\usebox{\MsFigA}\right)\cdot\underset{\sim}{(-1)}
+  \right\}_{\MsEffect{c}}.
+\]
+As a result, the following term arises.
+% FIGURE_2: {"x_min":319,"y_min":284,"x_max":356,"y_max":316}
+\newsavebox{\MsFigB}
+\begin{lrbox}{\MsFigB}\catcode95=12\relax\ttfamily
+[[FIGURE_2]]
+\end{lrbox}
+% FIGURE_3: {"x_min":423,"y_min":285,"x_max":458,"y_max":316}
+\newsavebox{\MsFigC}
+\begin{lrbox}{\MsFigC}\catcode95=12\relax\ttfamily
+[[FIGURE_3]]
+\end{lrbox}
+% FIGURE_4: {"x_min":488,"y_min":350,"x_max":527,"y_max":385}
+\newsavebox{\MsFigD}
+\begin{lrbox}{\MsFigD}\catcode95=12\relax\ttfamily
+[[FIGURE_4]]
+\end{lrbox}
+\begin{align*}
+ &\left\{
+   \MsMarked{e^{im(\xi-a)^2}}{\MsCircled{1}}
+   \MsMarked{\left(\usebox{\MsFigB}\right)}{\MsCircled{2}}
+   \cdot 1\cdot
+   \MsMarked{\left(\usebox{\MsFigC}\right)}{\MsCircled{4}}
+   \MsMarked{f(\xi)}{\MsCircled{5}}
+ \right\}_{\MsEffect{c}}\\
+ &\qquad\times\MsStep{(-1)}
+ \left\{H_m^{\infty}(\xi-a)
+   \left(\usebox{\MsFigD}\right)\cdot\underset{\sim}{(-1)}
+ \right\}_{\MsEffect{c}}
+\end{align*}
+
+% TODO: Check feedback.md
+\noindent 4) \textcircled{4} exerts the $\MsStep{(+2)}\delta(\xi-d)$ effect. And the coefficient at that time is
+% FIGURE_5: {"x_min":401,"y_min":502,"x_max":441,"y_max":538}
+\newsavebox{\MsFigE}
+\begin{lrbox}{\MsFigE}\catcode95=12\relax\ttfamily
+[[FIGURE_5]]
+\end{lrbox}
+% FIGURE_6: {"x_min":511,"y_min":603,"x_max":552,"y_max":639}
+\newsavebox{\MsFigF}
+\begin{lrbox}{\MsFigF}\catcode95=12\relax\ttfamily
+[[FIGURE_6]]
+\end{lrbox}
+\[
+\left\{\begin{aligned}
+ &\text{i) When $d\ne a$:}\\[-1pt]
+ &\qquad\left\{H_m^{\infty}(\xi-a)
+   \left(\usebox{\MsFigE}\right)\cdot\underset{\sim}{(-1)}
+   \right\}_{\MsEffect{d}}\\[4pt]
+ &\text{ii) When $d=a$:}\\[-1pt]
+ &\qquad\underset{\sim}{0}\ \cdots\ 
+ \left(\begin{gathered}
+   \text{$\ast$ Intuitively, too, when $a=d$, by the oddness in a}\\
+   \text{neighborhood of $\xi=d$, the following must hold:}\\[3pt]
+   \int_{d-\underbrace{A(\text{provisional})}_{\sim 0(\text{provisional})}}^{d+A(\text{provisional})}
+   d\xi\,e^{im(\xi-d)^2}\,
+   \left(\usebox{\MsFigF}\right)
+   \bigl(\text{a well-behaved continuous function}\bigr)\sim 0
+ \end{gathered}\right)
+\end{aligned}\right.
+\]
+As a result, the following term arises.
+% TODO: Check feedback.md
+% FIGURE_7: {"x_min":371,"y_min":734,"x_max":408,"y_max":767}
+\newsavebox{\MsFigG}
+\begin{lrbox}{\MsFigG}\catcode95=12\relax\ttfamily
+[[FIGURE_7]]
+\end{lrbox}
+% FIGURE_8: {"x_min":424,"y_min":735,"x_max":468,"y_max":766}
+\newsavebox{\MsFigH}
+\begin{lrbox}{\MsFigH}\catcode95=12\relax\ttfamily
+[[FIGURE_8]]
+\end{lrbox}
+% FIGURE_9: {"x_min":536,"y_min":813,"x_max":572,"y_max":840}
+\newsavebox{\MsFigI}
+\begin{lrbox}{\MsFigI}\catcode95=12\relax\ttfamily
+[[FIGURE_9]]
+\end{lrbox}
+\begin{align*}
+ &\left\{
+   \MsMarked{e^{im(\xi-a)^2}}{\MsCircled{1}}
+   \MsMarked{\left(\usebox{\MsFigG}\right)}{\MsCircled{2}}
+   \MsMarked{\left(\usebox{\MsFigH}\right)}{\MsCircled{3}}
+   \cdot 1\cdot\MsMarked{f(\xi)}{\MsCircled{5}}
+ \right\}_{\MsEffect{d}}\\
+ &\qquad\times\MsStep{(-2)}
+ \left\{\begin{aligned}
+   &\text{i) When $d\ne a$:}\\[-1pt]
+   &\qquad\left\{H_m^{\infty}(\xi-a)
+     \left(\usebox{\MsFigI}\right)\cdot\underset{\sim}{(-1)}
+   \right\}_{\MsEffect{d}}\\[4pt]
+   &\text{ii) When $d=a$:}\\[-1pt]
+   &\qquad\underset{\sim}{0}
+ \end{aligned}\right\}
+\end{align*}
+
+% ======================================================================
+% 6 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S~3\par
+
+And finally, if the following non-boundary term is added to these boundary terms (in the broad sense), the integration by parts is complete.
+
+% FIGURE_1 bbox: x_min=473, y_min=230, x_max=518, y_max=272
+\begingroup\catcode95=12\relax
+\gdef\ManuscriptFigureOne{%
+[[FIGURE_1]]
+}
+\endgroup
+\newcommand{\ManuscriptGraph}[1]{\vcenter{\hbox{#1}}}
+
+% TODO: Check feedback.md
+\begin{equation*}
+-\int_{-\infty}^{\infty}d\tilde{\xi}\,
+\left\{
+  \underbrace{e^{im(\tilde{\xi}-a)^2}\,H_m^\infty\bigl(|\tilde{\xi}-a|\bigr)}_{\ast}
+  \left(\ManuscriptGraph{\ManuscriptFigureOne}\right)
+\right\}
+\end{equation*}
+
+% FIGURE_2 bbox: x_min=440, y_min=287, x_max=495, y_max=336
+\begingroup\catcode95=12\relax
+\gdef\ManuscriptFigureTwo{%
+[[FIGURE_2]]
+}
+\endgroup
+
+% TODO: Check feedback.md
+\noindent $\ast_1$ \quad Note that, owing to the combined effect of the oscillation (cutting-out) effect \textcircled{\scriptsize 1} of $e^{im(\tilde{\xi}-a)^2}$;
+$\left|\ManuscriptGraph{\ManuscriptFigureTwo}\right|\leq$
+\textcircled{\scriptsize 1} in \textcircled{\scriptsize B}\textcircled{\scriptsize 1}; and the amplitude effect \textcircled{\scriptsize A} of $\bigl|H_m^\infty(|\tilde{\xi}-a|)\bigr|$, the absolute value of this integral becomes very small as $\hbar\to0$, on the order of \textcircled{\scriptsize A}$\times$\textcircled{\scriptsize 1}.
+
+In contrast, for the above boundary terms in the broad sense, there is no reduction effect due to \textcircled{\scriptsize 1}, and there is only the effect of reduction in absolute value due to \textcircled{\scriptsize A}, so the order of smallness is one step weaker.
+
+% FIGURE_3 bbox: x_min=239, y_min=403, x_max=286, y_max=446
+% FIGURE_4 bbox: x_min=305, y_min=405, x_max=369, y_max=437
+% FIGURE_5 bbox: x_min=396, y_min=398, x_max=447, y_max=442
+\begingroup\catcode95=12\relax
+\gdef\ManuscriptFigureThree{%
+[[FIGURE_3]]
+}
+\gdef\ManuscriptFigureFour{%
+[[FIGURE_4]]
+}
+\gdef\ManuscriptFigureFive{%
+[[FIGURE_5]]
+}
+\endgroup
+
+\begin{equation*}
+\times\left\{
+ \underbrace{\left(\ManuscriptGraph{\ManuscriptFigureThree}\right)}_{\text{\textcircled{\scriptsize 2}}}
+ \underbrace{\left(\ManuscriptGraph{\ManuscriptFigureFour}\right)}_{\text{\textcircled{\scriptsize 3}}}
+ \underbrace{\left(\ManuscriptGraph{\ManuscriptFigureFive}\right)}_{\text{\textcircled{\scriptsize 4}}}
+ \left(\underbrace{\partial_{\tilde{\xi}}f(\tilde{\xi})}_{\text{\textcircled{\scriptsize 5}}}\right)
+\right\}
+\end{equation*}
+
+% TODO: Check feedback.md
+\noindent $\ast_2$ \quad The increase and decrease of $\partial_{\tilde{\xi}}f(\tilde{\xi})$ can actually be ignored, since the effect of $\circledast$ in
+\begin{align*}
+e^{im(\tilde{\xi}-a)^2}
+ &\simeq \exp\left[\frac{i}{\hbar}\frac{M}{2t(1-i\epsilon)}(\tilde{\xi}-a)^2\right]
+    \quad\text{(Wick rotation)}\\
+ &= \underbrace{e^{-(1/\hbar)\frac{M}{2t}\frac{(\tilde{\xi}-a)^2}{(1+\epsilon^2)}}}_{\circledast}
+    \,e^{(i/\hbar)\frac{M}{2t}\frac{(\tilde{\xi}-a)^2}{(1+\epsilon^2)}}
+\end{align*}
+always dominates for $\hbar\sim0$. That is, the magnitude decreases monotonically as one moves away from $\tilde{\xi}=a(+O(\hbar))$ to either the left or the right.
+
+% TODO: Check feedback.md
+As a result of the above, we obtain eight kinds of formulas of the following types: A), B), B$'$), B$''$), C), C$'$), C$''$), and C$'''$). (\(\ast\) Of course, these formulas can also be derived formally without using the above contraction rules.)
+
+\medskip
+\noindent\textbullet\quad Type A (formula)\qquad Below, assume $a>0$, $b>0$, and $a<b$.
+
+% FIGURE_6 bbox: x_min=307, y_min=700, x_max=409, y_max=734
+% FIGURE_7 bbox: x_min=322, y_min=752, x_max=431, y_max=786
+% FIGURE_8 bbox: x_min=345, y_min=816, x_max=410, y_max=849
+% FIGURE_9 bbox: x_min=669, y_min=810, x_max=717, y_max=852
+% FIGURE_10 bbox: x_min=339, y_min=865, x_max=401, y_max=897
+% FIGURE_11 bbox: x_min=651, y_min=859, x_max=702, y_max=901
+% FIGURE_12 bbox: x_min=442, y_min=920, x_max=489, y_max=961
+% FIGURE_13 bbox: x_min=548, y_min=929, x_max=647, y_max=963
+\begingroup\catcode95=12\relax
+\gdef\ManuscriptFigureSix{%
+[[FIGURE_6]]
+}
+\gdef\ManuscriptFigureSeven{%
+[[FIGURE_7]]
+}
+\gdef\ManuscriptFigureEight{%
+[[FIGURE_8]]
+}
+\gdef\ManuscriptFigureNine{%
+[[FIGURE_9]]
+}
+\gdef\ManuscriptFigureTen{%
+[[FIGURE_10]]
+}
+\gdef\ManuscriptFigureEleven{%
+[[FIGURE_11]]
+}
+\gdef\ManuscriptFigureTwelve{%
+[[FIGURE_12]]
+}
+\gdef\ManuscriptFigureThirteen{%
+[[FIGURE_13]]
+}
+\endgroup
+\newcommand{\ManuscriptStrike}[1]{\begingroup
+  \setbox0=\hbox{$\displaystyle #1$}%
+  \setlength{\unitlength}{\dimexpr\wd0/6\relax}%
+  \rlap{\raisebox{-\dp0}{\begin{picture}(0,0)\put(0,0){\line(6,1){6}}\end{picture}}}%
+  \box0\endgroup}
+
+% TODO: Check feedback.md
+\begin{align*}
+&\boxed{\int_{-\infty}^{\infty}d\xi\,e^{im\xi^2}
+ \left(\ManuscriptGraph{\ManuscriptFigureSix}\right)f(\xi)}\\
+&\quad=\ManuscriptStrike{\left\{\left(\ManuscriptGraph{\ManuscriptFigureSeven}\right)f(\xi)\right\}_{\xi=0}
+ \times\left\{(-2)H_m^\infty(0)\right\}}\\
+&\qquad+\left\{e^{im\xi^2}\left(\ManuscriptGraph{\ManuscriptFigureEight}\right)f(\xi)\right\}_{\xi=a}
+ \cdot(+1)\,\left\{H_m^\infty(|\xi|)\left(\ManuscriptGraph{\ManuscriptFigureNine}\right)(-1)\right\}_{\xi=a}\\
+&\qquad+\left\{e^{im\xi^2}\left(\ManuscriptGraph{\ManuscriptFigureTen}\right)f(\xi)\right\}_{\xi=b}
+ \cdot(-1)\,\left\{H_m^\infty(|\xi|)\left(\ManuscriptGraph{\ManuscriptFigureEleven}\right)(-1)\right\}_{\xi=b}\\
+&\qquad-\int_{-\infty}^{\infty}d\xi\,
+ \left\{e^{im\xi^2}H_m^\infty(|\xi|)\left(\ManuscriptGraph{\ManuscriptFigureTwelve}\right)\right\}
+ \left\{\left(\ManuscriptGraph{\ManuscriptFigureThirteen}\right)\partial_\xi f(\xi)\right\}
+\end{align*}
+
+% ======================================================================
+% 7 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S\,3\par
+
+\newcommand{\msplot}[1]{\left(\vcenter{\hbox{\usebox{#1}}}\right)}
+\newcommand{\mswave}{\sim\!\sim\!\sim}
+\newcommand{\msmark}[2]{\underset{\mswave\,\text{\textcircled{#2}}}{#1}}
+
+\noindent\textbullet\ Type $B$ formula)
+% TODO: Check feedback.md
+% FIGURE_1: {"x_min":644,"y_min":272,"x_max":679,"y_max":302}
+\newsavebox{\msA}
+\begin{lrbox}{\msA}
+[[FIGURE_1]]
+\end{lrbox}
+% The box around the left-hand side is blue and dotted in the manuscript.
+\begin{align*}
+\boxed{\int_{-\infty}^{\infty}d\zeta\,e^{im(\zeta-\bar{\zeta})^2}f(\zeta)}
+&=\bigl\{f(\bar{\zeta})\bigr\}\bigl\{-2H_m^{\infty}(0)\bigr\}\\
+&\quad-\int_{-\infty}^{\infty}d\zeta\,
+\left\{e^{im(\zeta-\bar{\zeta})^2}H_m^{\infty}(|\zeta-\bar{\zeta}|)\msplot{\msA}\right\}
+\bigl\{\partial_\zeta f(\zeta)\bigr\}.
+\end{align*}
+
+\noindent\textbullet\ Type $B'$ formula)
+% TODO: Check feedback.md
+% FIGURE_2: {"x_min":373,"y_min":381,"x_max":439,"y_max":427}
+\newsavebox{\msB}
+\begin{lrbox}{\msB}
+[[FIGURE_2]]
+\end{lrbox}
+% FIGURE_3: {"x_min":362,"y_min":442,"x_max":429,"y_max":486}
+\newsavebox{\msC}
+\begin{lrbox}{\msC}
+[[FIGURE_3]]
+\end{lrbox}
+% FIGURE_4: {"x_min":580,"y_min":482,"x_max":632,"y_max":532}
+\newsavebox{\msD}
+\begin{lrbox}{\msD}
+[[FIGURE_4]]
+\end{lrbox}
+% FIGURE_5: {"x_min":633,"y_min":427,"x_max":664,"y_max":477}
+\newsavebox{\msE}
+\begin{lrbox}{\msE}
+[[FIGURE_5]]
+\end{lrbox}
+% FIGURE_6: {"x_min":715,"y_min":338,"x_max":870,"y_max":413}
+\newsavebox{\msF}
+\begin{lrbox}{\msF}
+[[FIGURE_6]]
+\end{lrbox}
+% FIGURE_7: {"x_min":676,"y_min":400,"x_max":721,"y_max":460}
+\newsavebox{\msG}
+\begin{lrbox}{\msG}
+[[FIGURE_7]]
+\end{lrbox}
+% FIGURE_8: {"x_min":764,"y_min":414,"x_max":844,"y_max":470}
+\newsavebox{\msH}
+\begin{lrbox}{\msH}
+[[FIGURE_8]]
+\end{lrbox}
+% FIGURE_9: {"x_min":562,"y_min":540,"x_max":612,"y_max":592}
+\newsavebox{\msI}
+\begin{lrbox}{\msI}
+[[FIGURE_9]]
+\end{lrbox}
+% FIGURE_10: {"x_min":642,"y_min":551,"x_max":702,"y_max":596}
+\newsavebox{\msJ}
+\begin{lrbox}{\msJ}
+[[FIGURE_10]]
+\end{lrbox}
+% The left-hand side is outlined in blue dots. A second blue dotted outline encloses the diagram and (-1) in the boundary term, extending around the evaluation subscript and connecting to FIGURE_5.
+\begin{align*}
+&\boxed{\int_{-\infty}^{\infty}d\zeta\,e^{im(\zeta-\bar{\zeta})^2}\msplot{\msB}f(\zeta)}\\
+&\qquad=\left\{\msplot{\msC}f(\zeta)\right\}_{\zeta=\widetilde{\zeta}}\bigl\{(-2)H_m^{\infty}(0)\bigr\}\\
+&\qquad\phantom{=}+\bigl\{e^{im(R_n-\bar{\zeta})^2}f(R_n)\bigr\}
+\left\{H_m^{\infty}(|\zeta-\bar{\zeta}|)\msplot{\msD}\cdot(-1)\right\}_{\zeta=R_n}\\
+&\qquad\phantom{=}-\int_{-\infty}^{\infty}d\zeta\,
+\left\{e^{im(\zeta-\bar{\zeta})^2}H_m^{\infty}(|\zeta-\bar{\zeta}|)\msplot{\msI}\msplot{\msJ}\,\partial_\zeta f(\zeta)\right\}
+\end{align*}
+% Right-margin callout connected to the boundary term.
+\begin{flushright}
+\usebox{\msF}\par
+\end{flushright}
+\[
+\begin{aligned}
+\text{\textcircled{$\because$}}\quad &\text{When }\zeta=\widetilde{\zeta}+\varepsilon,\quad +1\\
+\Longleftrightarrow\quad &\text{when }\widetilde{\zeta}=\zeta-\varepsilon,\quad +1
+\end{aligned}
+\]
+\[
+\vcenter{\hbox{\usebox{\msE}}}\quad
+{\msplot{\msG}(-1)}_{\zeta=R_n}
+=\underset{\mswave}{\msplot{\msH}}
+\]
+
+\noindent\textbullet\ Type $B''$ formula)
+% TODO: Check feedback.md
+% FIGURE_11: {"x_min":334,"y_min":659,"x_max":391,"y_max":697}
+\newsavebox{\msK}
+\begin{lrbox}{\msK}
+[[FIGURE_11]]
+\end{lrbox}
+% FIGURE_12: {"x_min":413,"y_min":638,"x_max":487,"y_max":698}
+\newsavebox{\msL}
+\begin{lrbox}{\msL}
+[[FIGURE_12]]
+\end{lrbox}
+% FIGURE_13: {"x_min":352,"y_min":709,"x_max":425,"y_max":767}
+\newsavebox{\msM}
+\begin{lrbox}{\msM}
+[[FIGURE_13]]
+\end{lrbox}
+% FIGURE_14: {"x_min":620,"y_min":723,"x_max":683,"y_max":769}
+\newsavebox{\msN}
+\begin{lrbox}{\msN}
+[[FIGURE_14]]
+\end{lrbox}
+% FIGURE_15: {"x_min":466,"y_min":850,"x_max":521,"y_max":894}
+\newsavebox{\msO}
+\begin{lrbox}{\msO}
+[[FIGURE_15]]
+\end{lrbox}
+% FIGURE_16: {"x_min":544,"y_min":857,"x_max":601,"y_max":900}
+\newsavebox{\msP}
+\begin{lrbox}{\msP}
+[[FIGURE_16]]
+\end{lrbox}
+% FIGURE_17: {"x_min":628,"y_min":836,"x_max":695,"y_max":895}
+\newsavebox{\msQ}
+\begin{lrbox}{\msQ}
+[[FIGURE_17]]
+\end{lrbox}
+% The box around the left-hand side is blue and dotted in the manuscript.
+\begin{align*}
+&\boxed{\int_{-\infty}^{\infty}d\zeta\, e^{im(\zeta-\bar{\zeta})^2}\msplot{\msK}\msplot{\msL}f(\zeta)}\\
+&\qquad=\left\{e^{im(\zeta-\widetilde{\zeta})^2}\msmark{\msplot{\msM}}{1}\,f(\zeta)\right\}_{\zeta=R_n}
+\times\left\{H_m^{\infty}(|\zeta-\bar{\zeta}|)\msmark{\msplot{\msN}}{2}\,\msmark{(-1)}{3}\right\}_{\zeta=R_n}\\
+&\qquad\phantom{=}\left(\mswave\,\text{\textcircled{1}}\times\mswave\,\text{\textcircled{2}}\times\mswave\,\text{\textcircled{3}}=1\right)\\[1ex]
+&\qquad\phantom{=}-\int_{-\infty}^{\infty}d\zeta\,
+\left\{e^{im(\zeta-\bar{\zeta})^2}H_m^{\infty}(|\zeta-\bar{\zeta}|)\msmark{\msplot{\msO}}{4}\msplot{\msP}\msmark{\msplot{\msQ}}{5}\,\partial_\zeta f(\zeta)\right\}\\
+&\qquad\phantom{=}\left(\mswave\,\text{\textcircled{4}}\times\mswave\,\text{\textcircled{5}}=-1\right)
+\end{align*}
+
+% ======================================================================
+% 8 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent $\S 3$\par
+
+\newcommand{\ManuscriptPlotSlot}[1]{\mathord{\text{[plot~#1]}}}
+\newcommand{\ManuscriptStrike}[1]{\mathord{\begingroup\setbox0=\hbox{$\displaystyle #1$}\rlap{\raisebox{.6ex}{\rule{\wd0}{.4pt}}}\box0\endgroup}}
+
+% TODO: Check feedback.md
+\noindent $\bullet$ Type $d$ (Formula)\par
+
+% FIGURE_1: {"x_min":338,"y_min":155,"x_max":441,"y_max":200}
+[[FIGURE_1]]
+\begin{equation*}
+\boxed{\int_{-\infty}^{\infty} d\tilde{\xi}\, e^{im(\tilde{\xi}-\star)^2}
+\left(\ManuscriptPlotSlot{1}\right)f(\tilde{\xi})}
+\qquad \text{(in the case where $a\leq\star<b$)}
+\end{equation*}
+
+% FIGURE_2: {"x_min":247,"y_min":216,"x_max":336,"y_max":253}
+[[FIGURE_2]]
+\begin{equation*}
+=\left\{\left(\ManuscriptPlotSlot{2}\right)f(\tilde{\xi})\right\}_{\tilde{\xi}=\star}
+\cdot\left\{(-2)H_m^\infty(0)\right\}
+\end{equation*}
+
+% FIGURE_3: {"x_min":338,"y_min":269,"x_max":386,"y_max":303}
+[[FIGURE_3]]
+% FIGURE_4: {"x_min":600,"y_min":265,"x_max":641,"y_max":303}
+[[FIGURE_4]]
+% TODO: Check feedback.md
+\begin{equation*}
++\left\{e^{im(\tilde{\xi}-\star)^2}\left(\ManuscriptPlotSlot{3}\right)f(\tilde{\xi})\right\}_{\tilde{\xi}=a}
+\cdot\left\{H_m^\infty\bigl(|\tilde{\xi}-\star|\bigr)\cdot
+\underbrace{\left(\ManuscriptPlotSlot{4}\right)(-1)}_{(=+1)}\right\}_{\tilde{\xi}=a}
+\end{equation*}
+
+% FIGURE_5: {"x_min":353,"y_min":336,"x_max":403,"y_max":376}
+[[FIGURE_5]]
+% FIGURE_6: {"x_min":602,"y_min":334,"x_max":646,"y_max":375}
+[[FIGURE_6]]
+\begin{equation*}
++(-1)\left\{e^{im(\tilde{\xi}-\star)^2}\left(\ManuscriptPlotSlot{5}\right)f(\tilde{\xi})\right\}_{\tilde{\xi}=b}
+\cdot\left\{H_m^\infty\bigl(|\tilde{\xi}-\star|\bigr)\cdot
+\underbrace{\left(\ManuscriptPlotSlot{6}\right)(-1)}_{(=-1)}\right\}_{\tilde{\xi}=b}
+\end{equation*}
+
+% FIGURE_7: {"x_min":411,"y_min":398,"x_max":459,"y_max":435}
+[[FIGURE_7]]
+% FIGURE_8: {"x_min":473,"y_min":397,"x_max":579,"y_max":444}
+[[FIGURE_8]]
+\begin{equation*}
+-\int_{-\infty}^{\infty} d\tilde{\xi}\,e^{im(\tilde{\xi}-\star)^2}
+H_m^\infty\bigl(|\tilde{\xi}-\star|\bigr)\cdot
+\left(\ManuscriptPlotSlot{7}\right)\left(\ManuscriptPlotSlot{8}\right)
+\bigl(\partial_{\tilde{\xi}}f(\tilde{\xi})\bigr)
+\end{equation*}
+
+% TODO: Check feedback.md
+\noindent $\bullet$ Type $d'$ (Formula)\par
+
+% FIGURE_9: {"x_min":350,"y_min":535,"x_max":486,"y_max":601}
+[[FIGURE_9]]
+\noindent $\star$ is in this region.\par
+\begin{equation*}
+\boxed{\int_{-\infty}^{\infty} d\tilde{\xi}\, e^{im(\tilde{\xi}-\star)^2}
+\left(\ManuscriptPlotSlot{9}\right)f(\tilde{\xi})}
+\qquad \text{(in the case where $\star<a$ or $b\leq\star$)}
+\end{equation*}
+
+% TODO: Check feedback.md
+% FIGURE_10: {"x_min":250,"y_min":636,"x_max":344,"y_max":684}
+[[FIGURE_10]]
+\noindent $\star$ is in this region.\par
+\begin{equation*}
+=\ManuscriptStrike{\left\{\left(\ManuscriptPlotSlot{10}\right)f(\tilde{\xi})\right\}_{\tilde{\xi}=\star}
+\cdot\left\{(-2)H_m^\infty(0)\right\}}
+\end{equation*}
+
+% FIGURE_11: {"x_min":340,"y_min":699,"x_max":389,"y_max":737}
+[[FIGURE_11]]
+% FIGURE_12: {"x_min":602,"y_min":695,"x_max":644,"y_max":736}
+[[FIGURE_12]]
+\begin{equation*}
++\left\{e^{im(\tilde{\xi}-\star)^2}\left(\ManuscriptPlotSlot{11}\right)f(\tilde{\xi})\right\}_{\tilde{\xi}=a}
+\cdot\left\{H_m^\infty\bigl(|\tilde{\xi}-\star|\bigr)\cdot
+\left(\ManuscriptPlotSlot{12}\right)(-1)\right\}_{\tilde{\xi}=a}
+\end{equation*}
+
+% FIGURE_13: {"x_min":357,"y_min":761,"x_max":413,"y_max":798}
+[[FIGURE_13]]
+% FIGURE_14: {"x_min":594,"y_min":758,"x_max":633,"y_max":799}
+[[FIGURE_14]]
+\begin{equation*}
++(-1)\left\{e^{im(\tilde{\xi}-\star)^2}\left(\ManuscriptPlotSlot{13}\right)f(\tilde{\xi})\right\}_{\tilde{\xi}=b}
+\cdot\left\{H_m^\infty\bigl(|\tilde{\xi}-\star|\bigr)\cdot
+\left(\ManuscriptPlotSlot{14}\right)(-1)\right\}_{\tilde{\xi}=b}
+\end{equation*}
+
+% FIGURE_15: {"x_min":414,"y_min":836,"x_max":457,"y_max":874}
+[[FIGURE_15]]
+% TODO: Check feedback.md
+% FIGURE_16: {"x_min":474,"y_min":836,"x_max":600,"y_max":895}
+[[FIGURE_16]]
+\noindent $\star$ is in this region.\par
+\begin{equation*}
+-\int_{-\infty}^{\infty} d\tilde{\xi}\,e^{im(\tilde{\xi}-\star)^2}
+H_m^\infty\bigl(|\tilde{\xi}-\star|\bigr)\cdot
+\left(\ManuscriptPlotSlot{15}\right)\left(\ManuscriptPlotSlot{16}\right)
+\bigl(\partial_{\tilde{\xi}}f(\tilde{\xi})\bigr)
+\end{equation*}
+
+% ======================================================================
+% 9 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\hfill $\S 3$\par
+
+% TODO: Check feedback.md
+\newcommand{\msgraph}[1]{\bigl(\text{[graph #1]}\bigr)}
+\newcommand{\msmark}[1]{\text{\textcircled{#1}}}
+\newcommand{\mswave}{\mathord{\sim\!\sim\!\sim}}
+\newcommand{\msstrike}[1]{\begingroup\setbox0=\hbox{$\displaystyle #1$}\rlap{\raisebox{-1.2ex}{\setlength{\unitlength}{\dimexpr\wd0/100\relax}\begin{picture}(0,0)\put(0,0){\line(6,1){100}}\end{picture}}}\box0\endgroup}
+
+\noindent\textbullet\ Type $C^{\prime\prime}$ (formula)
+\begin{equation*}
+\boxed{\displaystyle
+\int_{-\infty}^{\infty} d\tilde{\xi}\,e^{im(\tilde{\xi}-\star)^2}
+\cdot\msgraph{1}\msgraph{2}f(\tilde{\xi})}
+\qquad (\text{when }a\leq\star<b)
+\end{equation*}
+[[FIGURE_1]]
+[[FIGURE_2]]
+
+% TODO: Check feedback.md
+\begin{align*}
+={}&(+1)\left\{e^{im(\tilde{\xi}-\star)^2}
+\msgraph{3}\underbrace{\msgraph{4}}_{\msmark{1}}f(\tilde{\xi})\right\}_{\tilde{\xi}=a}
+\\[-0.1em]
+&\quad\left\{H_m^\infty\bigl(\lvert\tilde{\xi}-\star\rvert\bigr)
+\cdot\underbrace{\msgraph{5}}_{\msmark{2}}\underbrace{(-1)}_{\msmark{3}}\right\}_{\tilde{\xi}=a}
+\\
+&\quad\bigl(\mswave\msmark{1}\times\mswave\msmark{2}\times\mswave\msmark{3}=(-1)\bigr)
+\end{align*}
+[[FIGURE_3]]
+[[FIGURE_4]]
+[[FIGURE_5]]
+
+\begin{align*}
+&+(-1)\left\{e^{im(\tilde{\xi}-\star)^2}\cdot
+\msgraph{6}\underbrace{\msgraph{7}}_{\msmark{4}}f(\tilde{\xi})\right\}_{\tilde{\xi}=b}
+\\[-0.1em]
+&\quad\left\{H_m^\infty\bigl(\lvert\tilde{\xi}-\star\rvert\bigr)
+\underbrace{\msgraph{8}}_{\msmark{5}}\cdot\underbrace{(-1)}_{\msmark{6}}\right\}_{\tilde{\xi}=b}
+\\
+&\quad\bigl(\mswave\msmark{4}\times\mswave\msmark{5}\times\mswave\msmark{6}=(-1)\bigr)
+\end{align*}
+[[FIGURE_6]]
+[[FIGURE_7]]
+[[FIGURE_8]]
+
+% TODO: Check feedback.md
+\begin{equation*}
+-\int_{-\infty}^{\infty}d\tilde{\xi}\,e^{im(\tilde{\xi}-\star)^2}
+H_m^\infty\bigl(\lvert\tilde{\xi}-\star\rvert\bigr)
+\msgraph{9}\msgraph{10}\msgraph{11}\bigl(\partial_{\tilde{\xi}} f(\tilde{\xi})\bigr)
+\end{equation*}
+[[FIGURE_9]]
+[[FIGURE_10]]
+[[FIGURE_11]]
+
+\bigskip
+\noindent\textbullet\ Type $C^{\prime\prime\prime}$ (formula)
+% TODO: Check feedback.md
+\begin{equation*}
+\boxed{\displaystyle
+\int_{-\infty}^{\infty}d\tilde{\xi}\,e^{im(\tilde{\xi}-\star)^2}
+\msgraph{12}\msgraph{13}f(\tilde{\xi})}
+\qquad (\text{when }\star<a\text{ or }b\leq\star)
+\end{equation*}
+[[FIGURE_12]]
+\noindent The $\star$ is in this region.\par
+[[FIGURE_13]]
+
+% TODO: Check feedback.md
+\begin{equation*}
+=\msstrike{\left\{\msgraph{14}\msgraph{15}f(\tilde{\xi})\right\}_{\tilde{\xi}=\star}
+\cdot\left\{(-2)H_m^\infty(0)\right\}}
+\end{equation*}
+[[FIGURE_14]]
+\noindent The $\star$ is in this region.\par
+[[FIGURE_15]]
+
+\begin{align*}
+&+(+1)\cdot\left\{e^{im(\tilde{\xi}-\star)^2}
+\msgraph{16}\underbrace{\msgraph{17}}_{(=-1)}f(\tilde{\xi})\right\}_{\tilde{\xi}=a}
+\\[-0.1em]
+&\quad\cdot\left\{H_m^\infty\bigl(\lvert\tilde{\xi}-\star\rvert\bigr)
+\cdot\msgraph{18}(-1)\right\}_{\tilde{\xi}=a}
+\end{align*}
+[[FIGURE_16]]
+[[FIGURE_17]]
+[[FIGURE_18]]
+
+% TODO: Check feedback.md
+\begin{align*}
+&+(-1)\cdot\left\{e^{im(\tilde{\xi}-\star)^2}
+\msgraph{19}\underbrace{\msgraph{20}}_{(=+1)}f(\tilde{\xi})\right\}_{\tilde{\xi}=b}
+\\[-0.1em]
+&\quad\cdot\left\{H_m^\infty\bigl(\lvert\tilde{\xi}-\star\rvert\bigr)
+\msgraph{21}(-1)\right\}_{\tilde{\xi}=b}
+\end{align*}
+[[FIGURE_19]]
+[[FIGURE_20]]
+[[FIGURE_21]]
+
+\begin{align*}
+&+2\cdot\left\{e^{im(\tilde{\xi}-\star)^2}\msgraph{22}f(\tilde{\xi})\right\}_{\tilde{\xi}=\heartsuit}
+\\[-0.1em]
+&\quad\cdot\left\{H_m^\infty\bigl(\lvert\tilde{\xi}-\star\rvert\bigr)
+\cdot\msgraph{23}(-1)\right\}_{\tilde{\xi}=\heartsuit}
+\end{align*}
+[[FIGURE_22]]
+\noindent The $\star$ is in this region.\par
+[[FIGURE_23]]
+
+% TODO: Check feedback.md
+\begin{equation*}
+-\int_{-\infty}^{\infty}d\tilde{\xi}\,e^{im(\tilde{\xi}-\star)^2}
+H_m^\infty\bigl(\lvert\tilde{\xi}-\star\rvert\bigr)
+\msgraph{24}\msgraph{25}\msgraph{26}\bigl(\partial_{\tilde{\xi}} f(\tilde{\xi})\bigr)
+\end{equation*}
+[[FIGURE_24]]
+[[FIGURE_25]]
+\noindent The $\star$ is in this region.\par
+[[FIGURE_26]]
+
+% ======================================================================
+% 10 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S~3
+
+\noindent proof)
+
+\noindent i) First, let us show $(2.3)$.
+
+By definition $(1.1)$,
+% TODO: Check feedback.md
+\begin{align*}
+H_m^{\infty}(|x|)
+&=e^{-imx^2}\int_{\infty}^{|x|}dy\,e^{imy^2}
+  \qquad \text{(substituting }my^2=:Y\text{)} \\
+&=e^{-im|x|^2}\frac{1}{2\sqrt{m}}\int_{\infty}^{m|x|^2}dY\,\frac{e^{iY}}{\sqrt{Y}}
+ =\frac{1}{2\sqrt{m}}\int_{\infty}^{m|x|^2}dY\,\frac{e^{i(Y-m|x|^2)}}{\sqrt{Y}}
+  \qquad \text{(substituting }Y-m|x|^2=:y\text{)} \\
+&=\frac{1}{2\sqrt{m}}\int_{\infty}^{0}dy\,\frac{e^{iy}}{\sqrt{y+m|x|^2}}
+ =\frac{-1}{2\sqrt{m}}\int_{0}^{\infty}dy\,\frac{e^{iy}}{\sqrt{y+m|x|^2}}
+  \qquad \text{(integrating by parts)} \\
+&=\frac{(-i/2)}{m|x|}+\frac{i}{4\sqrt{m}}\int_{0}^{\infty}dy\,e^{iy}(y+m|x|^2)^{-3/2}
+  \qquad \text{(integrating by parts again)} \\
+&=\frac{(-i/2)}{m|x|}+\frac{(-1/4)}{m^2|x|^3}
+  +\frac{3}{8\sqrt{m}}\int_{0}^{\infty}dy\,e^{iy}(y+m|x|^2)^{-5/2}
+  \qquad \text{(integrating by parts yet again)} \\
+&=\frac{(-i/2)}{m|x|}+\frac{(-1/4)}{m^2|x|^3}+\frac{(3i/8)}{m^3|x|^5}
+  +\frac{(-15i/16)}{\sqrt{m}}\int_{0}^{\infty}dy\,e^{iy}(y+m|x|^2)^{-7/2}
+  \qquad \text{(integrating by parts once more)} \\
+% TODO: Check feedback.md
+&=\frac{(-i/2)}{m|x|}+\frac{(-1/4)}{m^2|x|^3}+\frac{(3i/8)}{m^3|x|^5}
+  +\underbrace{\left\{\frac{(15/16)}{m^4|x|^7}
+  +\frac{(-105/32)}{\sqrt{m}}\int_{0}^{\infty}dy\,e^{iy}(y+m|x|^2)^{-9/2}\right\}}_{\left(=:R\left(\frac{1}{m^4|x|^7}\right)\right)} .
+\end{align*}
+
+And furthermore,
+\begin{align*}
+\left|R\left(\frac{1}{m^4|x|^7}\right)\right|
+&\leq\frac{(15/16)}{m^4|x|^7}+\frac{(105/32)}{\sqrt{m}}\int_{0}^{\infty}dy\,\left|e^{iy}(y+m|x|^2)^{-9/2}\right| \\
+&=\frac{(15/16)}{m^4|x|^7}+\frac{(105/32)}{\sqrt{m}}\int_{0}^{\infty}dy\,(y+m|x|^2)^{-9/2} \\
+&=\frac{(15/16)}{m^4|x|^7}+\frac{(15/16)}{m^4|x|^7}
+ =\frac{(15/8)}{m^4|x|^7}.
+\end{align*}
+% TODO: Check feedback.md
+Thus $(2.3)$ holds. $//$
+
+% ======================================================================
+% 11 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent (ii) Next, let us show (2.4):\hfill \S~3\par
+
+% TODO: Check feedback.md
+When $|x|\sim\theta(m^a/\sqrt{m})$, with $0<a<1/2$,
+\begin{equation*}
+H_m^\infty(|x|)
+=\underbrace{\frac{-i/2}{m|x|}}_{\text{\textcircled{1}}}
++\underbrace{\frac{(-1/4)}{m^2|x|^3}}_{\text{\textcircled{2}}}
++\underbrace{\frac{3i/8}{m^3|x|^5}}_{\text{\textcircled{3}}}
++\underbrace{h\!\left(\frac{1}{m^4|x|^7}\right)}_{\text{\textcircled{4}}}.
+\end{equation*}
+Here,
+% TODO: Check feedback.md
+\begin{align*}
+\mathord{\sim\!\sim}\,\text{\textcircled{1}}
+&\sim\theta_1\!\left(\frac{1}{m^1\cdot m^a/\sqrt{m}}\right)
+\sim\theta_1\!\left(\frac{1}{m^{1/2}\cdot m^a}\right),\\
+\mathord{\sim\!\sim}\,\text{\textcircled{2}}
+&\sim\theta_2\!\left(\frac{1}{m^2\cdot(m^a/\sqrt{m})^3}\right)
+\sim\theta_2\!\left(\frac{1}{m^{1/2}\cdot m^{3a}}\right),\\
+\mathord{\sim\!\sim}\,\text{\textcircled{3}}
+&\sim\theta_3\!\left(\frac{1}{m^3(m^a/\sqrt{m})^5}\right)
+\sim\theta_3\!\left(\frac{1}{m^{1/2}\cdot m^{5a}}\right),\\
+\mathord{\sim\!\sim}\,\text{\textcircled{4}}
+&\sim\theta_4\!\left(\frac{1}{m^4(m^a/\sqrt{m})^7}\right)
+\sim\theta_4\!\left(\frac{1}{m^{1/2}\cdot m^{7a}}\right).
+\end{align*}
+Since these hold, when $|x|\sim\theta(m^a/\sqrt{m})$, with $0<a<1/2$,
+% TODO: Check feedback.md
+\begin{equation*}
+H_m^\infty(|x|)\sim\bigl(\mathord{\sim\!\sim}\,\text{\textcircled{1}}\bigr).
+\tag*{\text{- - -}\quad\text{\textcircled{\(\star\)}}}
+\end{equation*}
+
+% TODO: Check feedback.md
+Therefore, when $|x|\gtrsim\theta(m^a/\sqrt{m})$, with $0<a<1/2$,
+\begin{equation*}
+\frac{1}{|x|}\lesssim\theta\!\left(\frac{\sqrt{m}}{m^a}\right),
+\end{equation*}
+and, using this, from the approximation formula \textcircled{1},
+\begin{equation*}
+H_m^\infty(|x|)\lesssim\theta\!\left(\frac{1}{m}\cdot\frac{\sqrt{m}}{m^a}\right)
+\sim\theta\!\left(\frac{1}{m^{1/2+a}}\right).
+\end{equation*}
+Hence (2.4) holds. \quad //
+
+% ======================================================================
+% 12 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S 3
+
+\medskip
+\noindent iii) Next, let us show (1.2):
+
+% TODO: Check feedback.md
+\noindent From the second line of P\textcircled{11},
+\begin{align*}
+H_m^\infty(|x|)
+ &= \frac{-e^{-im|x|^2}}{2\sqrt m}
+    \int_{m|x|^2}^{\infty} d\gamma\,\frac{e^{i\gamma}}{\sqrt\gamma}
+    \qquad (\text{Make the substitution }\gamma\coloneqq it) \\
+ &= \frac{-e^{-im|x|^2}}{2\sqrt m}\frac{i}{\sqrt i}
+    \int_{-im|x|^2}^{-i\infty} dt\,\frac{e^{-t}}{\sqrt t}.
+\end{align*}
+\begin{align*}
+&\text{(Divide the interval of integration as follows)} \\
+&\qquad = \frac{-e^{-im|x|^2}}{2\sqrt m}\frac{i}{\sqrt i}
+    \int_{-im|x|^2}^{\infty} dt\,\frac{e^{-t}}{\sqrt t}
+  + \underset{\sim\!\sim\!\sim\!\sim\!\sim}{\frac{-e^{-im|x|^2}}{2\sqrt m}\frac{i}{\sqrt i}
+    \int_{\infty}^{-i\infty} dt\,\frac{e^{-t}}{\sqrt t}} .
+\end{align*}
+
+% TODO: Check feedback.md
+\[
+\left(
+\begin{gathered}
+\text{where } \sim\!\sim\,=0 \\
+\text{\textcircled{\(\because\)}}\quad
+\left|\int_{\infty}^{-i\infty} dt\,\frac{e^{-t}}{\sqrt t}\right|
+\quad (t\coloneqq Re^{i\phi})
+ = \lim_{R\to\infty}
+  \underset{\substack{\sim\!\sim\!\sim\!\sim\!\sim\\[-0.6ex]\sim\!\sim\!\sim\!\sim\!\sim}}{\left|\int_{-\pi/2}^{-0}d(Re^{i\phi})\,
+    \frac{e^{-Re^{i\phi}}}{\sqrt{Re^{i\phi}}}\right|}
+\\
+\begin{aligned}
+\text{Furthermore,}\qquad
+\substack{\sim\!\sim\\[-0.6ex]\sim\!\sim}
+ &= \left|\sqrt R\int_{-\pi/2}^{-0} d\phi\,
+     e^{i\phi/2}e^{-R\cos\phi}\cdot e^{-iR\sin\phi}\right| \\
+ &< \sqrt R\int_{-\pi/2}^{0} d\phi\,
+     \left|e^{i\phi/2}e^{-R\cos\phi}e^{-iR\sin\phi}\right|
+  = \sqrt R\int_{-\pi/2}^{-0}d\phi\,e^{-R\cos\phi} \\
+ &= \sqrt R\left(
+    \int_{-\pi/2}^{-(\pi/2)+1/R^{0.6}}d\phi\,e^{-R\cos\phi}
+  + \int_{-(\pi/2)+1/R^{0.6}}^{-0}d\phi\,e^{-R\cos\phi}
+    \right) \\
+ &< \sqrt R\left(
+    \int_{-(\pi/2)}^{-(\pi/2)+1/R^{0.6}}d\phi\cdot 1
+  + \int_{-(\pi/2)+1/R^{0.6}}^{-0}d\phi\,e^{-R\sin(1/R^{0.6})}
+    \right) \\
+ &= \sqrt R\left(\frac{1}{R^{0.6}}
+   + e^{-R\sin\left(\frac{1}{R^{0.6}}\right)}
+     \left[\frac{\pi}{2}-\frac{1}{R^{0.6}}\right]\right) \\
+ &< \sqrt R\left(\frac{1}{R^{0.6}}+e^{-\frac{R^{0.4}}{2}}\cdot 2\right)
+     \longrightarrow 0\qquad (\text{as }R\to\infty)
+\end{aligned}
+\end{gathered}
+\right)
+\]
+\[
+= \frac{-e^{-im|x|^2}}{2\sqrt m}\frac{i}{\sqrt i}
+  \int_{-im|x|^2}^{\infty}dt\,\frac{e^{-t}}{\sqrt t}
+= \frac{-e^{-im|x|^2}}{2\sqrt m}\frac{1}{\sqrt{-i}}
+  \Gamma\left(\frac12,-im|x|^2\right).
+\qquad \text{Thus (1.2) holds.}\quad //
+\]
+
+\noindent iv) Using this, let us show (1.3):
+
+% TODO: Check feedback.md
+\noindent Since
+$\partial_x(|x|)=\underset{\sim\!\sim\!\sim\;\text{\textcircled{1}}}{\left(\dfrac{x}{|x|}\xrightarrow[\text{[unreadable]}]{}1\right)}$
+is clear, it only remains to find $\partial_{|x|}H_m^\infty(|x|)$.
+
+% TODO: Check feedback.md
+\begin{align*}
+\partial_{|x|}H_m^\infty(|x|)
+ &= \partial_{|x|}\left\{\frac{-1}{2\sqrt m}\frac{e^{-im|x|^2}}{\sqrt{-i}}
+    \Gamma\left(\frac12,-im|x|^2\right)\right\} \\
+ &= \frac{-1}{2\sqrt m\sqrt{-i}}\Biggl\{
+     \left(\partial_x e^{-im|x|^2}\right)\cdot
+     \Gamma\left(\frac12,-im|x|^2\right) \\
+ &\hspace{8em} {}+ e^{-im|x|^2}
+     \underset{\sim\!\sim\!\sim\!\sim\!\sim}{\partial_{|x|}
+       \int_{-im|x|^2}^{\infty}dt\,e^{-t}/\sqrt t}\Biggr\}.
+\end{align*}
+\[
+\left(
+\begin{aligned}
+&\text{where} \\
+\sim\!\sim\ &= \left\{\partial_{|x|}(-im|x|^2)\right\}\cdot
+     \left\{\partial_{(-im|x|^2)}\int_{-im|x|^2}^{\infty}dt\,e^{-t}/\sqrt t\right\} \\
+ &= -2im|x|\left\{(-1)(-im|x|^2)^{-1/2}e^{+im|x|^2}\right\}
+  = 2\frac{i}{\sqrt{-i}}\sqrt m\,e^{im|x|^2}
+\end{aligned}
+\right)
+\]
+
+% ======================================================================
+% 13 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill $\S 3$\par
+
+% TODO: Check feedback.md
+\begin{equation*}
+=1-\sqrt{-i}\,m|x|e^{-im|x|^2}\Gamma\!\left(\frac{1}{2},-im|x|^2\right)
+\qquad \text{Therefore, (1.3) is established.}\quad //
+\end{equation*}
+
+% TODO: Check feedback.md
+\noindent v) Using this result, let us show (2.2):
+
+% TODO: Check feedback.md
+% FIGURE_1: {"x_min":184,"y_min":290,"x_max":245,"y_max":332}
+\newsavebox{\msfigureone}
+\begin{lrbox}{\msfigureone}
+\catcode95=12\relax
+[[FIGURE_1]]
+\end{lrbox}
+% FIGURE_2: {"x_min":478,"y_min":291,"x_max":537,"y_max":332}
+\newsavebox{\msfiguretwo}
+\begin{lrbox}{\msfiguretwo}
+\catcode95=12\relax
+[[FIGURE_2]]
+\end{lrbox}
+% FIGURE_3: {"x_min":582,"y_min":292,"x_max":639,"y_max":332}
+\newsavebox{\msfigurethree}
+\begin{lrbox}{\msfigurethree}
+\catcode95=12\relax
+[[FIGURE_3]]
+\end{lrbox}
+% FIGURE_4: {"x_min":174,"y_min":450,"x_max":231,"y_max":490}
+\newsavebox{\msfigurefour}
+\begin{lrbox}{\msfigurefour}
+\catcode95=12\relax
+[[FIGURE_4]]
+\end{lrbox}
+% FIGURE_5: {"x_min":177,"y_min":618,"x_max":241,"y_max":662}
+\newsavebox{\msfigurefive}
+\begin{lrbox}{\msfigurefive}
+\catcode95=12\relax
+[[FIGURE_5]]
+\end{lrbox}
+
+% TODO: Check feedback.md
+\begin{align*}
+&\partial_x\left\{
+  \underbrace{\left(\usebox{\msfigureone}\right)}_{\text{\textcircled{2}}}
+  \times\partial_x H_m^\infty(|x|)
+\right\} \\
+&=\partial_x\left\{
+  \underbrace{
+    \underbrace{\left(\usebox{\msfiguretwo}\right)}_{\text{\textcircled{2}}}
+    \underbrace{\left(\usebox{\msfigurethree}\right)}_{\text{\textcircled{1}}}
+  }_{(=1)}
+  \left(1-e^{-im|x|^2}\sqrt{-i}\sqrt{m}|x|\cdot
+    \Gamma\!\left(\frac{1}{2},-im|x|^2\right)\right)
+\right\} \\
+&=\partial_x\left(1-e^{-im|x|^2}\sqrt{-i}\sqrt{m}|x|\cdot
+  \Gamma\!\left(\frac{1}{2},-im|x|^2\right)\right) \\
+&=(\partial_x|x|)\cdot\partial_{|x|}\left(1-e^{-im|x|^2}\sqrt{-i}\sqrt{m}|x|\cdot
+  \Gamma\!\left(\frac{1}{2},-im|x|^2\right)\right) \\
+&=\underbrace{\left(\usebox{\msfigurefour}\right)}_{\text{\textcircled{1}}}
+  \times\left(
+  \begin{aligned}
+    &-\left\{e^{-im|x|^2}\cdot(-im\,2|x|)\right\}\cdot
+      \left\{\sqrt{-i}\sqrt{m}|x|\right\}
+      \left\{\Gamma\!\left(\frac{1}{2},-im|x|^2\right)\right\}
+      -\left\{e^{-im|x|^2}\right\}\left\{\sqrt{-i}\sqrt{m}\right\} \\
+    &\times\left\{\Gamma\!\left(\frac{1}{2},-im|x|^2\right)\right\}
+      -\left\{e^{-im|x|^2}\right\}\left\{\sqrt{-i}\sqrt{m}|x|\right\}
+      \left\{\underbrace{\partial_{|x|}\Gamma\!\left(\frac{1}{2},-im|x|^2\right)}\right\} \\
+    &\left(\text{Where}\quad\sim\;=2\cdot\frac{i}{\sqrt{-i}}\sqrt{m}\,e^{im|x|^2}
+      \quad\text{\textcircled{$\because$}\; from the calculation of $\Gamma$ on p.\ \textcircled{13}}\right)
+  \end{aligned}\right) \\
+&=\underbrace{\left(\usebox{\msfigurefive}\right)}_{\text{\textcircled{1}}}
+  \left(\begin{aligned}
+    &2i\sqrt{-i}\,m^{1.5}|x|^2e^{-im|x|^2}\cdot
+      \Gamma\!\left(\frac{1}{2},-im|x|^2\right) \\
+    &-\sqrt{-i}\,m^{0.5}e^{-im|x|^2}\Gamma\!\left(\frac{1}{2},-im|x|^2\right) \\
+    &-i\,2m|x|
+  \end{aligned}\right)
+  \qquad\text{Thus, (2.2) is established.}\quad //
+\end{align*}
+
+% ======================================================================
+% 14 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S 3\par
+
+Now, using formula $B$, we carry out the proof of the lemma in \S 1.
+
+\noindent\textbf{Lemma}\par
+In what follows, $R_n\coloneqq\bigl(\sqrt{\frac{2\beta\hbar}{M}(2\pi)}\,n,\ n\in\mathbb{N}\bigr)$, and the normalization constant is $C_n\coloneqq(-2i)\frac{MR_n}{2\beta\hbar}$.
+% TODO: Check feedback.md
+Let $f(\xi)$ be an arbitrary sufficiently well-behaved test function (independent of $\hbar$).
+
+Then the following equality holds in the sense of distributions.
+% TODO: Check feedback.md
+\begin{equation*}
+\lim_{\hbar\to0}\int_{-\infty}^{\infty} d\xi\,
+\left(\theta(\xi-R_n)\,C_n\,e^{i\left(\frac{M}{2\beta\hbar}\right)\xi^2}\right)f(\xi)
+=f(R_n)\qquad //
+\end{equation*}
+
+\noindent Proof) In what follows, let $m\coloneqq\frac{M}{2\beta\hbar}$. By formula $B$,
+% TODO: Check feedback.md
+\begin{align*}
+&\int_{-\infty}^{\infty} d\xi\,\left\{\theta(\xi-R_n)\,C_n\,e^{i\left(\frac{M}{2\beta\hbar}\right)\xi^2}\right\}f(\xi)\\
+&\quad=\left.\bigl\{\theta(\xi-R_n)\,C_n\,f(\xi)\bigr\}\right|_{\xi=0}
+\times\bigl\{(-2)H_m^\infty(0)\bigr\}\\
+&\qquad+\bigl\{e^{imR_n^2}\,C_n\,f(R_n)\bigr\}
+\left.\bigl\{H_m^\infty(|\xi|)\operatorname{sgn}(\xi)\cdot(-1)\bigr\}\right|_{\xi=R_n}\\
+&\qquad-\int_{-\infty}^{\infty} d\xi\,\bigl\{e^{im\xi^2}H_m^\infty(|\xi|)\operatorname{sgn}(\xi)\cdot\theta(\xi-R_n)\cdot\partial_\xi f(\xi)\bigr\}\,C_n.
+\end{align*}
+
+% TODO: Check feedback.md
+\begin{equation*}
+\left(
+\begin{aligned}
+&\text{Here,}\\
+&\begin{aligned}
+1)\quad C_n\cdot H_m^\infty(|R_n|)
+&=(-2i)\frac{MR_n}{2\beta\hbar}
+\left\{\frac{(-i/2)}{\left(\frac{M}{2\beta\hbar}\right)R_n}
++\left(H_m^\infty(|R_n|)-\frac{(-i/2)}{\left(\frac{M}{2\beta\hbar}\right)R_n}\right.\right.\\
+&\Rightarrow(-1)+(-2i)\frac{MR_n}{2\beta\hbar}\cdot
+\left(\underbrace{H_m^\infty(|R_n|)-\frac{(-i/2)}{\left(\frac{M}{2\beta\hbar}\right)R_n}}_{\sim O(\hbar^2)\cdot O(1/R_n^3)}\right)
+\end{aligned}\\
+&2)\quad e^{imR_n^2}=\exp\left[i\left(\frac{M}{2\beta\hbar}\right)\left(\frac{2\beta\hbar}{M}\right)2\pi n^2\right]=1
+\end{aligned}
+\right)
+\end{equation*}
+
+% ======================================================================
+% 15 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill $\S 3$\par
+
+% TODO: Check feedback.md
+\begin{align*}
+&\fallingdotseq\ \underbrace{f(R_n)}_{\text{dominant}}
+ -\underbrace{(-2i)\left(\frac{MR_n}{2\beta\hbar}\right)
+ \left(H_{hn}^{\infty}(|R_n|)-\frac{(-i/2)}{\left(\frac{M}{2\beta\hbar}\right)R_n}\right)}_{\sim O(\hbar^1)\,O(1/R_n^2)}
+\\[1em]
+% TODO: Check feedback.md
+&\quad-\underbrace{\int_{-L}^{\infty}d\zeta\,
+ \left\{e^{iM\zeta^2}H_{hn}^{\infty}(|\zeta|)\,
+ \operatorname{sgn}(\zeta)\cdot\theta(\zeta-R_n)\cdot\partial_{\zeta}f(\zeta)\right\}
+ (-2i)\frac{MR_n}{2\beta\hbar}}_{
+ \left(\begin{gathered}
+ \begin{aligned}
+ &\text{1) The oscillation-trimming effect due to }e^{iM\zeta^2}\theta(\zeta-R_n)\leq O(\hbar)\cdot O(1/R_n)\\
+ &\text{2) The amplitude-reduction effect due to }H_{hn}^{\infty}(|\zeta|)\cdot\theta(\zeta-R_n)\lesssim O(\hbar)\cdot O(1/R_n)
+ \end{aligned}\\
+ \text{Let us keep these in mind.}
+ \end{gathered}\right)}
+\\[1em]
+&\longrightarrow\ f(R_n)\qquad(\text{as }\hbar\to 0)\qquad //
+\end{align*}
+
+% ======================================================================
+% 16 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\textbf{3-2) List of Definitions}\hfill\S~3
+
+\begin{enumerate}
+\item[\textcircled{1}] $\hbar\,(\in\mathbb{R})>0$ (The basic parameter that plays the leading role in this manuscript, it is the Planck constant in quantum mechanics. In this manuscript, let us call it the Mathematical Planck constant.)
+
+% TODO: Check feedback.md
+\item[\textcircled{2}] $\delta\mathrel{:\mkern-2mu\equiv}1/9$, \quad $\delta'\equiv 2/9$ (Note that for these $\delta,\delta'$, $\frac{1}{2}-\delta'-2\delta>0$.)
+
+\item[\textcircled{3}] $\beta$ is a positive real constant, physically the end time of Schr\"odinger time evolution.
+
+\item[\textcircled{4}] $M$ is a positive real constant, physically the mass of the particle under consideration.
+
+\item[\textcircled{5}] $\displaystyle R_n\mathrel{:\mkern-2mu\equiv}\sqrt{\frac{2\beta\hbar}{M}\cdot 2\pi}\times n\quad(n\in\mathbb{N})$
+
+% TODO: Check feedback.md
+\item[\textcircled{6}] $\displaystyle \Delta_n\mathrel{:\mkern-2mu\equiv}R_{n+1}-R_n\left(=\sqrt{\frac{2\beta\hbar}{M}\cdot 2\pi}\right)$
+
+% TODO: Check feedback.md
+\item[\textcircled{7}] $\mu(R_n)$ ($=\mu_n$, sometimes abbreviated this way) $\displaystyle \mathrel{:\mkern-2mu\equiv}1-\frac{\ln(R_n)-2}{R_n-2}$
+
+\hspace*{1em}$\displaystyle \left(\therefore\ \left(e^{\mu_n}\right)^{\frac{R_n}{2}-1}=\frac{e^{R_n/2}}{\sqrt{R_n}}\right)$
+
+\item[\textcircled{8}] $\alpha(R_n)$ ($=\alpha_n$, sometimes abbreviated this way) $\mathrel{:\mkern-2mu\equiv}\beta e^{-\mu_n}$
+
+\hspace*{1em}$\displaystyle \left(\therefore\ \left(\beta/\alpha_n\right)^{\frac{R_n}{2}-1}=\frac{e^{R_n/2}}{\sqrt{R_n}}\right)$
+
+% TODO: Check feedback.md
+\item[\textcircled{9}] $e^{-1}\widetilde{R}\mathrel{:\mkern-2mu\equiv}e^{-\mu(R)}R$ ($R$ is what is obtained from $R_n$ by taking $\hbar\to 0$.)
+
+% TODO: Check feedback.md
+\item[\textcircled{\scriptsize 10}] $\overline{T_j}\mathrel{:\mkern-2mu\equiv}\hbar^\delta\cdot j\quad(j\in\mathbb{N})$
+
+\item[\textcircled{\scriptsize 11}] $\begin{aligned}[t]
+M_\beta&\mathrel{:\mkern-2mu\equiv}\frac{M}{2\hbar\beta}, &
+M_\alpha&\mathrel{:\mkern-2mu\equiv}\frac{M}{2\hbar\alpha_n} \\[.5em]
+M_\mu&\mathrel{:\mkern-2mu\equiv}\frac{M}{2\hbar\beta(1-e^{-\mu_n})}, &
+M_{\mu\mu}&\mathrel{:\mkern-2mu\equiv}\frac{M}{2\hbar\beta(1-e^{-\mu_n})\cdot e^{-\mu_n}}
+\end{aligned}$
+\end{enumerate}
+
+% ======================================================================
+% 17 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\S~3
+
+\begin{itemize}
+% TODO: Check feedback.md
+\item
+\begin{equation*}
+\widetilde g(\widetilde R,r_j,S;\Pi_{\mathrm{odd}}^M)
+\mathrel{:\equiv} f(\widetilde R,S;\Pi_{\mathrm{odd}}^M)
+\frac{\sqrt{\bar r_j}\,e^{-\bar r_j/2}\,\widetilde\theta(\bar r_j-X)\,e^{J(\bar r_j,R(\widetilde R))}}{R(\widetilde R)-\bar r_j}.
+\end{equation*}
+
+% TODO: Check feedback.md
+\item
+\begin{equation*}
+\widetilde h(\widetilde R,r_j,S;\Pi_{\mathrm{odd}}^M)
+\mathrel{:\equiv} f(\widetilde R,S;\Pi_{\mathrm{odd}}^M)\,
+\partial_{\bar r_j}\left(
+\frac{\sqrt{\bar r_j}\,e^{-\bar r_j/2}\,\widetilde\theta(\bar r_j-X)\,e^{J(\bar r_j,R(\widetilde R))}}{R(\widetilde R)-\bar r_j}
+\right).
+\end{equation*}
+
+% TODO: Check feedback.md
+\item
+\begin{align*}
+g(R,\bar r_j,S;\Pi_{\mathrm{odd}}^M)
+&\mathrel{:\equiv} f(\widetilde R(R),S;\Pi_{\mathrm{odd}}^M)\cdot
+\partial_R\bigl(Re^{1-\mu(R)}\bigr)
+\frac{\bigl(\sqrt{\bar r_j}\,e^{-\bar r_j/2}\,\widetilde\theta(\bar r_j-X)\,e^{J(\bar r_j,R)}\bigr)}{Re^{-\mu(R)}-\bar r_j}.
+\end{align*}
+
+% TODO: Check feedback.md
+\item
+\begin{align*}
+h(R,\bar r_j,S;\Pi_{\mathrm{odd}}^M)
+&\mathrel{:\equiv} f(\widetilde R(R),S;\Pi_{\mathrm{odd}}^M)\cdot
+\partial_R\bigl(Re^{1-\mu(R)}\bigr)\\
+&\qquad\times\left(\partial_{\bar r_j}\left\{
+\frac{\bar r_j\,e^{-\bar r_j/2}\,\widetilde\theta(\bar r_j-X)\,e^{J(\bar r_j,R)}}{Re^{\mu(R)}-\bar r_j}
+\right\}\right).
+\end{align*}
+
+% TODO: Check feedback.md
+\item
+\begin{equation*}
+e^{J(\bar r_j,R(\widetilde R))}
+\mathrel{:\equiv}\exp\left[
+\frac{-(\bar r_j-R(\widetilde R))}{2\bigl(1-e^{-\mu(R(\widetilde R))}\bigr)}
+\left(\mu(R(\widetilde R))-\bigl[1-e^{-\mu(R(\widetilde R))}\bigr]\right)
+\right].
+\end{equation*}
+
+% TODO: Check feedback.md
+\item
+\begin{align*}
+f(\widetilde R,S;\Pi_{\mathrm{odd}}^M)
+&\mathrel{:\equiv}\exp\left[-\int d\widetilde R\,\frac{b(\widetilde R)}{a(\widetilde R)}\right]
+\int d\widetilde R\,\exp\left[+\int d\widetilde R\,\frac{b(\widetilde R)}{a(\widetilde R)}\right]\\
+&\quad\cdot\biggl\{e^{-(S-1)\widetilde R}
+\underbrace{\left[\Pi_{\mathrm{odd}}^M(e^{\widetilde R})\times e^{-\widetilde R}
+-\frac{1}{\widetilde R}-\frac{1}{S\cdot\widetilde R^2}\right]}_{(\equiv:\,\phi\text{ factor})}
+\biggr\}.
+\end{align*}
+
+\item
+\begin{equation*}
+a(\widetilde R)\mathrel{:\equiv}
+\left.\left[\frac{1}{R(\widetilde R)-r}\,\sqrt r\,e^{-r/2}\,e^{J(r,R(\widetilde R))}\right]\right|_{r=\widetilde R/e}.
+\end{equation*}
+
+\item
+\begin{equation*}
+b(\widetilde R)\mathrel{:\equiv}\left(\frac{1}{e^2}\right)
+\left.\left[\begin{aligned}
+&+e^2\,\partial_{\widetilde R}\left(\frac{1}{R(\widetilde R)-r}\,\sqrt r\,e^{-r/2}\,e^{J(r,R(\widetilde R))}\right)\\
+&+e\,\partial_r\left(\frac{1}{R(\widetilde R)-r}\,\sqrt r\,e^{-r/2}\,e^{J(r,R(\widetilde R))}\right)
+\end{aligned}\right]\right|_{r=\widetilde R/e}.
+\end{equation*}
+\end{itemize}
+
+\noindent\(\ast\) From the definition of $f$, note that $f$ is a solution of the following linear differential equation:
+% TODO: Check feedback.md
+\begin{align*}
+\partial_{\widetilde R}f(\widetilde R,S;\Pi_{\mathrm{odd}}^M)
+&=e^{-(S-1)\widetilde R}\,\widetilde\theta(R(\widetilde R)-X)
+\left[\Pi_{\mathrm{odd}}^M(e^{\widetilde R})e^{-\widetilde R}
+-\frac{1}{\widetilde R}-\frac{1}{S\widetilde R^2}\right]\frac{1}{a(\widetilde R)}\\
+&\quad-f(\widetilde R,S;\Pi_{\mathrm{odd}}^M)\cdot\frac{b(\widetilde R)}{a(\widetilde R)}.
+\end{align*}
+
+\begin{itemize}
+% TODO: Check feedback.md
+\item
+\begin{align*}
+F(\widetilde R(R_n),S,\Pi_{\mathrm{odd}}^M)
+&\mathrel{:\equiv} f(\widetilde R(R_n),S;\Pi_{\mathrm{odd}}^M)\\
+&\quad\times\left\{
+\frac{2\sqrt{2}\,\pi\,\exp\left[-i\left(\frac{2\beta\hbar}{M}\right)
+\left(\frac{1}{16(1-e^{-\mu_n})}\right)
+\left([1-e^{-\mu_n}]^2-\mu_n^2e^{-\mu_n}\right)\right]\cdot\partial_R\bigl(Re^{1-\mu(R)}\bigr)}
+{\sqrt{i}\;R_n\cdot(1-e^{-\mu_n})^{1.5}e^{-\mu_n}}
+\right\}.
+\end{align*}
+
+% TODO: Check feedback.md
+\item
+\begin{equation*}
+e^{i\hbar(\ldots)_n}\mathrel{:\equiv}
+\exp\left[i\left(\frac{2\beta\hbar}{M}\right)
+\left(\frac{1}{16(1-e^{-\mu_n})}\right)
+\left([1-e^{-\mu_n}]^2-\mu_n^2e^{-\mu_n}\right)\right].
+\end{equation*}
+\end{itemize}
+
+% TODO: Check feedback.md
+\hfill\(\mathord{/}\mathord{/}\)
+

@@ -1,0 +1,100 @@
+\documentclass[11pt,a4paper]{article}
+
+% ==========================================
+% Mathematics
+% ==========================================
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{mathtools}
+\usepackage{amsthm}
+\usepackage{bm}
+\usepackage{physics}
+\usepackage{indentfirst}
+
+% ==========================================
+% Font
+% ==========================================
+\usepackage{newtxtext}
+\usepackage{newtxmath}
+\usepackage{microtype}
+
+% ==========================================
+% Figures and Tables
+% ==========================================
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{subcaption}
+
+% ==========================================
+% Page Layout
+% ==========================================
+\usepackage[
+    a4paper,
+    top=25mm,
+    bottom=25mm,
+    left=25mm,
+    right=25mm
+]{geometry}
+
+\usepackage{setspace}
+\setstretch{1.15}
+
+% ==========================================
+% Hyperlinks
+% ==========================================
+\usepackage{xcolor}
+
+\usepackage[
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    urlcolor=blue
+]{hyperref}
+
+\usepackage{cleveref}
+
+% ==========================================
+% Theorem Environments
+% ==========================================
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% ==========================================
+% Equation Numbering
+% ==========================================
+\numberwithin{equation}{section}
+
+% ==========================================
+% Document Information
+% ==========================================
+\title{
+    The Distributional Riemann Operator
+    and the Arrow of Time
+}
+
+\author{Hitoshi Ishida}
+
+\date{\today}
+
+% ==========================================
+% Document
+% ==========================================
+\begin{document}
+% ==========================================
+% Manuscript
+% ==========================================
+\input{Handwriting.tex}
+
+\end{document}

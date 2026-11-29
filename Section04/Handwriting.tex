@@ -1,0 +1,569 @@
+% ======================================================================
+% 1 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\section*{\S 4. Non-Hermitian Time Evolution with $\infty$ counter term and Separation of the $\{AB(-c)+\text{Renormalized}\}$ Term:}
+
+\begin{itemize}
+\item
+% TODO: Check feedback.md
+The infinite sum over $R_n$ of the holomorphic function $F(R_n,S;\Pi_{\mathrm{odd}}^{M})$ of $S$ defined in \S 2 converges absolutely for $\sigma\geq 1$:
+\begin{equation}
+\frac{1}{\epsilon_0\ln(1/\hbar)}
+\sum_{R_n>22e} F(R_n,S;\Pi_{\mathrm{odd}}^{M},X)
+\qquad (\text{for }\sigma\geq 1)\quad\cdots
+\tag{1.1}
+\end{equation}
+
+% TODO: Check feedback.md
+Owing to the absence of the measure ($\coloneqq R_{n+1}(\hbar)-R_n(\hbar)$), this (1.1) gives a divergence of $\sim O(\hbar^{-1/2})$ as $\hbar\to 0$.
+
+Here, if the following term (an $\infty$ counter term), which has exactly the same form as (1.1) but the opposite sign,
+\begin{equation}
+-\frac{1}{\epsilon_0\ln(1/\hbar)}
+\sum_{R_{\ell}>22e} F(R_{\ell},S;\Pi_{\mathrm{odd}}^{M},X)
+\qquad (\text{for }\sigma\geq 1)\quad\cdots
+\tag{1.2}
+\end{equation}
+is added, the result clearly converges to the value $0$ as $\hbar\to 0$. That is,
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\frac{1}{\epsilon_0\ln(1/\hbar)}
+\sum_{R_n>22e} F(R_n,S;\Pi_{\mathrm{odd}}^{M},X)
+-\frac{1}{\epsilon_0\ln(1/\hbar)}
+\sum_{R_{\ell}>22e} F(R_{\ell},S;\Pi_{\mathrm{odd}}^{M},X)=0
+\\[2pt]
+&\qquad (\text{for }\sigma\geq 1,\ \forall\,\hbar>0)\qquad\cdots
+\end{aligned}
+\tag{1.3}
+\end{equation}
+
+% TODO: Check feedback.md
+Hence
+\begin{equation}
+\begin{aligned}
+0={}&\lim_{\mu\to\infty}\lim_{\hbar\to 0}
+\left(
+\begin{aligned}
+&\frac{1}{\epsilon_0\ln(1/\hbar)}
+\sum_{R_n>22e} F(R_n,S;\Pi_{\mathrm{odd}}^{M},X)
+\\[-2pt]
+&\quad -\frac{1}{\epsilon_0\ln(1/\hbar)}
+\sum_{R_{\ell}>22e} F(R_{\ell},S;\Pi_{\mathrm{odd}}^{M},X)
+\end{aligned}
+\right)
+\\[2pt]
+&\qquad (\text{for }\sigma\geq 1,)\qquad\cdots
+\end{aligned}
+\tag{1.4}
+\end{equation}
+\end{itemize}
+
+% ======================================================================
+% 2 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill\S\,4\par
+
+% TODO: Check feedback.md
+Furthermore (the right-hand side of $1.4$, its $21={}$)
+
+% TODO: Check feedback.md
+\begin{equation*}
+\lim_{M\to\infty}\lim_{\hbar\to0}
+\left(
+\begin{aligned}
+&\frac{1}{\varepsilon_0\ln(1/\hbar)}
+ \sum_{R_n>22e} F(R_n,s;\Pi^M_{\mathrm{odd}},X)\cdot\underset{\sim}{1}
+\\
+&{}-\frac{1}{\varepsilon_0\ln(1/\hbar)}
+ \sum_{R_\ell>22e} F(R_\ell,s;\Pi^M_{\mathrm{odd}},X)
+\end{aligned}
+\right)
+\end{equation*}
+
+% TODO: Check feedback.md
+(By the oscillatory integral formula of \S\,3, the $1$ above can be transformed as follows. \emph{By this, the number-theoretic space $\ifdefined\textcolor\textcolor{red}{R_n}\else R_n\fi$; this is directly intertwined with the zeta information that is $\Pi^M_{\mathrm{odd}}(e^{\ifdefined\textcolor\textcolor{red}{R_n}\else R_n\fi})$; and the space $\ifdefined\textcolor\textcolor{blue}{\xi}\else\xi\fi$ (at time $\beta$) where quantum-mechanical superoscillations occur are linked.})
+
+% TODO: Check feedback.md
+\begin{equation*}
+=\lim_{M\to\infty}\lim_{\hbar\to0}
+\left(
+\begin{aligned}
+&\frac{1}{\varepsilon_0\ln(1/\hbar)}
+ \sum_{R_n>22e}F(R_n,s;\Pi^M_{\mathrm{odd}},X)\cdot{}
+\\
+&\quad\left\{
+\begin{aligned}
+&\int_{-\infty}^{\infty}d\xi\,\theta(\ifdefined\textcolor\textcolor{blue}{\xi}\else\xi\fi-\ifdefined\textcolor\textcolor{red}{R_n}\else R_n\fi)
+ \underset{\sim\!\sim\;\text{\textcircled{1}}}{e^{\frac{i}{\hbar}\frac{M}{2\beta}\xi^2}}
+ \left(-2i\frac{MR_n}{2\beta\hbar}\right)
+\\
+&{}+(\text{start-up err.})
+\end{aligned}
+\right\}
+\\
+&{}-\frac{1}{\varepsilon_0\ln(1/\hbar)}
+ \sum_{R_\ell>22e}F(R_\ell,s;\Pi^M_{\mathrm{odd}},X)
+\end{aligned}
+\right)
+\end{equation*}
+
+% TODO: Check feedback.md
+\[
+\left(\vcenter{\hbox{\begin{minipage}{0.88\linewidth}
+where
+\begin{align*}
+\text{start-up err.}\mathrel{:\!\equiv}{}&
+\left\{H_{M_\beta}^{\infty}(|R_n|)
+-\frac{(-i/2)}{\left(\frac{M}{2\beta\hbar}\right)R_n}\right\}
+(-1)\left(-2i\frac{M}{2\beta\hbar}R_n\right)
+\\
+&{}+\int_{-\infty}^{\infty}d\xi\,\Bigl\{e^{iM_\beta\xi^2}\cdot H_{M_\beta}^{\infty}(|\xi|)
+\\
+&\qquad\times(-1)\operatorname{sgn}(\xi)
+ \left(-2i\frac{MR_n}{2\beta\hbar}\right)\theta(\xi-R_n)
+\\
+&\qquad\cdot\partial_\xi\left(\theta(\xi-X)\sqrt{\xi}\,e^{-\xi/2}
+ \frac{e^{R_n/2}}{\sqrt{R_n}}\right)
+\end{align*}
+
+Preliminary problem
+\begin{equation*}
+\lim_{\hbar\to0}\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\sum_{R_n>22e}F(R_n,s;\Pi^M_{\mathrm{odd}},X)
+(\text{start-up err})=0\qquad //
+\end{equation*}
+
+Proof) Obvious.\quad //
+\end{minipage}}}\right)
+\]
+
+% ======================================================================
+% 3 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill \S\,4\,\textcircled{3}\par
+
+% TODO: Check feedback.md
+\[
+\left(\vcenter{\hbox{\begin{minipage}{0.84\linewidth}
+Further, put part \textcircled{1} into the form of the time-evolution solution for the Riemann Hamiltonian introduced in \S\,2. Note, however, that
+\[
+\underset{\sim\!\sim\!\sim\!\sim\!\sim\!\sim\!\sim\!\sim}{
+  \left(\frac{e^{R_n/2}}{\sqrt{R_n}}\right)
+  =\left(e^{1-\frac{\ln(R_n)-2}{R_n-2}}\right)^{\frac{R_n}{2}-1}
+}.
+\]
+\end{minipage}}}\right)
+\]
+
+% TODO: Check feedback.md
+\begin{align*}
+={}&\lim_{M\to\infty}\lim_{\hbar\to0}\Biggl(
+  \frac{1}{\varepsilon_0\ln(1/\hbar)}
+  \sum_{R_n>22e} F(R_n,S;\Pi_{\mathrm{odd}}^M,X)
+  \int_{-\infty}^{\infty}d\xi\,
+  \Biggl\{\theta(\xi-R_n)\left(-2i\frac{MR_n}{2\beta\hbar}\right)
+  \\
+ &\qquad\times\sqrt{\xi}\,e^{-\xi/2}\,\theta(\xi-X)\,
+  e^{\frac{i}{\hbar}\frac{M}{2\beta}\xi^2}
+  \left(e^{1-\frac{\ln(R_n)-2}{R_n-2}}\right)^{\frac{R_n}{2}-1\mathclose{)}}
+  \Biggr\}
+  \\
+ &\qquad-\frac{1}{\varepsilon_0\ln(1/\hbar)}
+  \sum_{R_{\ell}>22e}F(R_{\ell},S;\Pi_{\mathrm{odd}}^M,X)\Biggr)
+\end{align*}
+
+% TODO: Check feedback.md
+\[
+\left(\vcenter{\hbox{\begin{minipage}{0.84\linewidth}
+Here, with regard to
+\[
+\exp\left[1-\frac{\ln(R_n)-2}{R_n-2}\right]
+\quad\left(\equiv\colon e^{\mu(R_n)}\right),
+\]
+we adopt an appropriate initial time $\alpha_n\,(>0)$ so that the following equality holds:
+\[
+e^{\mu(R_n)}\equiv\colon\beta/\alpha_n.
+\]
+
+\medskip
+\noindent\(\ast\) As pointed out in \S\,2, in this manuscript, in order to make the unnecessary error terms vanish appropriately as $\hbar\to0$, we applied a slight Wick rotation to the time variable $t$ as follows:
+% TODO: Check feedback.md
+\[
+t\to t\cdot\underset{\sim\!\sim\!\sim}{(1-i\varepsilon)},\qquad \varepsilon>0.
+\]
+Consequently, in order to make the trailing factor $(\beta)^{\frac{R_n}{2}-1\mathclose{)}}$ at the final time of the time evolution the real number $e^{\mu(R_n)}$, we moved the trailing factor $(\alpha_n)^{\frac{R_n}{2}-1\mathclose{)}}$ at the initial time of the time evolution to the final-time side, wrote it as $(\beta/\alpha_n)^{\frac{R_n}{2}-1}$, and chose to make it agree with
+% TODO: Check feedback.md
+\[
+\left(
+\frac{\beta\ooalign{$(1-i\varepsilon)$\cr\hidewidth$\diagup$\hidewidth\cr}}
+     {\alpha_n\ooalign{$(1-i\varepsilon)$\cr\hidewidth$\diagup$\hidewidth\cr}}
+\right)^{R_n/2-1}
+=\frac{e^{R_n/2}}{\sqrt{R_n}}
+\quad\left(=\bigl(e^{\mu(R_n)}\bigr)^{\frac{R_n}{2}-1}\right).
+\]
+\end{minipage}}}\right)
+\]
+
+% ======================================================================
+% 4 page
+% ======================================================================
+
+\providecommand{\ManuscriptInk}[2]{\ifdefined\textcolor\textcolor{#1}{#2}\else#2\fi}
+\providecommand{\ManuscriptWave}[1]{\begingroup\sbox{0}{$\displaystyle #1$}\vtop{\offinterlineskip\copy0\kern1pt\hbox to \wd0{\cleaders\hbox{$\scriptstyle\sim\!$}\hfill}}\endgroup}
+
+% TODO: Check feedback.md
+\noindent\S\,4\par
+
+% TODO: Check feedback.md
+\begin{align*}
+={}&\lim_{M\to\infty}\lim_{\hbar\to0}\Biggl(
+ \frac{1}{\epsilon_0\ln(1/\hbar)}
+ \sum_{R_n>22e}F(R_n,S;\Pi_{\mathrm{odd}}^M,X)
+ \,\cdot\!\int_{-\infty}^{\alpha}d\xi\,
+ \biggl\{\theta(\ManuscriptInk{blue}{\xi}-\ManuscriptInk{red}{R_n})
+ \left(-2i\frac{MR_n}{2\beta\hbar}\right)
+ \\
+ &\qquad\times\ManuscriptWave{\sqrt{\xi}\,e^{-\xi/2}\,\theta(\xi-X)\,
+ e^{\tfrac{i}{\hbar}\tfrac{M}{2\beta}\xi^2}
+ \left(\beta/\alpha_n\right)^{\frac{R_n}{2}-1}}_{\text{\textcircled{2}}}
+ \biggr\}
+ \\
+ &\qquad-\frac{1}{\epsilon_0\ln(1/\hbar)}
+ \sum_{R_\ell>X+1}F(R_\ell,S;\Pi_{\mathrm{odd}}^M,X)\Biggr)
+\end{align*}
+
+% TODO: Check feedback.md
+\[
+\left(\begin{aligned}
+ &\text{Then substitute the time-evolution formula already explained}\[-1pt]
+ &\text{into the wavy-underlined part \textcircled{2} of the expression above.}\\[3pt]
+ &\ManuscriptWave{\text{The time-evolution formula is directly connected to}}\\[3pt]
+ &\ManuscriptWave{\lim_{\alpha\to\beta-0}\mathrm{Kip}\bigl(\beta,\ManuscriptInk{blue}{\xi}\mid\alpha,\ManuscriptInk{green}{\tilde{\xi}}\bigr)
+ =\delta\bigl(\ManuscriptInk{blue}{\xi}-\ManuscriptInk{green}{\tilde{\xi}}\bigr)
+ \quad\text{at }\alpha\to\beta-0.}\\[3pt]
+ &\ManuscriptWave{\text{Thus, the three---the number-theoretic space }\ManuscriptInk{red}{R_n}\text{, the space}}\\[3pt]
+ &\ManuscriptWave{\ManuscriptInk{blue}{\xi}\text{ at time }\beta\text{ in quantum mechanics, and the space }\ManuscriptInk{green}{\tilde{\xi}}\text{ at time }\alpha_n\text{---}}\\[3pt]
+ &\ManuscriptWave{\text{are linked by this substitution.}}
+\end{aligned}\right)
+\]
+
+% TODO: Check feedback.md
+\begin{align*}
+={}&\lim_{M\to\infty}\lim_{\hbar\to0}\Biggl(
+ \frac{1}{\epsilon_0\ln(1/\hbar)}
+ \sum_{R_n>22e}F(R_n,S;\Pi_{\mathrm{odd}}^M,X)
+ \,\cdot\!\int_{-\infty}^{\alpha}d\xi\,
+ \biggl\{\theta(\ManuscriptInk{blue}{\xi}-\ManuscriptInk{red}{R_n})
+ \left(-2i\frac{MR_n}{2\beta\hbar}\right)
+ \\
+ &\qquad\times\Biggl\{\int_{-\infty}^{\infty}d\tilde{\xi}\,
+ \mathrm{Kip}\bigl(\beta,\ManuscriptInk{blue}{\xi}\mid\alpha_n,\ManuscriptInk{green}{\tilde{\xi}}\bigr)
+ \left(\sqrt{\tilde{\xi}}\,e^{-\tilde{\xi}/2}\,\tilde{\theta}(\tilde{\xi}-X)\,
+ e^{\tfrac{i}{\hbar}\tfrac{M}{2\alpha_n}\tilde{\xi}^{2}}\right)
+ \\
+ &\qquad\qquad+\left(\frac{-i\hbar}{2M}\right)\bigl(\text{Kip tet exp.}\bigr)
+ \Biggr\}\biggr\}
+ \\
+ &\qquad-\frac{1}{\epsilon_0\ln(1/\hbar)}
+ \sum_{R_\ell>22e}F(R_\ell,S;\Pi_{\mathrm{odd}}^M,X)\Biggr)
+\end{align*}
+
+% ======================================================================
+% 5 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\[
+\left(\vcenter{\hbox{%
+\begin{minipage}{0.88\linewidth}
+where
+% TODO: Check feedback.md
+\[
+\begin{aligned}
+&\text{\textcircled{1}}\quad
+\operatorname{kip}\bigl(\beta,\xi\mid\alpha_n,\tilde{\xi}\bigr):\equiv
+\sqrt{\frac{M}{2\pi i\hbar(\beta-\alpha_n)}}
+\exp\left[\frac{i}{\hbar}\frac{M(\xi-\tilde{\xi})^2}{2(\beta-\alpha_n)}\right]
+\\
+&\qquad{}\times\exp\left[
+\frac{-1}{2(\beta-\alpha_n)}
+\left\{
+\begin{aligned}
+& (\xi-R_n)\bigl([\beta-\alpha_n]-\alpha_n\ln[\beta/\alpha_n]\bigr)\\
+& {}+(\tilde{\xi}-R_n)\bigl(\beta\ln[\beta/\alpha_n]-[\beta-\alpha_n]\bigr)
+\end{aligned}
+\right\}\right]
+\\
+&\qquad{}\times\exp\left[
+\frac{i\hbar}{8M(\beta-\alpha_n)}
+\left\{(\beta-\alpha_n)^2-\beta\alpha_n\ln^2[\beta/\alpha_n]\right\}
+\right].
+\end{aligned}
+\]
+% TODO: Check feedback.md
+\[
+\begin{aligned}
+&\text{\textcircled{2}}\quad
+\text{kip tet one.}:\equiv (\beta-\alpha_n)
+\int_0^1 d\nu\int_{-\infty}^{\infty}d\tilde{\xi}\,
+\operatorname{kip}\bigl(\beta,\xi\mid\beta-[\beta-\alpha_n]\nu,\tilde{\xi}\bigr)
+\\
+&\qquad{}\times\left\{
+\begin{aligned}
+&\left(\frac{-1}{4\tilde{\xi}^{2}}+\frac{-1}{2\tilde{\xi}}+\frac{1}{4}\right)\theta(\tilde{\xi}-X)\\
+&{}+\left(\frac{1}{\tilde{\xi}}-1+\frac{2iM}{\hbar(\beta-[\beta-\alpha_n]\nu)}\tilde{\xi}\right)
+\cdot\partial_{\tilde{\xi}}\theta(\tilde{\xi}-X)\\
+&{}+\partial_{\tilde{\xi}}^2\theta(\tilde{\xi}-X)
+\end{aligned}
+\right\}
+\\
+&\qquad\sqrt{\tilde{\xi}}\,e^{-\tilde{\xi}/2}
+ e^{\frac{i}{\hbar}\frac{M\tilde{\xi}^{2}}{2(\beta-[\beta-\alpha_n]\nu)}}
+\left(\frac{\beta-[\beta-\alpha_n]\nu}{\alpha_n}\right)^{\frac{R_n}{2}-1}
+\end{aligned}
+\]
+
+\noindent Lemma
+% TODO: Check feedback.md
+\[
+\lim_{\hbar\to 0}\left(
+\begin{aligned}
+&\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\sum_{R_n>22e} F(R_n,S;\Pi_{\mathrm{odd}}^{M},X)\\
+&\quad\int_{-\infty}^{\infty}d\xi\,\theta(\xi-R_n)
+\left(-2i\frac{MR_n}{2\beta\hbar}\right)\\
+&\quad{}\times\left(\frac{-i\hbar}{2M}\right)\bigl(\text{kip tet one.}\bigr)
+\end{aligned}
+\right)=0\qquad //
+\]
+% TODO: Check feedback.md
+\noindent Proof) Omitted. //
+\end{minipage}%
+}}\right)
+\]
+
+% ======================================================================
+% 6 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{align*}
+={}&\lim_{M\to\infty}\lim_{\hbar\to0}\Biggl(
+\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\sum_{R_n>22e}F(R_n,s;\Pi_{\mathrm{odd}}^{M},X)
+\int_{-\infty}^{\infty}d\xi\,\Bigl\{\theta(\xi-R_n)
+\left(-2i\,\frac{MR_n}{2\beta\hbar}\right)\\
+&\quad\times\int_{-\infty}^{\infty}d\widehat{\xi}\,
+K_{i\phi}(\beta,\xi\mid\alpha_n,\widetilde{\xi})
+\left(\sqrt{\widehat{\xi}}\,e^{-\widehat{\xi}/2}
+\widehat{\theta}(\widehat{\xi}-X)
+ e^{\frac{i}{\hbar}\frac{M}{2\alpha_n}\widehat{\xi}^{2}}\right)\\
+&\quad-\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\sum_{R_{\ell}>22e}F(R_{\ell},s;\Pi_{\mathrm{odd}}^{M},X)
+\Biggr)
+\end{align*}
+
+% TODO: Check feedback.md
+\begin{equation*}
+\left(\begin{aligned}
+&\text{Lemma}\\
+&\quad\text{By Fubini's theorem, in the above equation,}\\
+&\quad\int_{-\infty}^{\infty}d\xi\int_{-\infty}^{\infty}d\widehat{\xi}
+=\int_{-\infty}^{\infty}d\widehat{\xi}\int_{-\infty}^{\infty}d\xi
+\quad\text{holds. //}\\
+&\text{Proof) Omitted. //}
+\end{aligned}\right)
+\end{equation*}
+
+% TODO: Check feedback.md
+\begin{align*}
+={}&\lim_{M\to\infty}\lim_{\hbar\to0}\Biggl(
+\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\sum_{R_n>22e}F(R_n,s;\Pi_{\mathrm{odd}}^{M},X)\cdot
+\left(-2i\,\frac{MR_n}{2\beta\hbar}\right)\\
+&\quad\times\int_{-\infty}^{\infty}d\widehat{\xi}\,
+\left(\sqrt{\widehat{\xi}}\,e^{-\widehat{\xi}/2}
+\widehat{\theta}(\widehat{\xi}-X)
+ e^{\frac{i}{\hbar}\frac{M}{2\alpha_n}\widehat{\xi}^{2}}\right)\\
+&\quad\times\int_{-\infty}^{\infty}d\xi\,\theta(\xi-R_n)
+K_{i\phi}(\beta,\xi\mid\alpha_n,\widetilde{\xi})
+-\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\sum_{R_{\ell}>X+1}F(R_{\ell},s;\Pi_{\mathrm{odd}}^{M},X)
+\Biggr)
+\end{align*}
+
+% TODO: Check feedback.md
+(For $K_{i\phi}(\beta,\xi\mid\alpha_n,\widetilde{\xi})$ in this equation, substitute the one on p.~\textcircled{4}.)
+
+% TODO: Check feedback.md
+\begin{align*}
+={}&\lim_{M\to\infty}\lim_{\hbar\to0}\Biggl(
+\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\sum_{R_n>22e}F(R_n,s;\Pi_{\mathrm{odd}}^{M},X)\cdot
+\left(-2i\,\frac{MR_n}{2\beta\hbar}\right)\\
+&\quad\times\int_{-\infty}^{\infty}d\widehat{\xi}\,
+\left(\sqrt{\widehat{\xi}}\,e^{-\widehat{\xi}/2}
+\widehat{\theta}(\widehat{\xi}-X)
+ e^{\frac{i}{\hbar}\frac{M}{2\alpha_n}\widehat{\xi}^{2}}\right)\\
+&\quad\times\int_{-\infty}^{\infty}d\xi\,\theta(\xi-R_n)\,
+\Biggl\{\sqrt{\frac{M}{2\pi i\hbar(\beta-\alpha_n)}}
+\exp\left[\frac{i}{\hbar}\frac{M(\xi-\widehat{\xi})^2}{2(\beta-\alpha_n)}\right]\\
+&\qquad\times\exp\left[
+\frac{-1}{2(\beta-\alpha_n)}
+\left\{\begin{aligned}
+&(\xi-R_n)\bigl([\beta-\alpha_n]-\alpha_n\ln[\beta/\alpha_n]\bigr)\\
+&{}+(\widehat{\xi}-R_n)\bigl(\beta\ln[\beta/\alpha_n]-[\beta-\alpha_n]\bigr)
+\end{aligned}\right\}\right]\\
+&\qquad\times\exp\left[
+\frac{i\hbar}{8M(\beta-\alpha_n)}
+\bigl\{(\beta-\alpha_n)^2-\beta\alpha_n\ln^2[\beta/\alpha_n]\bigr\}
+\right]\Biggr\}\\
+&\quad-\frac{1}{\varepsilon_0\ln(1/\hbar)}
+\sum_{R_{\ell}>22e}F(R_{\ell},s;\Pi_{\mathrm{odd}}^{M},X)
+\Biggr)
+\end{align*}
+
+% ======================================================================
+% 7 page
+% ======================================================================
+
+(Use the type B formula for the $\xi$ integral)
+
+% TODO: Check feedback.md
+\begin{equation}
+=\lim_{M\to\infty}\lim_{\hbar\to 0}
+\left(
+\begin{aligned}
+&\frac{1}{\varepsilon_0\ln(1/\hbar)}
+  \sum_{R_n>22e}F(R_n,S;\Pi_{\mathrm{odd}}^{M},X)
+  \times(C\text{ term})
+  \quad {\ifdefined\color\color{blue}\fi (\sim\infty_2)}
+\\[1ex]
+&+\frac{1}{\varepsilon_0\ln(1/\hbar)}
+  \sum_{R_n>22e}F(R_n,S;\Pi_{\mathrm{odd}}^{M},X)
+  \times(AB(-C)+\text{Renormalized term})
+\\[-0.5ex]
+&\hspace{13em}{\ifdefined\color\color{blue}\fi
+  (\sim\text{dominant}+(-\infty_2)+\infty_1)}
+\\[1ex]
+&+\frac{1}{\varepsilon_0\ln(1/\hbar)}
+  \sum_{R_n>22e}F(R_n,S;\Pi_{\mathrm{odd}}^{M},X)
+  \quad(E\text{ term})
+  \quad {\ifdefined\color\color{blue}\fi (\sim 0)}
+\\[1ex]
+&-\frac{1}{\varepsilon_0\ln(1/\hbar)}
+  \sum_{R_n>22e}F(R_n,S;\Pi_{\mathrm{odd}}^{M},X)
+\\[-0.5ex]
+&\hspace{11em}{\ifdefined\color\color{blue}\fi (\sim(+\infty_1))}
+\end{aligned}
+\right)
+\quad\cdots
+\tag{7.1}
+\end{equation}
+
+% TODO: Check feedback.md
+% FIGURE_1 bounding box (normalized): x_min=559, y_min=217, x_max=782, y_max=509
+[[FIGURE_1]]
+
+\noindent $\ast$ The above asymptotic values in Blue will be shown in succession in the lemmas.
+
+% TODO: Check feedback.md
+\noindent where,
+\begin{equation*}
+\begin{aligned}
+&\bigl(AB(-C)+\text{Renormalized term}\bigr)
+\\
+&\quad :\equiv \int_{-\infty}^{\infty} d\xi\,\sqrt{\xi}\,e^{-\xi/2}\,
+  \theta(\xi-1000)\,
+  e^{i\left(\frac{M}{2\beta\hbar}\right)
+    \frac{(\xi-R_ne^{-\mu_n})^2}{(1-e^{-\mu_n})e^{-\mu_n}}}
+\\
+&\quad\phantom{{}:\equiv{}}\times H_{m\mu}^{\infty}(|\xi-R_n|)\,
+  \operatorname{sgn}(\xi-R_n)\,C_n\,
+  \sqrt{\left(\frac{1}{\pi i}\right)
+        \left(\frac{M}{2\beta\hbar}\right)
+        \left(\frac{1}{1-e^{-\mu_n}}\right)}
+\\
+&\quad\phantom{{}:\equiv{}}\times \exp\left[
+  \frac{-1}{2(1-e^{-\mu_n})}
+  \left\{\begin{aligned}
+  &0\bigl([1-e^{-\mu_n}]-e^{-\mu_n}\mu_n\bigr)
+  \\
+  &+(\xi-R_n)\bigl(\mu_n-[1-e^{-\mu_n}]\bigr)
+  \end{aligned}\right\}\right]
+\\
+&\quad\phantom{{}:\equiv{}}\times \exp\left[
+  i\left(\frac{M}{2\beta\hbar}\right)
+   \left(\frac{1}{16(1-e^{-\mu_n})}\right)
+   \left([1-e^{-\mu_n}]^2-\mu_n^2e^{-\mu_n}\right)
+  \right]
+\\[1ex]
+&\quad\phantom{{}:\equiv{}}{\ifdefined\color\color{blue}\fi
+  \bigl(\sim\lvert\text{dominant}\rvert+(-\infty_2)+(\infty_1)\bigr)}
+\end{aligned}
+\end{equation*}
+
+% ======================================================================
+% 8 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent\hfill $\S 4$
+
+% TODO: Check feedback.md
+\begin{align*}
+&\bullet\quad (\text{Right-hand side})\mathrel{:\equiv}
+  \int_{-\infty}^{\infty} d\tilde{\xi}\,\sqrt{\tilde{\xi}}\,e^{-\tilde{\xi}/2}\,\tilde{\theta}(\tilde{\xi}-X)\,
+  e^{i\left(\frac{M}{2\beta\hbar}\right)\frac{\tilde{\xi}^{2}}{e^{-\mu_n}}}
+\\
+&\qquad\times \int_{-\infty}^{\infty} d\xi\,
+  \exp\left[i\left(\frac{M}{2\beta\hbar}\right)\frac{(\xi-\tilde{\xi})^2}{(1-e^{-\mu_n})}\right]
+  H_{hm\mu}^{\infty}\bigl(\lvert\xi-\tilde{\xi}\rvert\bigr)\,
+  \operatorname{sgn}(\tilde{\xi}-R_n)
+\\
+&\qquad\times \theta(\xi-R_n)d_n
+  \sqrt{\left(\frac{1}{\pi i}\right)\left(\frac{M}{2\beta\hbar}\right)\left(\frac{1}{1-e^{-\mu_n}}\right)}
+\\
+&\qquad\times \partial_\xi\left(\exp\left[
+  \frac{-1}{2(1-e^{-\mu_n})}
+  \left\{\begin{aligned}
+  & (\xi-R_n)\bigl([1-e^{-\mu_n}]-e^{-\mu_n}\mu_n\bigr) \\
+  & {}+(\tilde{\xi}-R_n)\bigl(\mu_n-[1-e^{-\mu_n}]\bigr)
+  \end{aligned}\right\}\right]\right)
+\\
+&\qquad\times \exp\left[i\left(\frac{M}{2\beta\hbar}\right)
+  \left(\frac{1}{16(1-e^{-\mu_n})}\right)
+  \left([1-e^{-\mu_n}]^2-\mu_n^2e^{-\mu_n}\right)\right]
+  \qquad (\sim 0)
+\end{align*}
+
+% TODO: Check feedback.md
+\begin{align*}
+&\bullet\quad (C\text{ side})\mathrel{:\equiv}
+  \int_{-\infty}^{\infty} d\tilde{\xi}\,
+  \left\{\sqrt{\tilde{\xi}}\,e^{-\tilde{\xi}/2}\,\tilde{\theta}(\tilde{\xi}-X)\,
+  e^{i\left(\frac{M}{2\beta\hbar}\right)\frac{\tilde{\xi}^{2}}{e^{-\mu_n}}}\right\}
+  \Biggl\{(-2)H_{hm\mu}^{\infty}(0)\,\theta(\tilde{\xi}-R_n)d_n
+\\
+&\qquad\times \sqrt{\left(\frac{1}{\pi i}\right)\left(\frac{M}{2\beta\hbar}\right)\left(\frac{1}{1-e^{-\mu_n}}\right)}
+  \exp\left[\frac{-1}{2(1-e^{-\mu_n})}
+  \left\{\begin{aligned}
+  & (\xi-R_n)\bigl([1-e^{-\mu_n}]-e^{-\mu_n}\mu_n\bigr) \\
+  & (\tilde{\xi}-R_n)\bigl(\mu_n-[1-e^{-\mu_n}]\bigr)
+  \end{aligned}\right\}\right]
+\\
+&\qquad\times \exp\left[i\left(\frac{M}{2\beta\hbar}\right)
+  \left(\frac{1}{16(1-e^{-\mu_n})}\right)
+  \left([1-e^{-\mu_n}]^2-\mu_n^2e^{-\mu_n}\right)\right]\Biggr\}
+  \qquad (\sim +\infty_2)
+\end{align*}
+
+\noindent\hfill (End of \S~4)\quad //
+
