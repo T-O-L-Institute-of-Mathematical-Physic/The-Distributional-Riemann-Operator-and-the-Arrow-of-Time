@@ -763,7 +763,7 @@ As a result of the above, we obtain eight kinds of formulas of the following typ
 \noindent $\S 3$\par
 
 \newcommand{\ManuscriptPlotSlot}[1]{\mathord{\text{[plot~#1]}}}
-\newcommand{\ManuscriptStrike}[1]{\mathord{\begingroup\setbox0=\hbox{$\displaystyle #1$}\rlap{\raisebox{.6ex}{\rule{\wd0}{.4pt}}}\box0\endgroup}}
+\renewcommand{\ManuscriptStrike}[1]{\mathord{\begingroup\setbox0=\hbox{$\displaystyle #1$}\rlap{\raisebox{.6ex}{\rule{\wd0}{.4pt}}}\box0\endgroup}}
 
 % TODO: Check feedback.md
 \noindent $\bullet$ Type $d$ (Formula)\par
@@ -878,8 +878,8 @@ H_m^\infty\bigl(|\tilde{\xi}-\star|\bigr)\cdot
 
 % TODO: Check feedback.md
 \newcommand{\msgraph}[1]{\bigl(\text{[graph #1]}\bigr)}
-\newcommand{\msmark}[1]{\text{\textcircled{#1}}}
-\newcommand{\mswave}{\mathord{\sim\!\sim\!\sim}}
+\renewcommand{\msmark}[1]{\text{\textcircled{#1}}}
+\renewcommand{\mswave}{\mathord{\sim\!\sim\!\sim}}
 \newcommand{\msstrike}[1]{\begingroup\setbox0=\hbox{$\displaystyle #1$}\rlap{\raisebox{-1.2ex}{\setlength{\unitlength}{\dimexpr\wd0/100\relax}\begin{picture}(0,0)\put(0,0){\line(6,1){100}}\end{picture}}}\box0\endgroup}
 
 \noindent\textbullet\ Type $C^{\prime\prime}$ (formula)
