@@ -1,0 +1,218 @@
+\documentclass[11pt,a4paper]{article}
+
+% ==========================================
+% Mathematics
+% ==========================================
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{mathtools}
+\usepackage{amsthm}
+\usepackage{bm}
+\usepackage{physics}
+\usepackage{indentfirst}
+\usepackage[normalem]{ulem}
+
+\usepackage{adjustbox}
+\usepackage{array}
+\usepackage{empheq}
+\usepackage{import} % Resolve each section's relative input and figure paths.
+
+% ==========================================
+% Font
+% ==========================================
+\usepackage{newtxtext}
+\usepackage{newtxmath}
+\usepackage{microtype}
+
+% ==========================================
+% Figures and Tables
+% ==========================================
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{subcaption}
+
+% ==========================================
+% Page Layout
+% ==========================================
+\usepackage[
+    a4paper,
+    top=25mm,
+    bottom=25mm,
+    left=25mm,
+    right=25mm
+]{geometry}
+
+\usepackage{setspace}
+\setstretch{1.15}
+
+% ==========================================
+% Hyperlinks
+% ==========================================
+\usepackage{xcolor}
+
+\usepackage[
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    urlcolor=blue
+]{hyperref}
+
+\usepackage{cleveref}
+
+% ==========================================
+% Theorem Environments
+% ==========================================
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% ==========================================
+% Equation Numbering
+% ==========================================
+% Automatic numbering within each section: (1.1), (1.2), (2.1), ...
+\numberwithin{equation}{section}
+% For the alternative (1-1) format, uncomment the next line:
+% \renewcommand{\theequation}{\thesection-\arabic{equation}}
+% Use equation + aligned for one number per multiline formula.
+% Use align + \notag on continuation lines for one number per equality.
+% Use empheq with align for a shared brace and separate equation numbers.
+% Use \label{eq:...} and Eq.~\eqref{eq:...} rather than manual tags.
+
+% ==========================================
+% Underlines and grouped manuscript blocks
+% ==========================================
+% Text: \uline{...} or \uwave{...}, both allow line breaks.
+% Math: \ManuscriptMathWave{...} (argument without $...$).
+% The wave depth is measured from the formula, so it clears fractions
+% and integrals. A unique name avoids clashing with local \mswave macros.
+\newsavebox{\ManuscriptWaveBox}
+\newcommand{\ManuscriptMathWave}[1]{%
+  \ensuremath{\mathord{\mbox{%
+    \sbox{\ManuscriptWaveBox}{$\displaystyle #1$}%
+    \setlength{\ULdepth}{\dp\ManuscriptWaveBox}%
+    \uwave{\usebox{\ManuscriptWaveBox}}%
+  }}}%
+}
+% Example: \ManuscriptMathWave{{}-R_n\coth(R_n)}
+% For a binary operator inside the wave, include {} before the minus.
+%
+% Parentheses around prose and numbered displays: use this environment
+% rather than nesting a numbered align inside an outer equation*.
+% Optional argument sets the width of the inner minipage.
+\newenvironment{manuscriptparen}[1][0.94\linewidth]{%
+  \par\medskip\noindent
+  $\left(\begin{minipage}{#1}\ignorespaces
+}{%
+  \end{minipage}\right)$\par\medskip\ignorespacesafterend
+}
+%
+% Wide numbered comparison table: equation outside adjustbox, and
+% $\displaystyle\begin{array}...\end{array}$ inside adjustbox.
+% Reserve space for the equation number (max width=0.90\linewidth).
+% For vertical spacing between blocks, use \par\medskip or
+% \par\vspace{\baselineskip}.
+
+% ==========================================
+% Document Information
+% ==========================================
+\title{
+    The Distributional Riemann Operator
+    and the Arrow of Time
+}
+
+\author{Hitoshi Ishida\\
+\small T.O.L. Institute of Mathematical Physic, Nara, Japan\\
+\small \href{mailto:h.ishida@tol-mathphys.co.jp}{\nolinkurl{h.ishida@tol-mathphys.co.jp}}}
+
+\date{\today}
+
+% ==========================================
+% Master document: section loaders
+% ==========================================
+% Each imported file must be a BODY ONLY (no documentclass,
+% begin{document}, end{document}, or repeated package loading).
+% Paths are relative to the root main.tex.
+\newcommand{\LoadManuscriptBody}[2]{%
+  \IfFileExists{#1/#2}{%
+    \subimport{#1/}{#2}%
+  }{%
+    \PackageError{main}{Missing manuscript file #1/#2}{%
+      Check the actual file name in this directory and update main.tex.}%
+  }%
+}
+
+% For the existing handwritten section style: \section*{...}.
+% The section counter is set explicitly because section* does not advance it.
+\newcommand{\LoadManuscriptSection}[4]{%
+  \clearpage
+  \setcounter{section}{#1}%
+  \setcounter{subsection}{0}%
+  \setcounter{equation}{0}%
+  \setcounter{theorem}{0}%
+  \phantomsection
+  \addcontentsline{toc}{section}{\protect\numberline{#1}#4}%
+  \LoadManuscriptBody{#2}{#3}%
+}
+
+% Alternative for files whose first heading is a numbered \section{...}.
+% Use this instead of LoadManuscriptSection for such files.
+\newcommand{\LoadNumberedSection}[3]{%
+  \clearpage
+  \setcounter{section}{\numexpr#1-1\relax}%
+  \LoadManuscriptBody{#2}{#3}%
+}
+
+% ==========================================
+% Document
+% ==========================================
+\begin{document}
+
+% ==========================================
+% Title and Abstract (written directly in main.tex)
+% ==========================================
+\maketitle
+
+\begin{abstract}
+A method for fixing the values of the real parts of the nontrivial zeros of the Riemann zeta function along the lines of the Hilbert--P\'olya conjecture is still unknown, despite enormous efforts extending over many years.
+Judging from the developments on both the mathematical and physical sides over the past thirty-odd years, identifying an appropriate Hermitian operator that satisfies the required conditions in the ordinary sense appears to be an extremely difficult requirement.
+In this paper, we focus on a certain special operator that is clearly non-Hermitian in the ordinary sense. This non-Hermitian operator is obtained by appropriately reducing the free two-dimensional dynamical Schr\"odinger equation on a one-sheeted hyperboloid to one dimension in the vicinity of a classical periodic orbit on the same surface.
+By a simple argument, it can be seen that this one-dimensional Schr\"odinger equation becomes Hermitian in the distributional sense when the classical limit $\hbar\to 0$ is taken.
+This paper adopts this ``particular Hamiltonian that is non-Hermitian in the sense of ordinary functions but becomes Hermitian in the distributional sense'' as the Riemann operator, and demonstrates by straightforward calculations that it indeed retains sufficient information to fix the real parts of the nontrivial zeros of the Riemann zeta function at $1/2$.
+Furthermore, we also touch upon the remarkable structure in which the fixing of the real parts of the nontrivial zeros at $1/2$ in the classical limit $\hbar\to 0$ is mathematically equivalent to the fixing of the direction of time evolution of the non-Hermitian dynamical Schr\"odinger equation essentially employed therein to the direction from smaller to larger values.
+\end{abstract}
+
+% ==========================================
+% Table of Contents
+% ==========================================
+% The section loader registers the README titles for unnumbered headings.
+% Do not duplicate these entries in the body files.
+\tableofcontents
+
+% Section 01--10: retain existing manually headed (section*) body files.
+% If any body uses a numbered \section, use \LoadNumberedSection instead.
+\LoadManuscriptSection{1}{Section01}{Handwriting.tex}{Introduction}
+\LoadManuscriptSection{2}{Section02}{Handwriting.tex}{Distributional Riemann Operator}
+\LoadManuscriptSection{3}{Section03}{Handwriting.tex}{List of Frequently Used Oscillatory Integral Formulas and Definitions}
+\LoadManuscriptSection{4}{Section04}{Handwriting.tex}{Non-Hermitian Time Evolution with an Infinite Counterterm and Separation of the $AB(-C)$ and Renormalized Terms}
+
+\iffalse
+\LoadManuscriptSection{5}{Section05}{Handwriting.tex}{Adoption of Adjustment Points $r_j(n)$ and the Interdependence between Local and Global Grids}
+\LoadManuscriptSection{6}{Section06}{Handwriting.tex}{Superoscillatory Integrals over the Quantum Space $\tilde{\xi}$ (at the Initial Time), and Renormalization of the A-Term and the B-Term}
+\LoadManuscriptSection{7}{Section07}{Handwriting.tex}{Transformation into the Fractional-Type Difference Delta Function Form after Renormalization}
+\LoadManuscriptSection{8}{Section08}{Handwriting.tex}{Construction of the D-Fundamental Sequence $\Omega_{\lambda}^{(+)}$ Form by Integration over the Classical Space $\mathbb{R}$ under a Locally Uniform Grid}
+\LoadManuscriptSection{9}{Section09}{Handwriting.tex}{The $\Omega_{\lambda}^{(+)}$ Form with the Montel--Vitali Theorem and the Main Theorem (R.H.)}
+\LoadManuscriptSection{10}{Section10}{Handwriting.tex}{Mathematical Equivalence between (the Non-Hermitian Time Evolution Having the Arrow of Time Directed from Smaller to Larger Values as $\hbar \to 0$) and (the Real Parts of the Nontrivial Zeros of the Riemann Zeta Function Being Equal to $1/2$)}
+\fi
+
+\end{document}
