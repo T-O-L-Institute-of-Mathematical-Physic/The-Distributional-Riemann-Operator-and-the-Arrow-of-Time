@@ -1,0 +1,1070 @@
+% ======================================================================
+% 1 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\section*{\S 9\quad The $\Omega_\lambda^{(+)}$ Form with the Montel--Vitali Theorem and Main Theorem R.H.}
+
+\noindent 9-1)\par
+The $\Omega_\lambda$ form finally obtained in the previous section has the following form:
+% TODO: Check feedback.md
+\begin{equation}
+-|d|+\frac{\ln\bigl(1+|c|\cdot\hbar^{\varepsilon(\sigma,\eta,\hbar)-|d|}\bigr)}{\ln(1/\hbar)}
+\label{eq:s9-p001-e01}
+\end{equation}
+\begin{manuscriptparen}[0.65\linewidth]
+\noindent $\cdot$ $\varepsilon(\sigma,\eta,\hbar)$ is real and positive.\par
+\noindent $\cdot$ $|c|,|d|>0$.
+\end{manuscriptparen}
+
+We generally call this the $\Omega^{(+)}$ type.
+
+On the other hand, let us define the $\Omega^{(-)}$ type by the following formula:
+% TODO: Check feedback.md
+\begin{equation}
+\Omega^{(-)}\coloneqq -|d|+\frac{\ln\bigl(1-|c|\hbar^{\varepsilon(\sigma,\eta,\hbar)-|d|}\bigr)}{\ln(1/\hbar)}
+\label{eq:s9-p001-e02}
+\end{equation}
+
+These $\Omega^{(+)}$ and $\Omega^{(-)}$ satisfy the following very important relations.
+
+\medskip
+\noindent\textbf{Lemma 9-1}\par
+% TODO: Check feedback.md
+In what follows, let $\varepsilon(\sigma,\eta)$ be positive and real, let $\omega(\sigma,\eta)$ be real, and let $|c|,|d|>0$. Then both of the following, i) and ii), hold:
+
+% TODO: Check feedback.md
+\begin{equation}
+\text{i)}\quad
+\lim_{\hbar\to 0}\Omega^{(+)}
+=
+\left\{
+\begin{aligned}
+&\mathord{\cdot}\quad \text{when } 0<\varepsilon(\sigma,\eta,\hbar)<|d|\quad (\text{for }\forall\,\hbar>0);\\
+&\qquad -\varepsilon_0(\sigma,\eta)\quad
+\Bigl(\varepsilon_0(\sigma,\eta)\coloneqq\lim_{\hbar\to 0}\varepsilon(\sigma,\eta,\hbar)\Bigr)\\[0.5em]
+&\mathord{\cdot}\quad \text{when } 0<\varepsilon(\sigma,\eta,\hbar)<|d|\quad (\text{for }\forall\,\hbar>0);\\
+&\qquad -|d|
+\end{aligned}
+\right.
+\label{eq:s9-p001-e03}
+\end{equation}
+
+% ======================================================================
+% 2 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\mathrm{ii})\qquad
+\lim_{k\to 0}\Omega^{(-)}
+=
+\left\{
+\begin{aligned}
+&\mathord{\cdot}\;\text{when }0<\varepsilon(\sigma,\eta,k)<|d|\quad (\text{for }\forall k>0)\text{;}\\
+&\qquad -\varepsilon(\sigma,\eta)\cdot e^{i\omega(\sigma,\eta)}\\[0.5em]
+&\mathord{\cdot}\;\text{when }0<\varepsilon(\sigma,\eta,k)<|d|\quad (\text{for }\forall k>0)\text{;}\\
+&\qquad -|d|e^{i\omega(\sigma,\eta)}
+\end{aligned}
+\right.
+\label{eq:s9-p002-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+That is, $\text{right-hand side of i)}=\text{right-hand side of ii)}$ holds.
+
+% TODO: Check feedback.md
+However, the argument of
+\begin{equation}
+(\text{numerator of the logarithmic term of }\Omega^{(+)})
+=\ln\bigl(1+|c|k^{\varepsilon(\sigma,\eta,k)-|d|}\bigr)
+\label{eq:s9-p002-e02}
+\end{equation}
+is $>1$, so no $\ln 0$ divergence occurs. Hence uniform boundedness can be maintained completely even at $\varepsilon\approx |d|$.
+
+% TODO: Check feedback.md
+On the other hand, the argument of
+\begin{equation}
+(\text{numerator of the logarithmic term of }\Omega^{(-)})
+=\ln\bigl(1-|c|k^{\varepsilon(\sigma,\eta,k)-|d|}\bigr)
+\label{eq:s9-p002-e03}
+\end{equation}
+gives rise to a $\ln 0$ divergence at $\varepsilon(\sigma,\eta,k)=|d|+\frac{\ln|c|}{\ln(1/k)}$, and therefore uniform boundedness breaks down in the vicinity of $\varepsilon\approx |d|$.
+
+% TODO: Check feedback.md
+\begin{manuscriptparen}[0.94\linewidth]
+$\ast$ In fact, it is precisely uniform boundedness at $\varepsilon\approx |d|$ that is the key to the present method. The present method is applicable only when the function under consideration is on the $\Omega^{(+)}$ side. By the logic up to \S~8, our $\sum_p\operatorname{Arctan} k(p^{-s})$ is unmistakably of the $\Omega^{(+)}$ type.
+\end{manuscriptparen}
+\par\nobreak\noindent\hfill $/\!/$\par
+
+\noindent Proof) It is almost obvious, so it is omitted.
+
+% ======================================================================
+% 3 page
+% ======================================================================
+
+Now, if a real number $x$ satisfies
+\begin{equation}
+  x^2=5 \qquad \text{--- }\text{\textcircled{\scriptsize 1}}
+  \label{eq:s9-old-1-p003}
+\end{equation}
+one immediately obtains the conclusion $(x=\sqrt{5})\lor(x=-\sqrt{5})$. However, since the given original information $\text{\textcircled{\scriptsize 1}}$ contains no information about the sign of $x$, it is in principle impossible to identify, from the information in Eq.~\eqref{eq:s9-old-1-p003} alone, whether $x$ is on the positive side ($x=\sqrt{5}$) or on the negative side ($x=-\sqrt{5}$).
+
+By Lemma~9-1, exactly the same situation also arises in the $\Omega$ form. That is, suppose that a certain $P(\sigma,\eta)$ satisfies $0<\lvert P(\sigma,\eta)\rvert<\lvert d\rvert$ in the region $(\sigma,\eta)\in D$, and that there consequently exists a suitable $e^{i\phi(\sigma,\eta)}$ ($\phi\in\mathbb{R}$). Even though one can write
+% TODO: Check feedback.md
+\begin{equation}
+  P(\sigma,\eta)=-\lvert P(\sigma,\eta)\rvert e^{i\phi(\sigma,\eta)}
+  \qquad \text{--- }\text{\textcircled{\scriptsize 1}}^{\prime}
+  \label{eq:s9-old-1prime-p003}
+\end{equation}
+that is, even though one can write it in the form
+% TODO: Check feedback.md
+\begin{equation}
+  {}=\lim_{k\to0}\left(
+    -\lvert d\rvert+
+    \frac{\ln\bigl(1\pm\lvert c\rvert k^{\varepsilon(\sigma,\eta,k)-\lvert d\rvert}\bigr)}{\ln(1/k)}
+    e^{i\omega(\sigma,\eta,k)}
+  \right),
+  \label{eq:s9-p003-e01}
+\end{equation}
+the given original information $\text{\textcircled{\scriptsize 1}}^{\prime}$ is ``information after taking the limit''; in terms of the preceding example, ``$\text{\textcircled{\scriptsize 1}}$ is information after squaring.'' Since ``the information about $+\lvert c\rvert$ or $-\lvert c\rvert$ before taking the limit has already been lost''---``the information about $(+)$ or $(-)$ before squaring has been lost''---to identify whether the given $P(\sigma,\eta)$ came from $\Omega^{(+)}(\sigma,\eta,k)$ or instead from $\Omega^{(-)}(\sigma,\eta,k)$, it is now necessary to obtain deep, precise information about $P(\sigma,\eta)$ beyond the information that the left-hand side of Eq.~\eqref{eq:s9-old-1prime-p003} can be written in the form of the right-hand side.
+
+% ======================================================================
+% 4 page
+% ======================================================================
+
+% TODO: Check feedback.md
+And in fact, when $P(\sigma,\eta)$ is $\Omega_{\lambda}(\sigma,\eta,t)$, an extremely special holomorphic function in which the local grid-like $\lambda$ of this manuscript governs the global properties as they are, it is strictly on the $\Omega^{(+)}(\sigma,\eta,t)$ side, as can be seen from the rigorous derivation through \S~8. And if $P(x)$ is, is something derived from generalized prime powers other than those treated in this manuscript, it will become clear from the logic below that in every case it is on the $\Omega^{(-)}(\sigma,\eta,t)$ side.
+
+It could be said that the existence of this $\Omega^{(-)}(\sigma,\eta,t)$ is what is important in fundamentally distinguishing a mere tautology from the present method.
+
+% TODO: Check feedback.md
+\noindent 9-2) Let $\beta_m+i\gamma_m$ be the $m$th nontrivial zero that we wish to analyze, counting from the one nearest the real axis ($\frac{1}{2}\leq\beta_m<1$). In a neighborhood to the right of $s=\beta_m+i\gamma_m$, define the regions $\mathcal{D}_0\subset\mathcal{D}_1$ as in the figure below.
+
+(Here $\underline{\delta}\,(\ll 1)$ is a sufficiently small positive real constant.)
+
+% TODO: Check feedback.md
+\noindent\textit{[Figure placeholder 1]}\par
+
+% TODO: Check feedback.md
+\begin{align}
+\mathcal{D}_0 &\coloneqq \bigl(\sigma\in[\beta_m+\delta^2,\beta_m+\delta],\ \eta\in[\gamma_m-\delta,\gamma_m+\delta]\bigr),
+\label{eq:s9-p004-e01}\\
+\mathcal{D}_1 &\coloneqq \bigl(\sigma\in[\beta_m+\delta^L,\beta_m+\delta],\ L(\in\mathbb{N})\geq 3,\ \eta\in[\gamma_m-\delta,\gamma_m+\delta]\bigr).
+\label{eq:s9-p004-e02}
+\end{align}
+
+% TODO: Check feedback.md
+In what follows,
+\begin{equation}
+\ManuscriptMathWave{\beta_m\geq\frac{1}{2}+d}
+\quad\text{\uwave{($d$ is some positive real constant) is assumed.}}\quad\heartsuit
+\label{eq:s9-old-9-heart}
+\end{equation}
+
+% ======================================================================
+% 5 page
+% ======================================================================
+
+% TODO: Check feedback.md
+Define the reference series $G_\lambda(s,t)$, $H_\lambda(s,t)$, and $W_\lambda(s,t)$ as follows:
+\begin{align}
+G_\lambda(s,t)
+&:= \sum_{\bar r_j>23e} t^{2/18}\cdot
+\frac{g_\lambda(R=\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)
+      -g_\lambda(R=\bar r_j,\bar r_j,s;\overline{\Pi}_{\mathrm{odd}}^M,X)}
+     {\varepsilon_0 t^{2/18}}
+\label{eq:s9-old-9-1}\\
+H_\lambda(s,t)
+&:= \sum_{\bar r_j>23e} t^{2/18}
+\frac{h_\lambda(R=\bar r_{j+1},\bar r_j,s;\Pi_{\mathrm{odd}}^M,X)}{\varepsilon_0}
+\label{eq:s9-old-9-2}
+\end{align}
+\noindent\hfill ($*$ Take $g_\lambda$ and $h_\lambda$ to be the same as in \S~8.)\par
+\begin{equation}
+W_\lambda(s,t):=G_\lambda(s,t)+H_\lambda(s,t)
+\label{eq:s9-p005-e01}
+\end{equation}
+
+As confirmed in \S~8,
+% TODO: Check feedback.md
+with regard to (tangent Riemann initialization; the type parameter of the local grid also governs the global functional form itself;
+$G_\lambda(s,t)$ and $H_\lambda(s,t)$ are holomorphic with respect to the complex variable $s$ throughout the domain $D_0$, and with respect to the parameter $t\in(0,\delta)$ ($\delta$ is a sufficiently small positive real constant) and $s\in D_0$, with respect to them, under Assumption~(9.B), they are uniformly bounded from above and furthermore also converge as $t\to0$.
+\begin{equation}
+\lvert G_\lambda(s,t)\rvert\le d,\qquad
+\lvert H_\lambda(s,t)\rvert\le d\qquad(s\in D_0)
+\label{eq:s9-p005-e02}
+\end{equation}
+\begin{equation}
+\lim_{t\to0}W_\lambda(s,t)=W_{\lambda0}(s)\qquad(s\in D_0)
+\label{eq:s9-p005-e03}
+\end{equation}
+
+Using these $G_\lambda(s,t)$, $H_\lambda(s,t)$, and $W_\lambda(s,t)$, we declared in \S~8 that our function $B(s,t)$ satisfies the following limit equality:
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\lim_{t\to0} B(s,t)
+&= \lim_{t\to0}\Biggl[
+ e^{i\omega(\sigma,\eta,t)}G_\lambda(s,t)
+ \left(-\frac{3}{18}+\frac{\ln\!\left(1+\frac{1}{2}t^{\varepsilon(\sigma,\eta,t)-3/18}\right)}{\ln(1/t)}\right)\\
+&\qquad {}+e^{i\omega(\sigma,\eta,t)}H_\lambda(s,t)
+ \left(-\frac{3}{18}+\frac{\ln\!\left(1+t^{\varepsilon(\sigma,\eta,t)-3/18}\right)}{\ln(1/t)}\right)
+ \Biggr]
+\end{aligned}
+\label{eq:s9-old-9-3}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{manuscriptparen}[0.94\linewidth]
+where
+\begin{equation}
+\begin{aligned}
+\varepsilon_A(\sigma,\eta,t)
+&:=\frac{3}{18}-
+\frac{\ln\!\left(t^{\left|\frac{(B_\lambda)_0(s)}{G_\lambda(s,t)+H_\lambda(s,t)}\right|-3/18}-1\right)}{\ln(1/t)}\\[0.5em]
+\omega_A(\sigma,\eta,t)
+&:=\arg\!\left(\frac{-(B_\lambda)_0(s)}{G_\lambda(s,t)+H_\lambda(s,t)}\right)-\pi
+\end{aligned}
+\label{eq:s9-old-9-4}
+\end{equation}
+\end{manuscriptparen}
+
+% ======================================================================
+% 6 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent$\ast$ Here, in the extended domain $D_1$, $\lvert G_\lambda\pm H_\lambda\rvert\geq C(X,M)$.
+($X$ is the lower endpoint of the series, and $M$ is the truncation constant for the oscillatory term of the function $\pi(x)$.) We will show shortly that this holds $(>0)$.
+
+% TODO: Check feedback.md
+In fact, from \eqref{eq:s9-old-9-3} with \eqref{eq:s9-old-9-4}, we will now confirm that, on taking the limit $k\to0$ on both sides, this equality indeed holds in $D_1$:
+
+\medskip
+\noindent Here we note the following lemma:
+
+% TODO: Check feedback.md
+\noindent\textbf{Lemma 9-1:} ($E(s,k)\to0$ for $D_1$ uniformly)
+
+The following function $E(s,k)$, defined using the real functions $\omega(\sigma,\eta,k),\,\varepsilon(\sigma,\eta,k)\in(-\infty,\infty)$ defined in \eqref{eq:s9-old-9-4} and the complex function $G_\lambda(s,k)$, converges uniformly ($\to0$) throughout $D_1$ as $k\to0$. (for $-\infty<\varepsilon<\infty$)
+% TODO: Check feedback.md
+\begin{equation}
+E(s,k):=e^{i\omega_A(\sigma,\eta,k)}\,G_\lambda(s,k)\,
+\frac{\ln\!\left(\dfrac{1+k^{\varepsilon_A(\sigma,\eta,k)-3/18}}{1+(1/2)k^{\varepsilon_A(\sigma,\eta,k)-3/18}}\right)}{\ln(1/k)}
+\qquad\text{//}
+\label{eq:s9-p006-e01}
+\end{equation}
+
+\medskip
+\noindent(Proof)
+
+\noindent i) Taking $\varepsilon_A>3/18$:
+% TODO: Check feedback.md
+\begin{align}
+\frac{\ln\!\left(\dfrac{1+k^{\varepsilon_A-3/18}}{1+\tfrac12 k^{\varepsilon_A-3/18}}\right)}{\ln(1/k)}
+&=\frac{\ln\!\left(1+k^{\varepsilon_A-3/18}\right)-\ln\!\left(1+\tfrac12 k^{\varepsilon_A-3/18}\right)}{\ln(1/k)}
+\label{eq:s9-p006-e02}\\
+&\simeq\frac{(1/2)k^{\varepsilon_A-3/18}+O\!\left(k^{2(\varepsilon_A-3/18)}\right)}{\ln(1/k)}\to0
+\label{eq:s9-p006-e03}
+\end{align}
+
+% ======================================================================
+% 7 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent ii) When $\varepsilon_A=3/18$:
+\begin{equation}
+\frac{\ln\!\left(\dfrac{1+\hbar^{\varepsilon_A-3/18}}{1+\tfrac12\hbar^{\varepsilon_A-3/18}}\right)}{\ln(1/\hbar)}
+=\frac{\ln(2)-\ln(3/2)}{\ln(1/\hbar)}\longrightarrow 0
+\label{eq:s9-p007-e01}
+\end{equation}
+
+\noindent iii) When $\varepsilon_A<3/18$:
+% TODO: Check feedback.md
+\begin{align}
+\frac{\ln\!\left(\dfrac{1+\hbar^{\varepsilon_A-3/18}}{1+\tfrac12\hbar^{\varepsilon_A-3/18}}\right)}{\ln(1/\hbar)}
+&=\frac{\ln\!\left(\dfrac{1+\hbar^{-(3/18-\varepsilon_A)}}{1+\tfrac12\hbar^{-(3/18-\varepsilon_A)}}\right)}{\ln(1/\hbar)}
+\label{eq:s9-p007-e02}\\
+&=\frac{\ln\!\left(1+\hbar^{-(3/18-\varepsilon_A)}\right)-\ln\!\left(1+\tfrac12\hbar^{-(3/18-\varepsilon_A)}\right)}{\ln(1/\hbar)}
+\label{eq:s9-p007-e03}\\
+&=\frac{\ln\!\left(\hbar^{-(3/18-\varepsilon_A)}\cdot\left\{1+\hbar^{(3/18-\varepsilon_A)}\right\}\right)-\ln\!\left(\tfrac12\hbar^{-(3/18-\varepsilon_A)}\cdot\left\{1+2\hbar^{3/18-\varepsilon_A}\right\}\right)}{\ln(1/\hbar)}
+\label{eq:s9-p007-e04}\\
+&=\frac{\ln 2}{\ln(1/\hbar)}+O\!\left(\frac{\hbar^{3/18-\varepsilon}}{\ln(1/\hbar)}\right)\longrightarrow 0\qquad\text{//}
+\label{eq:s9-p007-e05}
+\end{align}
+
+% TODO: Check feedback.md
+Using this lemma, even if $\lim_{\hbar\to 0}E(\zeta,\hbar)$ (for $D_1$) is added to the right-hand side of Eq.~\eqref{eq:s9-old-9-3}, the equality is completely preserved on $D_1$:
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\text{Right-hand side of Eq.~\eqref{eq:s9-old-9-3}}\\
+&\quad=\lim_{\hbar\to 0}\left[
+\begin{aligned}
+& e^{i\omega_A(\sigma,\eta,\hbar)}G_\lambda(\zeta,\hbar)
+\left(-\frac{3}{18}+\frac{\ln\!\left(1+\tfrac12\hbar^{\varepsilon_A(\sigma,\eta,\hbar)-3/18}\right)}{\ln(1/\hbar)}\right)\\
+&\quad+e^{i\omega_A(\sigma,\eta,\hbar)}H_\lambda(\zeta,\hbar)
+\left(-\frac{3}{18}+\frac{\ln\!\left(1+\hbar^{\varepsilon_A(\sigma,\eta,\hbar)-3/18}\right)}{\ln(1/\hbar)}\right)\\
+&\quad+e^{i\omega_A(\sigma,\eta,\hbar)}G_\lambda(\zeta,\hbar)
+\frac{\ln\!\left(\dfrac{1+\hbar^{\varepsilon_A(\sigma,\eta,\hbar)-3/18}}{1+(1/2)\hbar^{\varepsilon_A(\sigma,\eta,\hbar)-3/18}}\right)}{\ln(1/\hbar)}
+\end{aligned}
+\right]
+\end{aligned}
+\label{eq:s9-p007-e06}
+\end{equation}
+
+% ======================================================================
+% 8 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&=\lim_{k\to 0}\biggl[
+  e^{i\omega_A(\sigma,\eta,k)}
+  \bigl(G_\lambda(s,k)+H_\lambda(s,k)\bigr)\Biggr.\
+&\qquad\qquad\Biggl.
+  \left(-\frac{3}{18}+
+  \frac{\ln\!\left(1+k^{\varepsilon_A(\sigma,\eta,k)-3/18}\right)}
+       {\ln(1/k)}\right)\biggr]\
+&\qquad\qquad\qquad\ManuscriptMathWave{\text{for }D_1}
+\end{aligned}
+\label{eq:s9-p008-e01}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{manuscriptparen}[0.94\linewidth]
+with
+\begin{align}
+\varepsilon_A(\sigma,\eta,k)
+&\mathrel{:\!\equiv}\frac{3}{18}-
+\frac{\ln\!\left(
+  k^{\left|\frac{(B_\lambda)_0(s)}{G_\lambda(s,k)+H_\lambda(s,k)}\right|-3/18}-1
+\right)}{\ln(1/k)}
+\label{eq:s9-p008-e02}\\
+\omega_A(\sigma,\eta,k)
+&\mathrel{:\!\equiv}\arg\!\left(\frac{(B_\lambda)_0(s)}{G_\lambda(s,k)+H_\lambda(s,k)}\right)-\pi
+\label{eq:s9-p008-e03}
+\end{align}
+\end{manuscriptparen}
+
+i.e.
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\lim_{k\to 0} B_\lambda(s,k)\\
+&\quad=\lim_{k\to 0}\left[
+  e^{i\omega_A(\sigma,\eta,k)}\overline{W}_\lambda(s,k)
+  \left(-\frac{3}{18}+\frac{\ln\!\left(1+k^{\varepsilon_A(\sigma,\eta,k)-3/18}\right)}{\ln(1/k)}\right)
+\right]\\
+&\qquad\qquad\qquad\qquad\ManuscriptMathWave{\text{for }D_1}
+\end{aligned}
+\label{eq:s9-old-9-4}
+\end{equation}
+
+\begin{manuscriptparen}[0.94\linewidth]
+where
+\begin{equation}
+W_\lambda(s,k)\mathrel{:\!\equiv}G_\lambda(s,k)+H_\lambda(s,k)
+\label{eq:s9-old-9-5}
+\end{equation}
+\end{manuscriptparen}
+
+Now, at this stage, in the simply connected domain $D_1$, it can be rigorously verified that the functions under the limits on the two sides of Eq.~\eqref{eq:s9-old-9-4}, with the $\lim_{k\to 0}$ signs removed, agree identically for arbitrary $k$ ($\in(0,\delta)$, where $\delta$ is a sufficiently small positive real number) and arbitrary $(\sigma,\eta)$.
+
+That is, the following lemma holds:
+
+% ======================================================================
+% 9 page
+% ======================================================================
+
+\noindent\textbf{Lemma 9-2}\par
+
+% TODO: Check feedback.md
+The real constant $\hbar$ satisfies $0<\hbar<\delta(\varepsilon_0)$ (where $\delta(\varepsilon_0)$ is a sufficiently small positive real constant depending on the given $\varepsilon_0$).
+
+% TODO: Check feedback.md
+Also suppose that the two families of holomorphic functions $B_{\lambda}(s,\hbar)$ and $\overline{W}_{\lambda}(s,\hbar)$, defined on a simply connected domain $D_0$ in the complex plane, satisfy $\overline{W}(s,\hbar)\neq 0$ and the following inequality at every point of $D_0$:
+\begin{equation}
+  0<\left|\frac{(B_{\lambda})_0(s)}{\overline{W}_{\lambda}(s,\hbar)}\right|<\frac{3}{18}.
+  \label{eq:s9-p009-e01}
+\end{equation}
+
+Then the families of functions $\varepsilon_A(\sigma,\eta,\hbar)$ and $\omega_A(\sigma,\eta,\hbar)$, real analytic in the real variables $\sigma$ and $\eta$ on $D_0$, can each be defined as single-valued functions as follows (uniquely in the sense that one continuous branch of the argument is fixed):
+% TODO: Check feedback.md
+\begin{equation}
+  \left.\begin{aligned}
+    \mathord{\cdot}\quad \varepsilon_A(\sigma,\eta,\hbar)
+      &:=\frac{3}{18}-\frac{\ln\!\left(\hbar^{\left|(B_{\lambda})_0(s)/\overline{W}_{\lambda}(s,\hbar)\right|-3/18}-1\right)}{\ln(1/\hbar)}
+      \\[0.5em]
+    \mathord{\cdot}\quad \omega_A(\sigma,\eta,\hbar)
+      &:=\arg\!\left(\frac{-(B_{\lambda})_0(s)}{\overline{W}_{\lambda}(s,\hbar)}\right)-\pi
+  \end{aligned}\right\}
+  \label{eq:s9-old-9-6}
+\end{equation}
+
+Furthermore, under these definitions, for each $\hbar\,(>0)$ the following identity holds at every point of $D_0$:
+\begin{equation}
+  \begin{aligned}
+    -(B_{\lambda})_0(s)
+      &=e^{i\omega_A(\sigma,\eta,\hbar)}\,\overline{W}_{\lambda}(s,\hbar)\\
+      &\quad\times\left\{-\frac{3}{18}+\frac{\ln\!\left(1+\hbar^{\varepsilon_A(\sigma,\eta,\hbar)-3/18}\right)}{\ln(1/\hbar)}\right\}.
+  \end{aligned}
+  \label{eq:s9-old-9-7}
+\end{equation}
+% TODO: Check feedback.md
+\noindent\hfill $//{}$\par
+
+% ======================================================================
+% 10 page
+% ======================================================================
+
+\noindent\textit{Proof)}\par
+
+% TODO: Check feedback.md
+By assumption, $\overline{W}(s,k)\ne 0$ and
+\begin{equation}
+0<\left|\frac{(B_\lambda)_0(s)}{W_\lambda(s,k)}\right|<\frac{3}{18}
+\label{eq:s9-p010-e01}
+\end{equation}
+always hold on the domain $D_0$. Therefore, the quotient $\frac{-(B_\lambda)_0(s)}{W(s,k)}$ is a holomorphic function with no zeros on the domain $D_0$. Its absolute value is expressed as follows using the real and imaginary parts:
+
+% TODO: Check feedback.md
+\begin{equation}
+\left|\frac{(B_\lambda)_0(s)}{\overline{W}_\lambda(s,k)}\right|
+=
+\sqrt{
+  \left(\operatorname{Re}\frac{(B_\lambda)_0(\sigma+i\eta)}{\overline{W}_\lambda(\sigma+i\eta,k)}\right)^2
+  +
+  \left(\operatorname{Im}\frac{(B_\lambda)_0(\sigma+i\eta)}{W_\lambda(\sigma+i\eta,k)}\right)^2
+}.
+\label{eq:s9-p010-e02}
+\end{equation}
+
+% TODO: Check feedback.md
+The real and imaginary parts of a holomorphic function are real-analytic functions of the real variables $\sigma,\eta$. Moreover, since the expression under the square root is positive at each point of $I$, the absolute value $\lvert B_\lambda(s,k)/w_\lambda(s,k)\rvert$ is real-analytic on the domain $J$. Here, by the assumption $0<k<\delta$, we have $\ln(1/k)=-\ln k>0$. At the same time, since by assumption
+\begin{equation}
+\left|\frac{(B_\lambda)_0}{\overline{W}_\lambda}\right|-\frac{3}{18}<0,
+\label{eq:s9-p010-e03}
+\end{equation}
+the following inequality holds:
+\begin{equation}
+k^{\left|(B_\lambda)_0/\overline{W}_\lambda\right|-3/18}
+=
+\exp\left(\left(\left|\frac{(B_\lambda)_0}{w_\lambda}\right|-\frac{3}{18}\right)\cdot\ln k\right)>1.
+\label{eq:s9-p010-e04}
+\end{equation}
+
+% ======================================================================
+% 11 page
+% ======================================================================
+
+% TODO: Check feedback.md
+Therefore, throughout the domain $D_0$, the condition on the argument of the logarithm
+\begin{equation}
+\hbar^{\left|(B_\lambda)_0(s)/\overline{W}_\lambda(s,t)\right|-3/18}-1>0
+\label{eq:s9-p011-e01}
+\end{equation}
+is satisfied. By composition of a positive-valued real-analytic function and the real-analytic natural logarithm function,
+% TODO: Check feedback.md
+\begin{equation}
+\mathcal{E}(\sigma,\eta,t):=\frac{3}{18}-
+\frac{\ln\!\left(\hbar^{\left|(B_\lambda)_0(s)/\overline{W}_\lambda(s,t)\right|-3/18}-1\right)}{\ln(1/\hbar)}
+\label{eq:s9-p011-e02}
+\end{equation}
+is defined consistently throughout the domain $D_0$ and is real-analytic with respect to $\sigma$ and $\eta$.
+
+% TODO: Check feedback.md
+Next, we check the argument function $\omega$. Since the holomorphic function $(B_\lambda)_0(s)/W_\lambda(s,t)$ on the simply connected domain $D_0$ has no zeros, by the ``existence theorem for a complex logarithm of a nonvanishing holomorphic function on a simply connected domain,'' we can fix a single-valued holomorphic branch of the complex logarithm on the domain $D_0$,
+\begin{equation}
+\ln\!\left(\frac{(B_\lambda)_0(s)}{\overline{W}_\lambda(s,t)}\right)
+=\ln\!\left|\frac{(B_\lambda)_0(s)}{\overline{W}_\lambda(s,t)}\right|
++i\arg\!\left(\frac{(B_\lambda)_0(s)}{\overline{W}_\lambda(s,t)}\right).
+\label{eq:s9-p011-e03}
+\end{equation}
+
+% TODO: Check feedback.md
+Since the imaginary part of a holomorphic function is real-analytic with respect to $\sigma$ and $\eta$, the argument $\arg\!\left(\frac{-(B_\lambda)_0(s)}{\overline{W}_\lambda(s,t)}\right)$ and the result of subtracting a constant from it,
+\begin{equation}
+\arg\!\left(\frac{-(B_\lambda)_0(s)}{\overline{W}_\lambda(s,t)}\right)-\pi
+\quad\bigl(\equiv\colon\omega(\sigma,\eta,t)\bigr),
+\label{eq:s9-p011-e04}
+\end{equation}
+are also
+
+% ======================================================================
+% 12 page
+% ======================================================================
+
+% TODO: Check feedback.md
+It is a function that is single-valued on the domain $D_0$ and real analytic with respect to $\sigma$ and $\eta$.
+
+Finally, we derive the identity.
+
+At any point in the domain $D_0$, if we move $3/18$ to the other side of the defining equation
+% TODO: Check feedback.md
+\begin{equation}
+\mathcal{E}_A(\sigma,\eta,\hbar)
+:= \frac{3}{18}
+- \frac{\ln\left(\hbar^{\left\lvert (B_\lambda)_0(s)/\overline{W}_\lambda(s,\hbar)\right\rvert-3/18}-1\right)}{\ln(1/\hbar)}
+\label{eq:s9-p012-e01}
+\end{equation}
+and multiply both sides by $\ln\hbar$, we obtain the following equality:
+\begin{equation}
+\left(\mathcal{E}_A(\sigma,\eta,\hbar)-3/18\right)\ln\hbar
+= \ln\left(\hbar^{\left\lvert (B_\lambda)_0(s)/\overline{W}_\lambda(s,\hbar)\right\rvert-3/18}-1\right).
+\label{eq:s9-p012-e02}
+\end{equation}
+Taking the exponential of both sides and moving $(-1)$ from the right-hand side to the left-hand side gives the following:
+% TODO: Check feedback.md
+\begin{equation}
+1+\hbar^{\mathcal{E}(\sigma,\eta,\hbar)-3/18}
+= \hbar^{\left\lvert (B_\lambda)_0(s)/\overline{W}_\lambda(s,\hbar)\right\rvert-3/18}.
+\label{eq:s9-p012-e03}
+\end{equation}
+Since both sides are positive, we can take their natural logarithms, and the equation can be rewritten as follows:
+\begin{equation}
+\ln\left(1+\hbar^{\mathcal{E}(\sigma,\eta,\hbar)-3/18}\right)
+= -\left(\left\lvert\frac{(B_\lambda)_0(s)}{\overline{W}_\lambda(s,\hbar)}\right\rvert-\frac{3}{18}\right)\ln(1/\hbar).
+\label{eq:s9-p012-e04}
+\end{equation}
+% TODO: Check feedback.md
+Dividing both sides by $\ln(1/\hbar)>0$, moving $-3/18$ to the other side, and rearranging, we obtain the following equality.
+
+% ======================================================================
+% 13 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+-\frac{3}{18}
++\frac{\ln\!\left(1+k^{\varepsilon(\sigma,\eta,k)-3/18}\right)}{\ln(1/k)}
+=-\left|\frac{(\beta_{\lambda})_{0}(s)}{\overline{W}_{\lambda}(s,k)}\right|
+\label{eq:s9-p013-e01}
+\end{equation}
+
+On the other hand, from the defining equation for $\omega(\sigma,\eta,k)$, the following holds:
+% TODO: Check feedback.md
+\begin{align}
+e^{i\omega(\sigma,\eta,k)}
+&\coloneqq e^{i\arg\left(-(\beta_{\lambda})_{0}(s)/\overline{W}_{\lambda}(s,k)\right)-i\pi}
+\label{eq:s9-p013-e02}\\
+&=-e^{i\arg\left(-(\beta_{\lambda})_{0}(s)/\overline{W}_{\lambda}(s,k)\right)}
+\label{eq:s9-p013-e03}
+\end{align}
+
+Calculating the triple product of the above two expressions and $\overline{W}_{\lambda}(s,k)$, we obtain
+\begin{align}
+&e^{i\omega(\sigma,\eta,k)}\times\overline{W}_{\lambda}(s,k)
+\times\left\{-\frac{3}{18}
++\frac{\ln\!\left(1+k^{\varepsilon(\sigma,\eta,k)-3/18}\right)}{\ln(1/k)}\right\}
+\notag\\
+&=-e^{i\arg\left(-(\beta_{\lambda})_{0}(s)/\overline{W}_{\lambda}(s,k)\right)}
+\times\overline{W}_{\lambda}(s,k)\times(-1)\times
+\left|\frac{-(\beta_{\lambda})_{0}(s)}{\overline{W}_{\lambda}(s,k)}\right|
+\label{eq:s9-p013-e04}\\
+&=\overline{W}_{\lambda}(s,k)
+\left\{e^{i\arg\left(-(\beta_{\lambda})_{0}(s)/\overline{W}_{\lambda}(s,k)\right)}
+\left|\frac{-(\beta_{\lambda})_{0}(s)}{\overline{W}_{\lambda}(s,k)}\right|\right\}
+\label{eq:s9-p013-e05}\\
+&=\overline{W}_{\lambda}(s,k)\times
+\left(\frac{-(\beta_{\lambda})_{0}(s)}{\overline{W}_{\lambda}(s,k)}\right)
+\label{eq:s9-p013-e06}\\
+&=-(\beta_{\lambda})_{0}(s)
+\label{eq:s9-p013-e07}
+\end{align}
+
+% TODO: Check feedback.md
+That is, for each $k$, the identity in question indeed holds for arbitrary $\sigma,\eta\ (\in\mathbb{D}_{0})$.\quad\textup{//}
+
+% ======================================================================
+% 14 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent$\ast$\quad Note that, for each fixed $k$ $(>0)$, the left-hand side of \eqref{eq:s9-old-9-7} is holomorphic in $s$, so the right-hand side is also holomorphic in $s$.
+
+% TODO: Check feedback.md
+Then, indeed, as declared throughout, we see that both sides of \eqref{eq:s9-old-9-3} when \eqref{eq:s9-old-9-4} converge uniformly on $D_0$ as $k\to 0$ and agree. (Because $E(s,k)$ tends uniformly to zero on $D_1$.)\hfill$//$
+
+\medskip
+Furthermore, the following lemma holds.
+
+\medskip
+\noindent\textbf{Lemma 9-3.}\par
+% TODO: Check feedback.md
+For $\forall s\in\text{the extended domain }D_1$ and $\forall k\in(0,a\ll 1)$, there exists a positive real constant $C(x,M)$ that is independent of $s$ and $k$ and depends only on the lower endpoint $x$ of the sum $\sum_{j>x}$ and the truncation parameter $M$ of the perturbation term, and the following lower bound holds:
+\begin{equation}
+\left|G_{\lambda}(s,k)+H_{\lambda}(s,k)\right|\geq C(x,M)\;(>0)
+\label{eq:s9-p014-e01}
+\end{equation}
+\noindent\hfill$//$\par
+
+\medskip
+\noindent\textit{Proof.}\quad This is easily derived by using the Euler--Maclaurin summation formula and Laplace's method.
+
+% ======================================================================
+% 15 page
+% ======================================================================
+
+By using Lemmas 9-1 through 9-3, we can proceed to the next lemma.
+
+\medskip
+\noindent\textbf{Lemma 9-4} (Inverse construction formula \eqref{eq:s9-old-9-8} and its validity in the ``minute barrier domain $D^*$'')
+
+% TODO: Check feedback.md
+By Lemma 9-3, since the family of holomorphic functions $\lvert W_\lambda(s,k)\rvert$ is uniformly at least $C(X,M)(>0)$ in the domain $D_1$, the ratio $B_\lambda(s,k)/W_\lambda(s,k)$ can be defined throughout that domain. The inverse construction formulas that determine the two real functions $\varepsilon_A(\sigma,\eta,k)$ and $\omega_A(\sigma,\eta,k)$ from this ratio $B_\lambda/W_\lambda$ are:
+% TODO: Check feedback.md
+\begin{equation}
+\varepsilon_A(\sigma,\eta,k)
+:=\frac{3}{18}-
+\frac{\ln\!\left(k^{\left|\frac{(B_\lambda)_0(s)}{G_\lambda(s,k)+H_\lambda(s,k)}\right|-3/18}-1\right)}{\ln(1/k)}
+\label{eq:s9-old-9-8}
+\end{equation}
+% TODO: Check feedback.md
+\begin{equation}
+\omega_A(\sigma,\eta,k)
+:=\arg\!\left(\frac{-(B_\lambda)_0(s)}{G_\lambda(s,k)+H_\lambda(s,k)}\right)-\pi
+\label{eq:s9-old-9-9}
+\end{equation}
+
+Using these formulas, suppose that, when the initial domain $D_0$ (in $D_0$, $(0<)C(X,M)\leq\varepsilon_A(\sigma,\eta,k)<3/18$ holds) is enlarged to $D_1$, the real function $\varepsilon_A$ first exceeds the critical value $3/18$ by only a small amount $\delta(>0)$ in the intermediate domain, the ``barrier domain $D^*$''. Then no singularity occurs on the way from $D_0$ to $D^*$ ($D_1\supseteq D^*\supset D_0$).
+
+% TODO: Check feedback.md
+As for the two sides of the following equation \eqref{eq:s9-old-9-10}, the second factor on the right-hand side has a ``kink'' in its convergence, with $\varepsilon_A=3/18$ as the boundary:
+\begin{itemize}
+\item For $0<\varepsilon_A<3/18$, it converges to $(-B_0(s)/W_0(s))$ as $k\to 0$.
+\item For $3/18<\varepsilon_A$, it converges to $(-3/18)$ as $k\to 0$.
+\end{itemize}
+Despite this, both sides retain their holomorphy and uniform boundedness for all $k$:
+
+% TODO: Check feedback.md
+\begin{equation*}
+\color{blue}
+\nearrow\quad
+\left(-\frac{\ln\!\left(k^{\left|B_\lambda/W_\lambda\right|-3/18}-1\right)}{\ln(1/k)}\right)
+\end{equation*}
+\begin{equation}
+\begin{aligned}
+(B_\lambda)_0(s) &= {} \\
+&\quad e^{i\omega_A(\sigma,\eta,k)}
+\bigl(G_\lambda(s,k)+H_\lambda(s,k)\bigr)
+\left(-\frac{3}{18}+\frac{\ln\!\left(1+k^{\text{\setlength{\fboxsep}{1pt}\color{blue}\fbox{\(\scriptstyle\color{black}\varepsilon_A(\sigma,\eta,k)-3/18\)}}}\right)}{\ln(1/k)}\right)
+\end{aligned}
+\label{eq:s9-old-9-10}
+\end{equation}
+\noindent for $\forall\ (1\gg)\ k>0$, $s\in D^*$, where
+$\begin{aligned}
+\varepsilon_A&=\eqref{eq:s9-old-9-8}\\
+\omega_A&=\eqref{eq:s9-old-9-9}
+\end{aligned}$\quad //
+
+% ======================================================================
+% 16 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\noindent Note)\par
+
+\begin{equation}
+\begin{aligned}
+\frac{-(B_X)_d(s)}{W_A(s,\hbar)}
+&= e^{i\omega_A(\sigma,\eta,\hbar)}
+\left(
+-\frac{3}{18}
++ \frac{\ln\bigl(1+\hbar^{\varepsilon_A(\sigma,\eta,\hbar)-3/18}\bigr)}
+       {\ln(1/\hbar)}
+\right)
+\quad\cdots(9{.}\ast)\\
+&\qquad\text{for }\mathbb{D}^{*}
+\end{aligned}
+\label{eq:s9-old-9-star}
+\end{equation}
+
+The $(-3/18+\cdots)$ part of the right-hand side is a negative real number for $s\in\mathbb{D}^{*}$.
+
+% TODO: Check feedback.md
+\begin{equation}
+\left(
+\begin{aligned}
+\because\quad & C(K,M)\leq\varepsilon_A\leq 3/18+\delta\\
+\Longleftrightarrow\quad &
+\hbar^{C-3/18}\geq\hbar^{\varepsilon_A-3/18}
+\geq\hbar^{3/18+\delta-3/18}\\
+\Longleftrightarrow\quad &
+1+\hbar^{C-3/18}\geq 1+\hbar^{\varepsilon_A-3/18}
+\geq 1+\hbar^\delta\\
+\Longleftrightarrow\quad &
+\ln\bigl(1+\hbar^{C-3/18}\bigr)
+\geq\ln\bigl(1+\hbar^{\varepsilon_A-3/18}\bigr)
+\geq\ln\bigl(1+\hbar^\delta\bigr)\\
+\Longleftrightarrow\quad &
+-\frac{18}{3}+\frac{\ln\bigl(1+\hbar^{C-3/18}\bigr)}{\ln(1/\hbar)}
+\geq -\frac{18}{3}+\frac{\ell\bigl(1+\hbar^{\varepsilon_A-3/18}\bigr)}{\ln(1/\hbar)}\\
+&\qquad\geq -\frac{18}{3}+\frac{\ln\bigl(1+\hbar^\delta\bigr)}{\ln(1/\hbar)}
+\left(\sim -\frac{18}{3}+\frac{\hbar^\delta}{\ln(1/\hbar)}\right)
+\end{aligned}
+\right)
+\label{eq:s9-old-9-11}
+\end{equation}
+
+Therefore, by comparing the arguments and absolute values of the two sides, the following inverse reconstruction formulas determining the real functions $\omega_A$ and $\varepsilon_A$ are uniquely derived:
+
+% ======================================================================
+% 17 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{equation}
+\left\{
+\begin{aligned}
+\mathord{\cdot}\;\omega_A(\sigma,\eta,k)
+  &= \arg\left(\frac{-(B_\lambda)_0(s)}{W_\lambda(s,k)}\right)-\pi,\\
+\mathord{\cdot}\;\varepsilon_A(\sigma,\eta,k)
+  &= \frac{3}{18}-\frac{\ln\left(k^{\left|\frac{(B_\lambda)_0(s)}{W_\lambda(s,k)}\right|-3/18}-1\right)}{\ln(1/k)}.
+\end{aligned}
+\right.
+\label{eq:s9-old-9-12}
+\end{equation}
+
+% TODO: Check feedback.md
+The necessary and sufficient condition for this \uline{inverse} construction formula to be valid real-analytically throughout; i.e., for both sides of $(9.{*})$ to be regular; is that the argument of the logarithm be positive, that is, that the following inequality hold.
+\begin{equation}
+k^{\left|\frac{(B_\lambda)_0(s)}{W_\lambda(s,k)}\right|-3/18}-1>0
+\label{eq:s9-p017-e01}
+\end{equation}
+% TODO: Check feedback.md
+i.e.,
+\begin{equation}
+0<\left|\frac{(B_\lambda)_0(s)}{W_\lambda(s,k)}\right|<3/18
+\label{eq:s9-old-9-13}
+\end{equation}
+
+In the initial region $D_0$, \eqref{eq:s9-old-9-13} is certainly satisfied.
+
+Now, as the region is expanded to the left from $D_0$, consider the subregion (barrier region) $D^*$ of $D_1$ up to the point where the real variable $\varepsilon$ passes through the critical value $3/18$ and reaches a value exceeding it by just a small positive constant $\delta$.
+\[
+\bigl(D_0\subset D^*\,(\subseteq D_1)\bigr)
+\]
+
+Suppose that, in the vicinity of the boundary of this barrier region $D^*$, the real variable $\varepsilon_A$ has reached the following value:
+\begin{equation}
+\varepsilon_A(\sigma,\eta,k)=3/18+\delta\qquad(\delta>0)
+\label{eq:s9-p017-e02}
+\end{equation}
+
+% ======================================================================
+% 18 page
+% ======================================================================
+
+{\color{blue}(3)} At this point, note the following obvious equivalence:
+% TODO: Check feedback.md
+\begin{align}
+&\varepsilon_A=3/18+\delta\quad\Longleftrightarrow \notag\\
+&\left(\left|\frac{(\beta\lambda)_0(s)}{W_\lambda(s,\hbar)}\right|=\right)
+ \left|-\frac{3}{18}+\frac{\ln(1+\hbar^{\varepsilon_A-3/18})}{\ln(1/\hbar)}\right|
+ \label{eq:s9-p018-e01}\\
+&\quad=\frac{3}{18}-\underset{\textcolor{red}{(>0,\ \text{for }\infty>\delta>-\infty)}}{\textcolor{red}{\ManuscriptMathWave{\textcolor{black}{\frac{\ln(1+\hbar^\delta)}{\ln(1/\hbar)}}}}}
+ \quad\left(\text{\parbox{0.32\linewidth}{It is clear from \eqref{eq:s9-old-9-11} that the expression inside the absolute value is negative.}}\right)
+ \label{eq:s9-p018-e02}
+\end{align}
+
+% TODO: Check feedback.md
+\noindent
+\(\color{blue}\left.\vcenter{\hbox{%
+\begin{minipage}{0.70\linewidth}
+\normalcolor
+\uwave{Therefore, at every stage as the real variable}
+$\ManuscriptMathWave{\varepsilon_A}$
+\uwave{passes through the critical point}
+$\ManuscriptMathWave{3/18}$
+\uwave{and reaches}
+$\ManuscriptMathWave{3/18+\delta\ (1>\delta>-\frac{1}{1000})}$,
+$\ManuscriptMathWave{\displaystyle\left|\frac{(\beta\lambda)_0(s)}{W_\lambda(s,\hbar)}\right|}$
+\uwave{remains at ``the value obtained by subtracting a small positive quantity from}
+$\ManuscriptMathWave{3/18}$,''
+\uwave{and condition \mbox{\eqref{eq:s9-old-9-13}} is uniformly maintained.}
+\end{minipage}}}\right\}\)\quad
+\begin{minipage}[c]{0.20\linewidth}
+\color{blue}
+A miraculous (!) phenomenon that appears only in the $\Omega^{(+)}$ type
+\end{minipage}\par
+
+% TODO: Check feedback.md
+\noindent As a result, throughout the entire barrier region $D^{*}$, no singularities such as logarithmic divergences or branch points occur at all in the vicinity of Eq.~\eqref{eq:s9-old-9-10}, and, for all $\hbar$ that bring the parameter $\hbar$ close to $0$ and all $s\in D^{*}$, the holomorphy of both sides of that equation is completely preserved.
+
+Furthermore,\par\nopagebreak
+% TODO: Check feedback.md
+in $D^{*}$, the uniform boundedness of the holomorphic reciprocal function $(\beta\lambda)_0(s)$ with respect to $\hbar$ and $s$ is established as follows.
+
+% ======================================================================
+% 19 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\begin{align}
+\bigl|(B_\lambda)_0(s)\bigr| &= \notag\\
+&\quad \left|e^{i\omega_A(\sigma/\mu,k)}
+  \bigl(G_\lambda(s,k)+H_\lambda(s,k)\bigr)
+  \left(-\frac{3}{18}+
+  \frac{\ln\bigl(1+k^{\varepsilon_A-3/18}\bigr)}{\ln(1/k)}\right)\right|
+  \label{eq:s9-p019-e01}\\
+&\le \left|c+c\right|
+  \left|-\frac{3}{18}+
+  \frac{\ln\bigl(1+k^{\varepsilon_A-3/18}\bigr)}{\ln(1/k)}\right|
+  \qquad\bigl(\because\ \text{p.~\textcircled{5} of \S~9}\bigr)
+  \label{eq:s9-p019-e02}\\
+&\le (2c)\times\left(\frac{3}{18}-\frac{\ln(1+k^\delta)}{\ln(1/k)}\right)
+  \label{eq:s9-p019-e03}\\
+&< 2c\times\frac{3}{18}
+  \qquad
+  \begin{aligned}[t]
+    \text{for }&\forall\ C(\lambda,\mu)\le\varepsilon_A\le 3/18+\delta\\
+    &(0<)\ \forall k\ (\ll 1)
+  \end{aligned}
+  \label{eq:s9-p019-e04}
+\end{align}
+
+And now we finally arrive at the following Lemma~9-4.
+
+\medskip
+\noindent\textbf{Lemma 9-4:} (Completion of the bootstrap by the Montel--Vitali theorem)
+
+% TODO: Check feedback.md
+Throughout the enlarged domain $D_1$, the limit $\bigl|(\varepsilon_A)_0(s)\bigr|$ of the real-valued function $\varepsilon_A$ is bounded above by the critical value $3/18$. Consequently, the magnitude of the limiting holomorphic function $(B_\lambda)_0(s)$ is bounded from above as follows.
+
+% TODO: Check feedback.md
+\begin{equation}
+\left|\frac{(B_\lambda)_0(s)}{(W_\lambda)_0(s)}\right|<\frac{3}{18}
+\quad\Longleftrightarrow\quad
+\bigl|(B_\lambda)_0(s)\bigr|\le\frac{3}{18}\times\bigl|(W_\lambda)_0(s)\bigr|
+\label{eq:s9-p019-e05}
+\end{equation}
+\noindent\hfill\(/! /\)\par
+
+% ======================================================================
+% 20 page
+% ======================================================================
+
+\noindent\textit{Proof.} By contradiction.
+
+% TODO: Check feedback.md
+In the process of development from the initial domain $D_0$ to the enlarged domain $D_1$, suppose that there exists a domain $D^*$ in which the real function $\varepsilon(\sigma,\eta;k)$ exceeds the critical value $3/18$, and that in a neighborhood of its boundary $\partial D^*$ there is a point $s^*$ at which the following value is attained. ($s^*=\sigma^*+i\eta^*$)
+\begin{equation}
+\sup_{s\in D^*}\varepsilon(\sigma^*,\eta^*;k)=3/18+\delta.
+\qquad \text{($\delta$ is a small positive real constant)}
+\label{eq:s9-p020-e01}
+\end{equation}
+
+In this barrier domain $D^*$, the following three facts hold in succession:
+\begin{enumerate}
+\item[1)] (Preservation of holomorphy and uniform boundedness)\par
+% TODO: Check feedback.md
+As proved in Lemma~9-3, by stopping the domain $D^*$ at the stage of slight excess $(3/18+\delta)$, $\left|(B_\lambda)_0(s)/W_\lambda(s;k)\right|$ remains in the range $\ulcorner 3/18-(\text{positive})/\ln(1/k)\lrcorner$. Therefore, the family of holomorphic functions $(B_\lambda)_0(s)/\overline{W_\lambda}(s;k)$---the left-hand side of Eq.~(118.4)---has no singular points in the domain $D^*$, retains holomorphy, and is uniformly bounded with respect to the parameter $k$ and the argument $s$ ($\in D^*$).
+\end{enumerate}
+
+% ======================================================================
+% 21 page
+% ======================================================================
+
+\noindent 2) (Analytic continuation of the limit by the Montel--Vitali convergence theorem)\par
+
+% TODO: Check feedback.md
+Since the family of holomorphic functions $(B_\lambda)_0(s)/\overline{W}_\lambda(s,k)$ is uniformly bounded on the domain $D^*$ and converges on the subdomain $D_0$ to the limiting holomorphic function $(B_\lambda)_0(s)/(\overline{W}_\lambda)_0(s)$, it follows from Montel's normal family theorem and Vitali's convergence theorem that $\bigl((B_\lambda)_0(s)/\overline{W}_\lambda(s,k)\bigr)$ converges locally uniformly throughout the domain $D^*$, and that its limit agrees identically with the analytic continuation to $D^*$ of $(B_\lambda)_0(s)/(\overline{W}_\lambda)_0(s)$ ($s\in D_0$). Thus, for $s\approx s^*$, the following holds:
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\lim_{k\to 0}\left((B_\lambda)_0(s')/W_\lambda(s,k)\right)
+  &\quad \bigl((D^*\ni)s\approx s^*\bigr)\\
+  &= e^{i(\omega_A)_0(s)}\,(\varepsilon_A)_0(\sigma,\eta).
+\end{aligned}
+\label{eq:s9-p021-e01}
+\end{equation}
+In particular, at $s=s^*$,
+% TODO: Check feedback.md
+\begin{equation}
+\lim_{k\to 0}\left((B_\lambda)_0(s)/\overline{W}_\lambda(s,k)\right)
+= e^{i(\omega_A)_0(s)}\cdot(\varepsilon_A)_0(\sigma^*,\eta^*).
+\label{eq:s9-old-9-14}
+\end{equation}
+
+\medskip
+\noindent 3) (Contradiction with the direct limit value on $\partial D^*$)\par
+
+On the other hand, for $s\approx s^*$,
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\lim_{k\to 0}(B_\lambda)_0(s)/W_\lambda(s,k)\\
+&\quad = \lim_{k\to 0} e^{i\omega_A(\sigma,\eta,k)}
+\times\left(-\frac{3}{18}
++\frac{\ln\bigl(1+k^{\varepsilon_A(\sigma,\eta,k)-3/18}\bigr)}{\ln(1/k_s)}\right).
+\end{aligned}
+\label{eq:s9-old-9-15}
+\end{equation}
+
+% ======================================================================
+% 22 page
+% ======================================================================
+
+Here,
+\begin{itemize}
+\item
+% TODO: Check feedback.md
+\begin{equation}
+\lim_{k\to 0}e^{i(\omega)_k(\sigma,\eta,k)}
+  =e^{i(\omega)_0(\sigma,\eta)}
+\label{eq:s9-p022-e01}
+\end{equation}
+
+\item
+% TODO: Check feedback.md
+\begin{equation}
+\left.\lim_{k\to 0}\left(
+  -\frac{3}{18}+\frac{\ln\left(1+k^{\epsilon_A-3/18}\right)}{\ln(1/k)}
+\right)\right|_{\epsilon_A\gtrsim 3/18\ManuscriptMathWave{{}+\delta}}
+  =-\frac{3}{18}
+\label{eq:s9-p022-e02}
+\end{equation}
+
+\begin{manuscriptparen}[0.94\linewidth]
+\noindent * Incidentally,
+
+% TODO: Check feedback.md
+\begin{align}
+&\left.\lim_{k\to 0}\left(
+  -\frac{3}{18}+\frac{\ln\left(1+k^{\epsilon_A-3/18}\right)}{\ln(1/k)}
+\right)\right|_{\epsilon_A=3/18\ManuscriptMathWave{{}-\delta}}
+\notag\\
+&\quad=\lim_{k\to 0}\left(
+  -\frac{3}{18}+\frac{\ln\left(1+k^{-(3/18-\epsilon_A)}\right)}{\ln(1/k)}
+\right)
+\label{eq:s9-p022-e03}\\
+&\quad=\lim_{k\to 0}\left(
+  -\frac{3}{18}
+  +\frac{\ln\left(k^{-(3/18-\epsilon_A)}\cdot\left\{1+k^{+(3/18-\epsilon_A)}\right\}\right)}{\ln(1/k)}
+\right)
+\label{eq:s9-p022-e04}\\
+&\quad=\lim_{k\to 0}\left(
+  -\frac{3}{18}
+  +\frac{-(3/18-\epsilon_A)\ln(k)}{\ln(1/k)}
+  +\frac{\ln\left(1+k^{3/18-\epsilon_A}\right)}{\ln(1/k)}
+\right)
+\label{eq:s9-p022-e05}\\
+&\quad=\lim_{k\to 0}\left(
+  {\color{blue}\overbracket[0.5pt]{\normalcolor
+    -\mathord{\ooalign{\hfil$\displaystyle\frac{3}{18}$\hfil\cr
+      \hfil\smash{\raisebox{-1.4ex}{\color{blue}\scalebox{1.4}[3]{$\diagup$}}}\hfil\cr}}
+    +\mathord{\ooalign{\hfil$\displaystyle\frac{3}{18}$\hfil\cr
+      \hfil\smash{\raisebox{-1.4ex}{\color{blue}\scalebox{1.4}[3]{$\diagup$}}}\hfil\cr}}
+  }}-\epsilon_A+O\left(\frac{k^{3/18-\epsilon_A}}{\ln(1/k)}\right)
+\right)
+\label{eq:s9-p022-e06}\\
+&\quad=-\epsilon_A,
+\label{eq:s9-p022-e07}
+\end{align}
+\noindent which agrees exactly with Montel--Vitali.
+\end{manuscriptparen}
+\end{itemize}
+and therefore
+% TODO: Check feedback.md
+\begin{equation}
+\eqref{eq:s9-old-9-15}
+  =e^{i(\omega_0)(\sigma^*,\eta^*)}\times\left(-\frac{3}{18}\right).
+\label{eq:s9-p022-e08}
+\end{equation}
+This directly contradicts Eq.~\eqref{eq:s9-old-9-14}.
+
+% ======================================================================
+% 23 page
+% ======================================================================
+
+% TODO: Check feedback.md
+By the above proof by contradiction, in any process leading from the initial domain $D_0$ to the enlarged domain $D_1$, the error quantity $\varepsilon$ cannot reach $3/18+\delta$.
+
+Since this constant $\delta$ can be taken arbitrarily small, it is established that the following inequality is maintained throughout the enlarged domain $D_1$, and the bootstrap is completed:
+% TODO: Check feedback.md
+\begin{equation}
+\lim_{k\to 0}\varepsilon_A(\sigma,\eta,k)
+= (\varepsilon_A)_0(\sigma,\eta) \le 3/18.\qquad (s\in D_1)
+\label{eq:s9-p023-e01}
+\end{equation}
+% TODO: Check feedback.md
+\begin{equation}
+\text{i.e.}\quad
+\bigl((\varepsilon_A)_0(\sigma,\eta)=\bigr)
+\left|\frac{(B_\lambda)_0(s)}{(W_\lambda)_0(s)}\right| \le 3/18.
+\label{eq:s9-p023-e02}
+\end{equation}
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+\Longleftrightarrow\quad
+\left|(B_\lambda)_0(s)\right|
+&\le \frac{3}{18}\left|(G_\lambda)_0(s)+(H_\lambda)_0(s)\right|\,,\\
+&\hfill s\in D_1\qquad\text{//}
+\end{aligned}
+\label{eq:s9-p023-e03}
+\end{equation}
+
+% ======================================================================
+% 24 page
+% ======================================================================
+
+The following main theorem follows from this:
+
+\medskip
+\noindent Main Theorem (R.H.)\par
+% TODO: Check feedback.md
+When the $m$th nontrivial zero of the Riemann zeta function, counting from the real axis, is denoted by $\beta_m+i\gamma_m$,
+\begin{equation}
+\beta_m=\frac{1}{2}
+\qquad (\text{for }\forall\,m=1,2,\ldots,M\to\infty)
+\label{eq:s9-p024-e01}
+\end{equation}
+holds. $/\!/$
+
+\medskip
+\noindent Proof.
+For any $m$ ($=1,2,\ldots,M\to\infty$), the following holds:
+
+Assume that
+\begin{equation}
+\beta_m\geq\frac{1}{2}+d
+\qquad\text{($d$ is some positive real number).}
+\label{eq:s9-p024-e02}
+\end{equation}
+% TODO: Check feedback.md
+By taking $L$ in P8-4 as large as desired, at the left-hand edge of $D_1$,
+\begin{equation}
+\bigl|(B_\lambda)_0(s)\bigr|
+\text{ gets arbitrarily close to }\infty.
+\label{eq:s9-old-9-16}
+\end{equation}
+
+% TODO: Check feedback.md
+On the other hand, when $\beta_m\geq\frac{1}{2}+d$, the following upper bound holds:
+\begin{equation}
+\bigl|(G_\lambda)_0(s)+(H_\lambda)_0(s)\bigr|<C(d),
+\qquad s\in D_1
+\label{eq:s9-p024-e03}
+\end{equation}
+($C(d)$ is a positive real constant that depends only on $d$ ($>0$)).
+
+% TODO: Check feedback.md
+Substituting this into the result of Lemma~8-4 above, we obtain
+\begin{equation}
+\bigl|(B_\lambda)_0(s)\bigr|<\frac{3}{18}\times C(d),
+\label{eq:s9-p024-e04}
+\end{equation}
+which contradicts \eqref{eq:s9-old-9-16}.
+
+% TODO: Check feedback.md
+Therefore, no matter what $d>0$ is taken, we cannot have $\beta_m\geq\frac{1}{2}+d$. Hence we obtain the conclusion that $\beta_m=\frac{1}{2}$. $/\!/$
+
+\medskip
+\noindent (End of \S~9)
+

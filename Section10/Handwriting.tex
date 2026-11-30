@@ -1,0 +1,126 @@
+% ======================================================================
+% 1 page
+% ======================================================================
+
+% TODO: Check feedback.md
+\section*{\S 10\quad Mathematical equivalence between (the fact that, as $\hbar\to 0$, non-Hermitian time evolution has an arrow of time pointing from smaller to larger) and (the fact that the real parts of the nontrivial zeros of the Riemann zeta function are $1/2$):}
+
+By reflecting on the results of the long discussion thus far, we will probably be able to reach the following profound conclusion.
+
+\medskip
+\noindent\textbf{Proposition}\par
+The equivalence to be shown is as follows:
+
+In the limit $\hbar\to 0$ (the classical limit), for the present non-Hermitian time-evolution form:
+
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+&\sqrt{\xi}\,e^{-\xi/2}\,\widetilde{\theta}(\xi-X)\,
+  e^{\frac{i}{\hbar}\frac{M}{2\beta}\xi^{2}}
+  (\beta/\alpha)^{R_n/2-1} \\
+&\qquad\sim \int_{-\infty}^{\infty} d\widetilde{\xi}\,
+  \operatorname{Kip}\bigl(\xi,\beta\mid\widetilde{\xi},\alpha\bigr)
+  \left(
+    \sqrt{\widetilde{\xi}}\,e^{-\widetilde{\xi}/2}\,
+    \widetilde{\theta}(\widetilde{\xi}-X)\,
+    e^{\frac{i}{\hbar}\frac{M}{2\alpha}\xi^{2}}
+  \right)
+\end{aligned}
+\label{eq:s10-old-10-1}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\left(
+\begin{aligned}
+&\operatorname{Kip}\bigl(\xi,\beta\mid\widetilde{\xi},\alpha\bigr)
+  := \sqrt{\frac{M}{2\pi i\hbar(\beta-\alpha)}}\,
+  e^{\frac{i}{\hbar}\frac{M(\xi-\widetilde{\xi})^{2}}{2(\beta-\alpha)}} \\
+&\quad{}\times\exp\left[
+  \frac{-1}{2(\beta-\alpha)}
+  \left\{
+    \begin{aligned}
+    & (\xi-R_n)\bigl([\beta-\alpha]-\alpha\ln[\beta/\alpha]\bigr) \\
+    & {}+(\widetilde{\xi}-R_n)\bigl(\beta\ln[\beta/\alpha]-[\beta-\alpha]\bigr)
+    \end{aligned}
+  \right\}
+\right] \\
+&\quad{}\times\exp\left[
+  \frac{i\hbar}{8M(\beta-\alpha)}
+  \left\{(\beta-\alpha)^{2}-\beta\alpha\ln^{2}(\beta/\alpha)\right\}
+\right]
+\end{aligned}
+\right)
+\label{eq:s10-p001-e01}
+\end{equation}
+
+the ratio $\beta/\alpha$ (where $\alpha$ and $\beta$ are the initial and final times of the time evolution, with $\alpha>0$ and $\beta>0$) is greater than $1$
+% TODO: Check feedback.md
+\begin{equation}
+\Longleftrightarrow\quad (\text{R.H.\ is true})
+\label{eq:s10-p001-e02}
+\end{equation}
+
+% TODO: Check feedback.md
+\par\smallskip
+{\centering //\par}
+
+% ======================================================================
+% 2 page
+% ======================================================================
+
+\noindent Proof)
+
+\noindent i) $\Rightarrow$ holds by \S2--\S9 of this work.
+
+\noindent ii) Concerning $\Leftarrow$:
+
+Assume that (R.H.) is true.
+
+\noindent $\Rightarrow$ The $B$ function is uniformly bounded for $\sigma\geq 1/2+d$ ($d$ is an arbitrary positive real number).
+
+% TODO: Check feedback.md
+\noindent $\Rightarrow$ The $B/W$ function can be represented as the $\hbar\to 0$ limit of the $\Omega_{\lambda}^{(+)}$ type introduced in \S9.
+
+\noindent $\Rightarrow$ Starting from the value $0$ and tracing backward from \S9 to \S4,
+% TODO: Check feedback.md
+\begin{equation}
+\begin{aligned}
+0 &= \lim_{M\to 0}\lim_{\hbar\to 0}\Biggl(
+     \frac{1}{\varepsilon_0\ln(1/\hbar)}\sum F \\
+  &\qquad {}\times\Bigl\{
+     \ManuscriptMathWave{\text{time-evolution form}}\,
+     \ManuscriptMathWave{\text{from the initial time $\alpha_n$ to the final time $\beta$}}
+     \Bigr\} \\
+  &\qquad {}-\frac{1}{\varepsilon_0\ln(1/\hbar)}\sum F
+     \Biggr)
+\end{aligned}
+\label{eq:s10-p002-e01}
+\end{equation}
+holds.
+
+% TODO: Check feedback.md
+\begin{equation}
+\Rightarrow\quad
+\Bigl\{
+\ManuscriptMathWave{\text{time-evolution form}}\,
+\ManuscriptMathWave{\text{from the initial time $\alpha_n$ to the final time $\beta$}}
+\Bigr\}=1
+\label{eq:s10-p002-e02}
+\end{equation}
+
+% TODO: Check feedback.md
+\begin{equation}
+\Rightarrow\quad
+\text{the $\beta/\alpha_n$ ratio of the non-unit time-evolution form~\eqref{eq:s10-old-10-1}}
+\sim e\ (>1)
+\label{eq:s10-p002-e03}
+\end{equation}
+
+Thus the equivalence holds. $//$
+
+\begin{flushright}
+(End of \S10)
+\end{flushright}
+
