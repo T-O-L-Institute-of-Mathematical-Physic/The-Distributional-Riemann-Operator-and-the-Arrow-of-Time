@@ -31,7 +31,7 @@ Whereas trace formulas have traditionally been studied almost exclusively on neg
 Without manually inputting prime numbers or arithmetic weights of any kind, our construction rests solely upon the quantized discrete grid $R_n$ selected by the phase-locking condition
 
 $$
-\exp\!\left(\frac{i m_D R_n^2}{2\beta\hbar}\right)\equiv 1
+\exp\left(\frac{i m_D R_n^2}{2\beta\hbar}\right)
 $$
 
 of the classical-action phase $\exp(iS_{\mathrm{cl}}/\hbar)$ of the Feynman propagation amplitude and the truncated Feynman super-oscillatory kernel introduced in our preceding paper.
@@ -65,7 +65,7 @@ Our construction systematically clears six rigorous impossibility (No-Go) theore
 
 At the final stage, on the quantum trace side constructed via infinite mass renormalization (Pauli–Villars ultraviolet regularization, together with adding an infinitely diverging, subexponentially growing diagonal mass counterterm to a zero-trace symmetric Toeplitz matrix under conformal mapping onto the unit disk) and a once-subtracted Herglotz–Nevanlinna representation, because the foundational propagation structure depends on the particle mass $m_D$ and Planck's constant $\hbar$ exclusively through their ratio $m_D/\hbar$, the classical limit $\hbar\to+0$ eliminating $\hbar$ is physically identical to the infinite-mass limit $m_D\to\infty$, crystallizing “real eigenvalues in the averaged sense” under local energy-window averaging.
 
-Coupled with time-reversal symmetry breaking by the macroscopic arrow of time, this mechanism accounts with striking precision for the Gaussian Unitary Ensemble (GUE) statistical coincidence between the pair correlation of nontrivial zeros of $\zeta(s)$ and high-excitation energy levels of “heavy nuclei” (the Montgomery–Dyson law), while excluding zeros throughout the open right half-plane $\operatorname{Re}(s)>1/2$ via minimal-modulus pole contradiction and Cauchy–Hadamard radius-of-convergence locking.
+Coupled with time-reversal symmetry breaking by the macroscopic arrow of time, this mechanism accounts with striking precision for the Gaussian Unitary Ensemble (GUE) statistical coincidence between the pair correlation of nontrivial zeros of $\zeta(s)$ and high-excitation energy levels of “heavy nuclei” (the Montgomery–Dyson law), while excluding zeros throughout the open right half-plane $\mathrm{Re}(s)>1/2$ via minimal-modulus pole contradiction and Cauchy–Hadamard radius-of-convergence locking.
 
 
 
