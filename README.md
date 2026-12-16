@@ -23,7 +23,7 @@ Earlier versions remain preserved under their original titles and version tags. 
 As a direct sequel to our preceding paper, *Number-Theoretic Origin of the Macroscopic Arrow of Time in de Sitter Space (Single-Sheeted Hyperboloid)*, this article builds upon the foundational quantum mechanics of the purely imaginary non-Hermitian Berry term, super-oscillatory Hermitianization, and forward unidirectional time evolution (the macroscopic arrow of time) established therein to construct a periodic-orbit trace formula on a de Sitter single-sheeted hyperboloid bulk (a Lorentzian Dirac-field counterpart of the Gutzwiller/Selberg trace formula), thereby proving directly and unconditionally that all nontrivial zeros of the Riemann zeta function $\zeta(s)$ lie on the critical line
 
 $$
-\operatorname{Re}(s)=\frac{1}{2}.
+\mathrm{Re}(s)=\frac{1}{2}.
 $$
 
 Whereas trace formulas have traditionally been studied almost exclusively on negatively curved Euclidean hyperbolic spaces inside the light cone (quotients of two-sheeted hyperboloids), we transplant the trace formula via geometric Wick rotation onto a four-component Dirac field on the spacelike exterior of the $(2+1)$-dimensional Minkowski light cone—a bulk spacetime foliated by a continuous coaxial family of single-sheeted hyperboloids (two-dimensional de Sitter spacetimes $\mathrm{dS}_2$).
